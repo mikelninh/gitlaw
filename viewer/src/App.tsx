@@ -59,10 +59,16 @@ function md(text: string): string {
       }
       if (trimmed.startsWith('## ')) return `<h2>${inlineMd(trimmed.slice(3))}</h2>`
       if (trimmed.startsWith('# ')) return `<h1>${inlineMd(trimmed.slice(2))}</h1>`
+      if (/^\|(\s*---\s*\|)+$/.test(trimmed)) return ''
+      if (trimmed.startsWith('| ')) {
+        const cells = trimmed.replace(/^\|\s?|\s?\|$/g, '').split(' | ')
+        return `<tr>${cells.map(c => `<td style="border:1px solid var(--color-border,#8884);padding:4px 8px;vertical-align:top">${inlineMd(c.trim())}</td>`).join('')}</tr>`
+      }
       if (trimmed.startsWith('> ')) return `<blockquote>${inlineMd(trimmed.slice(2))}</blockquote>`
       return `<p>${inlineMd(trimmed)}</p>`
     })
     .join('\n')
+    .replace(/(?:<tr>.*<\/tr>\n*)+/g, rows => `<div style="overflow-x:auto"><table style="border-collapse:collapse;font-size:.9em">${rows}</table></div>\n`)
 }
 
 // Heavy static assets (`laws/`, `explanations/`, `law-index.json`) are excluded

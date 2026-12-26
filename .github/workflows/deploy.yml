@@ -3,6 +3,8 @@ name: Deploy GitLaw Viewer
 on:
   push:
     branches: [main]
+  # Commits made by a workflow do not trigger 'push', so the corpus update starts this.
+  workflow_dispatch: {}
 
 permissions:
   contents: read

@@ -1,0 +1,34 @@
+name: Corpus CI
+
+on:
+  pull_request:
+    paths: ['parser/**', 'laws/**', 'viewer/public/radar/**', 'viewer/public/data/changes/**', 'api/_diff_watcher_tools*', '.github/workflows/corpus-ci.yml']
+  push:
+    branches: [main]
+    paths: ['parser/**', 'viewer/public/radar/**', 'api/_diff_watcher_tools*', '.github/workflows/corpus-ci.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install pytest -r parser/requirements.txt
+      - name: Parser, diff, updater and corpus
+        run: python -m pytest parser/tests -q
+      - name: Radar citations and matching
+        run: node --test parser/tests/radar-core.test.mjs
+      - name: Digest reads the change log
+        run: |
+          npm install --no-audit --no-fund
+          npm install --prefix api --no-audit --no-fund
+          npx vitest run api/_diff_watcher_tools.test.ts

@@ -9,7 +9,7 @@ license = { text = "MIT" }
 
 dependencies = [
     # Core MCP — stdio + tool/resource decorators
-    "mcp>=1.0.0",
+    "mcp>=1.0.0,<2",  # 2.x renamed FastMCP
     # Semantic search backend (already in the parent rag/ pipeline)
     "langchain-community>=0.3.0",
     "langchain-openai>=0.2.0",

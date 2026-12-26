@@ -1,0 +1,11 @@
+{
+  "personal": {"name": "Personal & Arbeitsrecht", "laws": ["arbzg","arbschg","betrvg","burlg","entgfg","gewo","kschg","milog","muschg_2018","nachwg","tzbfg","tvg","agg","beeg","sgb_4","sgb_9_2018","aentg_2009","aüg","pflegezg","fpfzg","jarbschg","entgtranspg","hinschg","aufenthg_2004"]},
+  "arbeitsschutz": {"name": "Arbeitsschutz (ISO 45001)", "laws": ["arbschg","asig","arbstättv_2004","betrsichv_2015","gefstoffv_2010","biostoffv_2013","lärmvibrationsarbschv","psa-bv","lasthandhabv","arbmedvv","muschg_2018","jarbschg","baustellv","prodsg_2021","sgb_7","chemg"]},
+  "umwelt": {"name": "Umwelt & Energie (ISO 14001 / 50001)", "laws": ["bimschg","krwg","whg_2009","chemg","awsv","verpackg","elektrog_2015","enefg","edl-g","geg","tehg_2025","bnatschg_2009","umwelthg","uschadg","gewabfv_2017","nachwv_2007"]},
+  "datenschutz-it": {"name": "Datenschutz & IT-Sicherheit (ISO 27001)", "laws": ["bdsg_2018","ttdsg","bsig_2025","ddg","geschgehg","tkg_2021","hinschg","ki-mig","vdg"]},
+  "miete": {"name": "Miete & Immobilien", "laws": ["bgb","betrkv","heizkostenv","woeigg","wobindg","wogg","geg","gewo_34cdv","gewo","co2kostaufg"]},
+  "steuern": {"name": "Steuern & Buchhaltung", "laws": ["estg","kstg_1977","ustg_1980","gewstg","ao_1977","hgb","estdv_1955","ustdv_1980","lstdv","kassensichv","erbstg_1974"]},
+  "agb-onlinehandel": {"name": "AGB & Onlinehandel", "laws": ["bgb","bgbeg","uwg_2004","pangv_2022","ddg","vsbg","prodhaftg","prodhaftg_2026","verpackg","bfsg","uklag","fernusg"]},
+  "migration": {"name": "Aufenthalt & Migration", "laws": ["aufenthg_2004","aufenthv","asylvfg_1992","asylblg","freizügg_eu_2004","rustag","beschv_2013","sgb_2","sgb_12","bvfg"]},
+  "soziales": {"name": "Sozialleistungen", "laws": ["sgb_1","sgb_2","sgb_3","sgb_5","sgb_6","sgb_9_2018","sgb_10","sgb_11","sgb_12","wogg","beeg","bafög","uhvorschg","bkgg_1996","asylblg"]}
+}

@@ -45,11 +45,11 @@ If anything is missing or the user wants to proceed despite warnings, ask before
 
 Source: **gesetze-im-internet.de** (BMJV, public domain XML format).
 
-Find the URL: search the toc at https://www.gesetze-im-internet.de/aktuell.html or use the existing `parser/law_index.json` if it's already known.
+Find the URL: search the toc at https://www.gesetze-im-internet.de/aktuell.html or look for its slug in `parser/corpus_state.json`.
 
 ```bash
 # Check if it's in the existing index (might have been skipped):
-grep -i "abbreviation.*XYZG" parser/law_index.json | head
+grep -i "XYZG" parser/corpus_state.json | head
 ```
 
 If found → use the `xml_url` field. If not → resolve manually (the URL is usually `https://www.gesetze-im-internet.de/{slug}/xml.zip`).
