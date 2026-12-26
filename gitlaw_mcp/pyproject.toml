@@ -34,6 +34,8 @@ include = ["gitlaw_mcp*"]
 # pattern. Suppress just for those files.
 [tool.ruff]
 line-length = 100
+# Newer ruff versions also format code blocks in Markdown.
+extend-exclude = ["*.md"]
 
 [tool.ruff.lint]
 # Fixed on purpose: newer ruff versions enable many more rules by default.
