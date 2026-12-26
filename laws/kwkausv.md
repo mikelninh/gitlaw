@@ -38,13 +38,27 @@ Im Sinn dieser Verordnung ist
 
 8. „Gebotswert“ der Wert für die Höhe der Zuschlagszahlung in Cent pro Kilowattstunde KWK-Strom, den der Bieter in seinem Gebot angegeben hat,
 
-9. „gemeinsame grenzüberschreitende Ausschreibung“ eine Ausschreibung für KWK-Anlagen, a)die die Bundesrepublik Deutschland und ein oder mehrere Kooperationsstaaten gemeinsam und aufgrund eines einheitlichen Ausschreibungsverfahrens in ihren Staatsgebieten durchführen undb)bei der die Zahlungen für KWK-Strom aus KWK-Anlagen entsprechend einer völkerrechtlichen Vereinbarung aufgeteilt und finanziert werden, die die Bundesrepublik Deutschland und ein oder mehrere Kooperationsstaaten gemeinsam und aufgrund eines einheitlichen Ausschreibungsverfahrens in ihren Staatsgebieten durchführen und bei der die Zahlungen für KWK-Strom aus KWK-Anlagen entsprechend einer völkerrechtlichen Vereinbarung aufgeteilt und finanziert werden,
+9. „gemeinsame grenzüberschreitende Ausschreibung“ eine Ausschreibung für KWK-Anlagen,
 
-10. „geöffnete ausländische Ausschreibung“ eine Ausschreibung für KWK-Anlagen, a)die ein anderer Mitgliedstaat in seinem Staatsgebiet, im Bundesgebiet oder im Staatsgebiet eines anderen Mitgliedstaats der Europäischen Union aufgrund eigener Bestimmungen durchführt undb)bei der die Zahlungen für KWK-Strom aus KWK-Anlagen aufgrund einer völkerrechtlichen Vereinbarung nach § 25 oder § 27 nach dem Fördersystem des Kooperationsstaats finanziert werden, die ein anderer Mitgliedstaat in seinem Staatsgebiet, im Bundesgebiet oder im Staatsgebiet eines anderen Mitgliedstaats der Europäischen Union aufgrund eigener Bestimmungen durchführt und bei der die Zahlungen für KWK-Strom aus KWK-Anlagen aufgrund einer völkerrechtlichen Vereinbarung nach § 25 oder § 27 nach dem Fördersystem des Kooperationsstaats finanziert werden,
+a) die die Bundesrepublik Deutschland und ein oder mehrere Kooperationsstaaten gemeinsam und aufgrund eines einheitlichen Ausschreibungsverfahrens in ihren Staatsgebieten durchführen und
+
+b) bei der die Zahlungen für KWK-Strom aus KWK-Anlagen entsprechend einer völkerrechtlichen Vereinbarung aufgeteilt und finanziert werden,
+
+10. „geöffnete ausländische Ausschreibung“ eine Ausschreibung für KWK-Anlagen,
+
+a) die ein anderer Mitgliedstaat in seinem Staatsgebiet, im Bundesgebiet oder im Staatsgebiet eines anderen Mitgliedstaats der Europäischen Union aufgrund eigener Bestimmungen durchführt und
+
+b) bei der die Zahlungen für KWK-Strom aus KWK-Anlagen aufgrund einer völkerrechtlichen Vereinbarung nach § 25 oder § 27 nach dem Fördersystem des Kooperationsstaats finanziert werden,
 
 11. „Höchstwert“ der Wert in Cent pro Kilowattstunde KWK-Strom, der höchstens angegeben werden darf,
 
-12. „innovative erneuerbare Wärme oder die Wärme aus dem gereinigten Wasser von Kläranlagen“ die erneuerbare Wärme aus Wärmetechniken, a)die jeweils eine Jahresarbeitszahl von mindestens 1,25 erreichen,b)deren Wärmeerzeugung außerhalb des innovativen KWK-Systems für die Raumheizung, die Warmwasseraufbereitung, die Kälteerzeugung oder als Prozesswärme verwendet wird undc)die, soweit sie Gas einsetzen, ausschließlich gasförmige Biomasse einsetzen; § 44b Absatz 4 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden, die jeweils eine Jahresarbeitszahl von mindestens 1,25 erreichen, deren Wärmeerzeugung außerhalb des innovativen KWK-Systems für die Raumheizung, die Warmwasseraufbereitung, die Kälteerzeugung oder als Prozesswärme verwendet wird und die, soweit sie Gas einsetzen, ausschließlich gasförmige Biomasse einsetzen; § 44b Absatz 4 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden,
+12. „innovative erneuerbare Wärme oder die Wärme aus dem gereinigten Wasser von Kläranlagen“ die erneuerbare Wärme aus Wärmetechniken,
+
+a) die jeweils eine Jahresarbeitszahl von mindestens 1,25 erreichen,
+
+b) deren Wärmeerzeugung außerhalb des innovativen KWK-Systems für die Raumheizung, die Warmwasseraufbereitung, die Kälteerzeugung oder als Prozesswärme verwendet wird und
+
+c) die, soweit sie Gas einsetzen, ausschließlich gasförmige Biomasse einsetzen; § 44b Absatz 4 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden,
 
 13. „Jahresarbeitszahl“ der Quotient aus der Summe der von den Komponenten zur Bereitstellung innovativer erneuerbarer Wärme bereitgestellten Energiemenge und der Summe der dafür eingesetzten Energiemenge in Form von Brennstoffen oder Strom in einem Kalenderjahr,
 
@@ -56,7 +70,13 @@ Im Sinn dieser Verordnung ist
 
 17. „Standort“ der Errichtungsort einer KWK-Anlage, der sich durch die postalische Adresse von anderen Standorten unterscheidet,
 
-18. „Übertragungsnetzbetreiber“ der Übertragungsnetzbetreiber im Sinn des § 3 Nummer 44 des Erneuerbare-Energien-Gesetzes, a)dessen Regelzone das Gebiet umfasst, in dem der von dem Bieter in seinem Gebot angegebene Standort der KWK-Anlage im Bundesgebiet liegt,b)dessen Regelzone das Gebiet umfasst, in dem das Anschlussnetz liegt, an das die KWK-Anlage im Staatsgebiet eines Kooperationsstaats, die über einen direkten Anschluss an ein Netz im Bundesgebiet verfügt, angeschlossen ist oderc)der die nächstgelegene Verbindungsleitung betreibt, die die Grenze zwischen der Bundesrepublik Deutschland und dem Kooperationsstaat, in dessen Staatsgebiet die KWK-Anlage errichtet wird, die über keinen direkten Anschluss an ein Netz im Bundesgebiet verfügt, quert oder überspannt und ausschließlich dem Zweck dient, die nationalen Netze dieser Staaten zu verbinden, dessen Regelzone das Gebiet umfasst, in dem der von dem Bieter in seinem Gebot angegebene Standort der KWK-Anlage im Bundesgebiet liegt, dessen Regelzone das Gebiet umfasst, in dem das Anschlussnetz liegt, an das die KWK-Anlage im Staatsgebiet eines Kooperationsstaats, die über einen direkten Anschluss an ein Netz im Bundesgebiet verfügt, angeschlossen ist oder der die nächstgelegene Verbindungsleitung betreibt, die die Grenze zwischen der Bundesrepublik Deutschland und dem Kooperationsstaat, in dessen Staatsgebiet die KWK-Anlage errichtet wird, die über keinen direkten Anschluss an ein Netz im Bundesgebiet verfügt, quert oder überspannt und ausschließlich dem Zweck dient, die nationalen Netze dieser Staaten zu verbinden,
+18. „Übertragungsnetzbetreiber“ der Übertragungsnetzbetreiber im Sinn des § 3 Nummer 44 des Erneuerbare-Energien-Gesetzes,
+
+a) dessen Regelzone das Gebiet umfasst, in dem der von dem Bieter in seinem Gebot angegebene Standort der KWK-Anlage im Bundesgebiet liegt,
+
+b) dessen Regelzone das Gebiet umfasst, in dem das Anschlussnetz liegt, an das die KWK-Anlage im Staatsgebiet eines Kooperationsstaats, die über einen direkten Anschluss an ein Netz im Bundesgebiet verfügt, angeschlossen ist oder
+
+c) der die nächstgelegene Verbindungsleitung betreibt, die die Grenze zwischen der Bundesrepublik Deutschland und dem Kooperationsstaat, in dessen Staatsgebiet die KWK-Anlage errichtet wird, die über keinen direkten Anschluss an ein Netz im Bundesgebiet verfügt, quert oder überspannt und ausschließlich dem Zweck dient, die nationalen Netze dieser Staaten zu verbinden,
 
 19. „Zuschlagswert“ der in einem bezuschlagten Gebot angegebene Gebotswert.
 
@@ -70,7 +90,13 @@ Im Sinn dieser Verordnung ist
 
 1. im Jahr 2017 100 Megawatt auf die Ausschreibung für KWK-Anlagen,
 
-2. in den Jahren 2018 bis 2025: a)150 Megawatt auf die Ausschreibungen für KWK-Anlagen undb)50 Megawatt auf die Ausschreibungen für innovative KWK-Systeme. 150 Megawatt auf die Ausschreibungen für KWK-Anlagen und 50 Megawatt auf die Ausschreibungen für innovative KWK-Systeme.
+2. in den Jahren 2018 bis 2025:
+
+a) 150 Megawatt auf die Ausschreibungen für KWK-Anlagen und
+
+b) 50 Megawatt auf die Ausschreibungen für innovative KWK-Systeme.
+
+Die Bundesregierung legt rechtzeitig einen Vorschlag für die Verteilung des jährlichen Ausschreibungsvolumens für die Jahre ab 2026 vor.
 
 (3) Das Ausschreibungsvolumen eines Gebotstermins erhöht sich um
 
@@ -78,11 +104,25 @@ Im Sinn dieser Verordnung ist
 
 2. das Ausschreibungsvolumen vorangegangener Gebotstermine, für das der Zuschlag entwertet worden ist.
 
+Das Ausschreibungsvolumen eines Gebotstermins verringert sich um
+
+1. die Gebotsmenge, die über das Ausschreibungsvolumen des vorangegangenen Gebotstermins aufgrund von § 11 Absatz 3 Satz 2 hinaus bezuschlagt wurde,
+
+2. die Gebotsmenge solcher Gebote, denen aufgrund eines gerichtlichen Rechtsbehelfs über das Ausschreibungsvolumen einer Ausschreibung hinaus nach § 22 Absatz 1 Zuschläge erteilt worden sind.
+
+Die Anpassung des Ausschreibungsvolumens nach den Sätzen 1 und 2 erfolgt gesondert für die Ausschreibungen für KWK-Anlagen und für die Ausschreibungen für innovative KWK-Systeme.
+
 (4) Abweichend von Absatz 3 verteilt die ausschreibende Stelle die Mengen, um die sich das Ausschreibungsvolumen zu einem Gebotstermin einer Ausschreibung für KWK-Anlagen erhöht oder verringert, gleichmäßig auf die nachfolgenden drei noch nicht bekanntgemachten Ausschreibungen, wenn anderenfalls
 
 1. das Ausschreibungsvolumen den Wert von 50 Megawatt unterschreitet oder
 
 2. sich das Ausschreibungsvolumen um mehr als 25 Megawatt erhöht.
+
+Satz 1 ist entsprechend anzuwenden, wenn in einem Gebotstermin einer Ausschreibung für innovative KWK-Systeme
+
+1. das Ausschreibungsvolumen den Wert von 10 Megawatt unterschreitet oder
+
+2. sich das Ausschreibungsvolumen um mehr als 10 Megawatt erhöht.
 
 (5) Liegt in zwei aufeinander folgenden Gebotsterminen der Ausschreibungen für KWK-Anlagen jeweils die Gebotsmenge aller zulässigen Gebote unter dem Ausschreibungsvolumen, verringert sich das Ausschreibungsvolumen nach Absatz 2, 3 oder 4 für den darauffolgenden Gebotstermin auf den rechnerischen Durchschnittswert der Gebotsmengen der in den beiden vorangegangenen Gebotsterminen zulässigen Gebote abzüglich 10 Prozent.
 
@@ -112,6 +152,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 2. bei einer gemeinsamen grenzüberschreitenden Ausschreibung die Bundesnetzagentur, sofern in der völkerrechtlichen Vereinbarung keine andere öffentliche oder private Stelle festgelegt worden ist.
 
+In einer völkerrechtlichen Vereinbarung kann auch festgelegt werden, dass ein Teil der Aufgaben der ausschreibenden Stelle von einer anderen privaten oder öffentlichen Stelle übernommen wird.
+
 (2) Der Kooperationsstaat muss als zuständige ausländische Stelle eine oder mehrere öffentliche oder private Stellen benennen, die die Aufgaben, die nach dieser Verordnung von der ausländischen Stelle übernommen werden können oder müssen, übernehmen.
 
 ### § 7 — Bekanntmachung
@@ -138,7 +180,13 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 3. die Vorgaben aus den völkerrechtlichen Vereinbarungen, soweit sie die Gebotsabgabe und das Zuschlagsverfahren betreffen, und
 
-4. bei einer gemeinsamen grenzüberschreitenden Ausschreibung a)die ausschreibende Stelle nach § 6 Absatz 1,b)die jeweils zuständige ausländische Stelle nach § 6 Absatz 2 sowiec)das Verfahren der Zuordnung bezuschlagter Gebote zwischen der Bundesrepublik Deutschland und dem Kooperationsstaat. die ausschreibende Stelle nach § 6 Absatz 1, die jeweils zuständige ausländische Stelle nach § 6 Absatz 2 sowie das Verfahren der Zuordnung bezuschlagter Gebote zwischen der Bundesrepublik Deutschland und dem Kooperationsstaat.
+4. bei einer gemeinsamen grenzüberschreitenden Ausschreibung
+
+a) die ausschreibende Stelle nach § 6 Absatz 1,
+
+b) die jeweils zuständige ausländische Stelle nach § 6 Absatz 2 sowie
+
+c) das Verfahren der Zuordnung bezuschlagter Gebote zwischen der Bundesrepublik Deutschland und dem Kooperationsstaat.
 
 (4) Die Bekanntmachungen erfolgen ausschließlich im öffentlichen Interesse. Die Ausschreibungen können zusätzlich durch eine ausländische Stelle auf deren Internetseite bekanntgemacht werden, sofern dies in der völkerrechtlichen Vereinbarung nach § 27 festgelegt ist.
 
@@ -146,7 +194,11 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 (1) Gebote müssen folgende Angaben enthalten:
 
-1. Name, Anschrift, Telefonnummer und E-Mail-Adresse des Bieters; sofern der Bieter keine natürliche Person ist, sind auch anzugeben: a)der Unternehmenssitz undb)der Name einer natürlichen Person, die zur Kommunikation mit der ausschreibenden Stelle und zur Vertretung des Bieters für alle Handlungen nach dieser Verordnung bevollmächtigt ist (Bevollmächtigter), der Unternehmenssitz und der Name einer natürlichen Person, die zur Kommunikation mit der ausschreibenden Stelle und zur Vertretung des Bieters für alle Handlungen nach dieser Verordnung bevollmächtigt ist (Bevollmächtigter),
+1. Name, Anschrift, Telefonnummer und E-Mail-Adresse des Bieters; sofern der Bieter keine natürliche Person ist, sind auch anzugeben:
+
+a) der Unternehmenssitz und
+
+b) der Name einer natürlichen Person, die zur Kommunikation mit der ausschreibenden Stelle und zur Vertretung des Bieters für alle Handlungen nach dieser Verordnung bevollmächtigt ist (Bevollmächtigter),
 
 2. die Angabe, ob das Gebot für die Ausschreibung für KWK-Anlagen oder die Ausschreibung für innovative KWK-Systeme abgegeben wird,
 
@@ -168,7 +220,41 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 11. die Nummern, unter denen das Projekt oder die KWK-Anlage und ihre Einheiten im Marktstammdatenregister registriert sind,
 
-12. eine Eigenerklärung des Bieters, a)dass kein wirksamer Zuschlag an dem im Gebot angegebenen Standort aus früheren Ausschreibungen besteht aa)für die KWK-Anlage, für die das Gebot abgegeben worden ist, undbb)für eine andere KWK-Anlage, sofern aaa)diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll undbbb)die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet,b)dass er oder ein mit ihm verbundenes Unternehmen zu demselben Gebotstermin kein weiteres Gebot an dem im Gebot angegebenen Standort abgegeben hat aa)für die KWK-Anlage, für die das Gebot abgegeben worden ist, undbb)für eine andere KWK-Anlage, sofern aaa)diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll undbbb)die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet,c)dass die gesamte Einspeiseleistung der KWK-Anlage nach der Aufnahme des Dauerbetriebs jederzeit durch den Netzbetreiber ferngesteuert reduziert werden kann,d)sofern ein Angebot im Rahmen der Ausschreibung für innovative KWK-Systeme abgegeben wird, dass aa)die Einspeisemenge innovativer erneuerbarer Wärme durch das innovative KWK-System pro Kalenderjahr mindestens die Anforderungen des § 19 Absatz 5 erfüllt undbb)die erzeugte innovative erneuerbare Wärme, aaa)sofern das innovative KWK-System an ein Wärmenetz angeschlossen ist, stets vollständig in das Wärmenetz eingespeist wird oderbbb)sofern das innovative KWK-System nicht an ein Wärmenetz angeschlossen ist, anderweitig, aber stets in vollem Umfang außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellt wird,e)dass der Bieter der Eigentümer der Flächen ist, auf denen die KWK-Anlage oder das innovative KWK-System errichtet oder modernisiert werden soll, oder dass er das Gebot mit Zustimmung des Eigentümers der Flächen abgibt. dass kein wirksamer Zuschlag an dem im Gebot angegebenen Standort aus früheren Ausschreibungen besteht aa)für die KWK-Anlage, für die das Gebot abgegeben worden ist, undbb)für eine andere KWK-Anlage, sofern aaa)diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll undbbb)die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet, für die KWK-Anlage, für die das Gebot abgegeben worden ist, und für eine andere KWK-Anlage, sofern aaa)diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll undbbb)die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet, diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll und die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet, dass er oder ein mit ihm verbundenes Unternehmen zu demselben Gebotstermin kein weiteres Gebot an dem im Gebot angegebenen Standort abgegeben hat aa)für die KWK-Anlage, für die das Gebot abgegeben worden ist, undbb)für eine andere KWK-Anlage, sofern aaa)diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll undbbb)die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet, für die KWK-Anlage, für die das Gebot abgegeben worden ist, und für eine andere KWK-Anlage, sofern aaa)diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll undbbb)die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet, diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll und die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet, dass die gesamte Einspeiseleistung der KWK-Anlage nach der Aufnahme des Dauerbetriebs jederzeit durch den Netzbetreiber ferngesteuert reduziert werden kann, sofern ein Angebot im Rahmen der Ausschreibung für innovative KWK-Systeme abgegeben wird, dass aa)die Einspeisemenge innovativer erneuerbarer Wärme durch das innovative KWK-System pro Kalenderjahr mindestens die Anforderungen des § 19 Absatz 5 erfüllt undbb)die erzeugte innovative erneuerbare Wärme, aaa)sofern das innovative KWK-System an ein Wärmenetz angeschlossen ist, stets vollständig in das Wärmenetz eingespeist wird oderbbb)sofern das innovative KWK-System nicht an ein Wärmenetz angeschlossen ist, anderweitig, aber stets in vollem Umfang außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellt wird, die Einspeisemenge innovativer erneuerbarer Wärme durch das innovative KWK-System pro Kalenderjahr mindestens die Anforderungen des § 19 Absatz 5 erfüllt und die erzeugte innovative erneuerbare Wärme, aaa)sofern das innovative KWK-System an ein Wärmenetz angeschlossen ist, stets vollständig in das Wärmenetz eingespeist wird oderbbb)sofern das innovative KWK-System nicht an ein Wärmenetz angeschlossen ist, anderweitig, aber stets in vollem Umfang außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellt wird, sofern das innovative KWK-System an ein Wärmenetz angeschlossen ist, stets vollständig in das Wärmenetz eingespeist wird oder sofern das innovative KWK-System nicht an ein Wärmenetz angeschlossen ist, anderweitig, aber stets in vollem Umfang außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellt wird, dass der Bieter der Eigentümer der Flächen ist, auf denen die KWK-Anlage oder das innovative KWK-System errichtet oder modernisiert werden soll, oder dass er das Gebot mit Zustimmung des Eigentümers der Flächen abgibt.
+12. eine Eigenerklärung des Bieters,
+
+a) dass kein wirksamer Zuschlag an dem im Gebot angegebenen Standort aus früheren Ausschreibungen besteht
+
+aa) für die KWK-Anlage, für die das Gebot abgegeben worden ist, und
+
+bb) für eine andere KWK-Anlage, sofern
+
+aaa) diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll und
+
+bbb) die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet,
+
+b) dass er oder ein mit ihm verbundenes Unternehmen zu demselben Gebotstermin kein weiteres Gebot an dem im Gebot angegebenen Standort abgegeben hat
+
+aa) für die KWK-Anlage, für die das Gebot abgegeben worden ist, und
+
+bb) für eine andere KWK-Anlage, sofern
+
+aaa) diese innerhalb eines Zeitraums von zwölf Monaten mit der KWK-Anlage, für die das Gebot abgegeben worden ist, an dem im Gebot angegebenen Standort den Dauerbetrieb aufnehmen soll und
+
+bbb) die Summe der elektrischen Leistung dieser anderen KWK-Anlage und der elektrischen Leistung der KWK-Anlage, für die das Gebot abgegeben worden ist, in den Fällen der Ausschreibungen für KWK-Anlagen 50 Megawatt und in den Fällen der Ausschreibungen für innovative KWK-Systeme 10 Megawatt überschreitet,
+
+c) dass die gesamte Einspeiseleistung der KWK-Anlage nach der Aufnahme des Dauerbetriebs jederzeit durch den Netzbetreiber ferngesteuert reduziert werden kann,
+
+d) sofern ein Angebot im Rahmen der Ausschreibung für innovative KWK-Systeme abgegeben wird, dass
+
+aa) die Einspeisemenge innovativer erneuerbarer Wärme durch das innovative KWK-System pro Kalenderjahr mindestens die Anforderungen des § 19 Absatz 5 erfüllt und
+
+bb) die erzeugte innovative erneuerbare Wärme,
+
+aaa) sofern das innovative KWK-System an ein Wärmenetz angeschlossen ist, stets vollständig in das Wärmenetz eingespeist wird oder
+
+bbb) sofern das innovative KWK-System nicht an ein Wärmenetz angeschlossen ist, anderweitig, aber stets in vollem Umfang außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellt wird,
+
+e) dass der Bieter der Eigentümer der Flächen ist, auf denen die KWK-Anlage oder das innovative KWK-System errichtet oder modernisiert werden soll, oder dass er das Gebot mit Zustimmung des Eigentümers der Flächen abgibt.
 
 (2) Die Gebote müssen der ausschreibenden Stelle spätestens am jeweiligen Gebotstermin zugegangen sein.
 
@@ -177,6 +263,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 1. für die Ausschreibung für KWK-Anlagen eine Gebotsmenge von 50 000 Kilowatt elektrischer KWK-Leistung und
 
 2. für die Ausschreibung für innovative KWK-Systeme eine Gebotsmenge von 10 000 Kilowatt elektrischer KWK-Leistung.
+
+Abweichend von Satz 1 darf ein Gebot eine Gebotsmenge von weniger als 500 Kilowatt elektrischer KWK-Leistung umfassen, wenn die elektrische Leistung des Generators weniger als 500 Kilowatt beträgt, die elektrische Leistung der KWK-Anlage jedoch über 500 Kilowatt liegt.
 
 (4) Bieter dürfen in einer Ausschreibung mehrere Gebote für unterschiedliche KWK-Anlagen abgeben. In diesem Fall müssen sie ihre Gebote nummerieren und eindeutig kennzeichnen, welche Nachweise zu welchem Gebot gehören. Die Abgabe mehrerer Gebote für eine KWK-Anlage ist unzulässig.
 
@@ -246,7 +334,11 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 3. der Gebotswert des Gebots den für die jeweilige Ausschreibung geltenden Höchstwert überschreitet,
 
-4. die elektrische Leistung der KWK-Anlagen, sofern kein Fall des § 8 Absatz 3 Satz 2 vorliegt, in den Fällen der Ausschreibungen a)für KWK-Anlagen nicht zwischen mehr als 500 Kilowatt bis einschließlich 50 000 Kilowatt liegt,b)für innovative KWK-Systeme nicht zwischen mehr als 500 bis einschließlich 10 000 Kilowatt liegt, für KWK-Anlagen nicht zwischen mehr als 500 Kilowatt bis einschließlich 50 000 Kilowatt liegt, für innovative KWK-Systeme nicht zwischen mehr als 500 bis einschließlich 10 000 Kilowatt liegt,
+4. die elektrische Leistung der KWK-Anlagen, sofern kein Fall des § 8 Absatz 3 Satz 2 vorliegt, in den Fällen der Ausschreibungen
+
+a) für KWK-Anlagen nicht zwischen mehr als 500 Kilowatt bis einschließlich 50 000 Kilowatt liegt,
+
+b) für innovative KWK-Systeme nicht zwischen mehr als 500 bis einschließlich 10 000 Kilowatt liegt,
 
 5. das Gebot Bedingungen, Befristungen oder sonstige Nebenabreden enthält,
 
@@ -254,7 +346,11 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 7. in dem Gebot oder den nach § 8 Absatz 1 Nummer 12 abzugebenden Eigenerklärungen unrichtige Angaben gemacht worden sind,
 
-8. der im Gebot angegebene Standort a)der KWK-Anlage in einem Mitgliedstaat liegt, der kein Kooperationsstaat der Bundesrepublik Deutschland ist, oderb)des innovativen KWK-Systems nicht im Bundesgebiet liegt oder der KWK-Anlage in einem Mitgliedstaat liegt, der kein Kooperationsstaat der Bundesrepublik Deutschland ist, oder des innovativen KWK-Systems nicht im Bundesgebiet liegt oder
+8. der im Gebot angegebene Standort
+
+a) der KWK-Anlage in einem Mitgliedstaat liegt, der kein Kooperationsstaat der Bundesrepublik Deutschland ist, oder
+
+b) des innovativen KWK-Systems nicht im Bundesgebiet liegt oder
 
 9. sie für die KWK-Anlage bereits nach dem Erneuerbare-Energien-Gesetz einen Zuschlag erteilt hat.
 
@@ -262,13 +358,23 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 1. an dem in dem Gebot angegebenen Standort bereits eine KWK-Anlage in Betrieb genommen worden ist und für Strom aus dieser Anlage eine Zahlung nach den §§ 6 bis 8b des Kraft-Wärme-Kopplungsgesetzes oder nach dem Fördersystem des Kooperationsstaats in Anspruch genommen worden ist oder
 
-2. der in dem Gebot angegebene Standort übereinstimmt mit dem in einem anderen a)Gebot in derselben Ausschreibung angegebenen Standort oderb)bezuschlagten Gebot in einer vorangegangenen Ausschreibung angegebenen Standort, sofern der Zuschlag nicht entwertet worden ist. Gebot in derselben Ausschreibung angegebenen Standort oder bezuschlagten Gebot in einer vorangegangenen Ausschreibung angegebenen Standort, sofern der Zuschlag nicht entwertet worden ist.
+2. der in dem Gebot angegebene Standort übereinstimmt mit dem in einem anderen
+
+a) Gebot in derselben Ausschreibung angegebenen Standort oder
+
+b) bezuschlagten Gebot in einer vorangegangenen Ausschreibung angegebenen Standort, sofern der Zuschlag nicht entwertet worden ist.
+
+Ein Ausschluss von Geboten nach Satz 1 Nummer 1 oder Nummer 2 Buchstabe b ist nicht zulässig, wenn zu einer Anlage weitere Anlagen zugebaut werden sollen oder eine bestehende Anlage modernisiert werden soll und hierfür Gebote abgegeben werden.
 
 ### § 13 — Ausschluss von Bietern
 
 (1) Die ausschreibende Stelle muss Bieter und deren Gebote von dem Zuschlagsverfahren ausschließen, wenn
 
-1. der Bieter a)vorsätzlich oder grob fahrlässig Gebote unter falschen Angaben oder unter Vorlage falscher Nachweise in dieser oder einer vorangegangenen Ausschreibung abgegeben hat oderb)mit anderen Bietern Absprachen über die Gebotswerte der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote getroffen hat oder vorsätzlich oder grob fahrlässig Gebote unter falschen Angaben oder unter Vorlage falscher Nachweise in dieser oder einer vorangegangenen Ausschreibung abgegeben hat oder mit anderen Bietern Absprachen über die Gebotswerte der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote getroffen hat oder
+1. der Bieter
+
+a) vorsätzlich oder grob fahrlässig Gebote unter falschen Angaben oder unter Vorlage falscher Nachweise in dieser oder einer vorangegangenen Ausschreibung abgegeben hat oder
+
+b) mit anderen Bietern Absprachen über die Gebotswerte der in dieser oder einer vorangegangenen Ausschreibung abgegebenen Gebote getroffen hat oder
 
 2. die Gebotsmengen mehrerer Zuschläge eines Bieters aus mindestens zwei vorangegangenen Ausschreibungen nach § 16 Absatz 1 Nummer 1 vollständig entwertet worden sind.
 
@@ -294,7 +400,15 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 1. dem Gebotstermin der Ausschreibung und die bezuschlagten Gebotsmengen,
 
-2. den Namen der Bieter, die einen Zuschlag erhalten haben, mit a)dem jeweils in dem Gebot angegebenen Standort,b)den jeweils in dem Gebot angegebenen Nummern, unter denen das Projekt, die KWK-Anlage, das innovative KWK-System sowie die jeweiligen Einheiten im Marktstammdatenregister registriert sind,c)der Nummer des Gebots, sofern ein Bieter mehrere Gebote abgegeben hat, undd)einer eindeutigen Zuschlagsnummer, dem jeweils in dem Gebot angegebenen Standort, den jeweils in dem Gebot angegebenen Nummern, unter denen das Projekt, die KWK-Anlage, das innovative KWK-System sowie die jeweiligen Einheiten im Marktstammdatenregister registriert sind, der Nummer des Gebots, sofern ein Bieter mehrere Gebote abgegeben hat, und einer eindeutigen Zuschlagsnummer,
+2. den Namen der Bieter, die einen Zuschlag erhalten haben, mit
+
+a) dem jeweils in dem Gebot angegebenen Standort,
+
+b) den jeweils in dem Gebot angegebenen Nummern, unter denen das Projekt, die KWK-Anlage, das innovative KWK-System sowie die jeweiligen Einheiten im Marktstammdatenregister registriert sind,
+
+c) der Nummer des Gebots, sofern ein Bieter mehrere Gebote abgegeben hat, und
+
+d) einer eindeutigen Zuschlagsnummer,
 
 3. dem niedrigsten und höchsten Gebotswert, die einen Zuschlag erhalten haben,
 
@@ -318,7 +432,11 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 3. wenn der Zuschlag durch Verbrauch der insgesamt nach § 19 Absatz 2 Satz 1 förderfähigen Vollbenutzungsstunden, durch Zeitablauf oder auf sonstige Weise seine Wirksamkeit verliert,
 
-4. wenn in den Fällen der Ausschreibungen a)für KWK-Anlagen die elektrische Leistung der KWK-Anlage mit Aufnahme des Dauerbetriebs bei 500 Kilowatt oder darunter oder oberhalb von 50 Megawatt liegt,b)für innovative KWK-Systeme die elektrische Leistung der KWK-Anlage des innovativen KWK-Systems mit Aufnahme des Dauerbetriebs bei 500 Kilowatt oder darunter oder oberhalb von 10 Megawatt liegt, für KWK-Anlagen die elektrische Leistung der KWK-Anlage mit Aufnahme des Dauerbetriebs bei 500 Kilowatt oder darunter oder oberhalb von 50 Megawatt liegt, für innovative KWK-Systeme die elektrische Leistung der KWK-Anlage des innovativen KWK-Systems mit Aufnahme des Dauerbetriebs bei 500 Kilowatt oder darunter oder oberhalb von 10 Megawatt liegt,
+4. wenn in den Fällen der Ausschreibungen
+
+a) für KWK-Anlagen die elektrische Leistung der KWK-Anlage mit Aufnahme des Dauerbetriebs bei 500 Kilowatt oder darunter oder oberhalb von 50 Megawatt liegt,
+
+b) für innovative KWK-Systeme die elektrische Leistung der KWK-Anlage des innovativen KWK-Systems mit Aufnahme des Dauerbetriebs bei 500 Kilowatt oder darunter oder oberhalb von 10 Megawatt liegt,
 
 5. wenn der Anspruch auf Zuschlagszahlung in zwei Kalenderjahren nach § 19 Absatz 3 Satz 1 Nummer 1 oder Nummer 2 entfallen ist oder
 
@@ -335,6 +453,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 1. der Bieter der ausschreibenden Stelle die Übertragung angezeigt hat und
 
 2. der Dritte die Eigenerklärungen nach § 8 Absatz 1 Nummer 12 gegenüber der ausschreibenden Stelle abgegeben hat.
+
+Mit dem Wirksamwerden der Übertragung tritt der Dritte in sämtliche Rechte und Pflichten des Bieters nach dieser Verordnung ein. Eine Übertragung von Zuschlägen auf andere KWK-Anlagen oder innovative KWK-Systeme und andere Standorte ist nicht zulässig.
 
 ### § 18 — Erlöschen und Rückgabe von Zuschlägen
 
@@ -358,6 +478,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 2. bei innovativen KWK-Systemen nach § 5 Absatz 2, § 8b des Kraft-Wärme-Kopplungsgesetzes für 45 000 Vollbenutzungsstunden der Gebotsmenge.
 
+Pro Kalenderjahr wird der Zuschlag für höchstens 3 500 Vollbenutzungsstunden der Gebotsmenge gezahlt. Wird die Anzahl der nach Satz 2 förderfähigen Vollbenutzungsstunden in einem Kalenderjahr nicht ausgeschöpft, kann die Zuschlagszahlung innerhalb von 30 Jahren nach Aufnahme oder Wiederaufnahme des Dauerbetriebs, jedoch für höchstens 3 500 Vollbenutzungsstunden pro Kalenderjahr, in Anspruch genommen werden. Ist die im Zulassungsbescheid des Bundesamtes für Wirtschaft und Ausfuhrkontrolle festgestellte elektrische KWK-Leistung der KWK-Anlage kleiner als die Gebotsmenge, wird der Zuschlag für die nach Satz 1 förderfähigen Vollbenutzungsstunden der im Zulassungsbescheid festgestellten elektrischen KWK-Leistung der KWK-Anlage gezahlt.
+
 (3) Der Anspruch auf Zuschlagszahlung entfällt für dasjenige Kalenderjahr,
 
 1. in dem nicht der gesamte in der KWK-Anlage oder dem innovativen KWK-System erzeugte Strom in ein Netz der allgemeinen Versorgung eingespeist worden ist,
@@ -366,6 +488,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 3. für das der Nachweis nach § 20 Absatz 2 nicht oder nicht rechtzeitig erbracht worden ist oder unzutreffend ist.
 
+Abweichend von Satz 1 Nummer 1 darf der in der KWK-Anlage oder dem innovativen KWK-System erzeugte Strom auch in ein geschlossenes Verteilernetz eingespeist werden. Im Fall des Satzes 2 ist der in der KWK-Anlage oder dem innovativen KWK-System erzeugte Strom so zu behandeln, als wäre er in das Netz der allgemeinen Versorgung eingespeist worden.
+
 (4) Der Zuschlagswert verringert sich für das jeweilige Kalenderjahr für die Anzahl der Vollbenutzungsstunden in Höhe des in dem Kalendermonat erzeugten KWK-Stroms auf null, in dem die KWK-Anlage oder das innovative KWK-System entgegen der nach § 8 Absatz 1 Nummer 12 Buchstabe c abgegebenen Eigenerklärung bei Abruf des Netzbetreibers nicht in der Lage ist, die gesamte Einspeiseleistung durch den Netzbetreiber ferngesteuert zu reduzieren.
 
 (5) Der Zuschlagswert verringert sich für das jeweilige Kalenderjahr für jeweils 300 Vollbenutzungsstunden auf null für jeden Prozentpunkt, um welchen
@@ -373,6 +497,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 1. bei Zuschlägen, die in einem Ausschreibungstermin in den Kalenderjahren 2017 bis 2020 erteilt wurden, die tatsächliche Einspeisung innovativer erneuerbarer Wärme in ein Wärmenetz durch das innovative KWK-System innerhalb dieses Kalenderjahres einen Anteil an der Referenzwärme von 30 Prozent unterschreitet, wobei in den ersten fünf Kalenderjahren ab Aufnahme des Dauerbetriebs des innovativen KWK-Systems die Bereitstellung erneuerbarer Wärme aus der Verbrennung von Biomethan in der KWK-Anlage des innovativen KWK-Systems in Höhe von maximal 5 Prozentpunkten angerechnet wird,
 
 2. bei Zuschlägen, die in einem Ausschreibungstermin ab dem Jahr 2021 erteilt wurden, die tatsächliche Einspeisung innovativer erneuerbarer Wärme in ein Wärmenetz durch das innovative KWK-System innerhalb dieses Kalenderjahres einen Anteil an der Referenzwärme von 35 Prozent unterschreitet, wobei in den ersten fünf Kalenderjahren ab Aufnahme des Dauerbetriebs des innovativen KWK-Systems die Bereitstellung erneuerbarer Wärme aus der Verbrennung von Biomethan in der KWK-Anlage des innovativen KWK-Systems in Höhe von maximal 5 Prozentpunkten angerechnet wird.
+
+In sonstigen Fällen, in denen kein Anschluss des innovativen KWK-Systems an ein Wärmenetz erfolgt, ist Satz 1 mit der Maßgabe anzuwenden, dass anstelle der Einspeisung in ein Wärmenetz die anderweitige Wärmebereitstellung für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder Prozesswärme maßgeblich ist. In dem Kalenderjahr, in dem die KWK-Anlage in Betrieb genommen wird, sind die Sätze 1 und 2 mit der Maßgabe entsprechend anzuwenden, dass für dieses Kalenderjahr anstelle des Wertes von 30 Prozent ein Wert von 2,5 Prozent pro Kalendermonat und anstelle des Wertes von 35 Prozent ein Wert von 2,92 Prozent pro Kalendermonat, der nach der Inbetriebnahme für dieses Kalenderjahr verbleibt, anzusetzen ist.
 
 (6) Entgegen den Absätzen 2 bis 5 erhaltene Zahlungen sind dem zur Auszahlung der Zuschlagszahlung verpflichteten Netzbetreiber vollumfänglich zurückzugewähren; die Einrede der Entreicherung ist ausgeschlossen. Die Netzbetreiber müssen die nach Satz 1 erhaltenen Zahlungen als Einnahmen im Rahmen des Belastungsausgleichs nach § 28 des Kraft-Wärme-Kopplungsgesetzes verbuchen.
 
@@ -392,11 +518,23 @@ Der Höchstwert in den Ausschreibungen beträgt für
 
 3. Aufnahme des Dauerbetriebs der Komponenten zur Bereitstellung innovativer erneuerbarer Wärme des innovativen KWK-Systems.
 
+Die Mitteilung nach Satz 1 hat mittels eines von der ausschreibenden Stelle veröffentlichten Formulars zu erfolgen. Wurde der Dauerbetrieb der Komponenten zur Bereitstellung innovativer erneuerbarer Wärme des innovativen KWK-Systems aufgenommen, ist zusätzlich anzugeben, ob und in welcher Höhe eine investive Förderung nach den Richtlinien zur Förderung der Nutzung erneuerbarer Energien im Wärmemarkt oder nach der Bundesförderung für effiziente Wärmenetze in Anspruch genommen wurde. Die Mitteilung nach Satz 4 hat zusätzlich gegenüber dem zuständigen Netzbetreiber zu erfolgen.
+
 (2) Während der Dauer der Zuschlagszahlung ist dem Bundesamt für Wirtschaft und Ausfuhrkontrolle und dem zur Zuschlagszahlung verpflichteten Netzbetreiber jeweils bis zum 31. März des darauffolgenden Kalenderjahres vorzulegen
 
 1. von den Betreibern von KWK-Anlagen der Nachweis, dass die KWK-Anlage innerhalb des vorherigen Kalenderjahres hocheffizient betrieben worden ist,
 
-2. von den Betreibern innovativer KWK-Systeme a)der Nachweis, dass die KWK-Anlage des innovativen KWK-Systems innerhalb des vorherigen Kalenderjahres hocheffizient betrieben worden ist,b)der Nachweis über den Anteil der tatsächlich innerhalb des vorherigen Kalenderjahres in ein Wärmenetz eingespeisten oder anderweitig außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellten innovativen erneuerbaren Wärme des innovativen KWK-Systems an der Referenzwärme, aufgeschlüsselt nach innovativer erneuerbarer Wärme und erneuerbarer Wärme aus der Verbrennung von Biomethan im Sinn des § 3 Nummer 13 des Erneuerbare-Energien-Gesetzes in der KWK-Anlage des innovativen KWK-Systems,c)im Fall der Erzeugung erneuerbarer Wärme aus der Verbrennung von Biomethan in der KWK-Anlage des innovativen KWK-Systems, der Nachweis über den Einsatz von Biomethan im Sinn des § 3 Nummer 13 des Erneuerbare-Energien-Gesetzes, undd)der Nachweis zur Erfüllung der Voraussetzungen des § 2 Nummer 12 Buchstabe c. der Nachweis, dass die KWK-Anlage des innovativen KWK-Systems innerhalb des vorherigen Kalenderjahres hocheffizient betrieben worden ist, der Nachweis über den Anteil der tatsächlich innerhalb des vorherigen Kalenderjahres in ein Wärmenetz eingespeisten oder anderweitig außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellten innovativen erneuerbaren Wärme des innovativen KWK-Systems an der Referenzwärme, aufgeschlüsselt nach innovativer erneuerbarer Wärme und erneuerbarer Wärme aus der Verbrennung von Biomethan im Sinn des § 3 Nummer 13 des Erneuerbare-Energien-Gesetzes in der KWK-Anlage des innovativen KWK-Systems, im Fall der Erzeugung erneuerbarer Wärme aus der Verbrennung von Biomethan in der KWK-Anlage des innovativen KWK-Systems, der Nachweis über den Einsatz von Biomethan im Sinn des § 3 Nummer 13 des Erneuerbare-Energien-Gesetzes, und der Nachweis zur Erfüllung der Voraussetzungen des § 2 Nummer 12 Buchstabe c.
+2. von den Betreibern innovativer KWK-Systeme
+
+a) der Nachweis, dass die KWK-Anlage des innovativen KWK-Systems innerhalb des vorherigen Kalenderjahres hocheffizient betrieben worden ist,
+
+b) der Nachweis über den Anteil der tatsächlich innerhalb des vorherigen Kalenderjahres in ein Wärmenetz eingespeisten oder anderweitig außerhalb des innovativen KWK-Systems für Raumheizung, Warmwasserbereitung, Kälteerzeugung oder als Prozesswärme bereitgestellten innovativen erneuerbaren Wärme des innovativen KWK-Systems an der Referenzwärme, aufgeschlüsselt nach innovativer erneuerbarer Wärme und erneuerbarer Wärme aus der Verbrennung von Biomethan im Sinn des § 3 Nummer 13 des Erneuerbare-Energien-Gesetzes in der KWK-Anlage des innovativen KWK-Systems,
+
+c) im Fall der Erzeugung erneuerbarer Wärme aus der Verbrennung von Biomethan in der KWK-Anlage des innovativen KWK-Systems, der Nachweis über den Einsatz von Biomethan im Sinn des § 3 Nummer 13 des Erneuerbare-Energien-Gesetzes, und
+
+d) der Nachweis zur Erfüllung der Voraussetzungen des § 2 Nummer 12 Buchstabe c.
+
+Die Nachweise nach Satz 1 müssen von einem Wirtschaftsprüfer, einer Wirtschaftsprüfungsgesellschaft, einem vereidigten Buchprüfer oder einer Buchprüfungsgesellschaft geprüft sein. § 30 Absatz 2 Satz 2 und 3 und Absatz 3 des Kraft-Wärme-Kopplungsgesetzes ist entsprechend anzuwenden. Die Nachweise nach Satz 1 Nummer 2 müssen für jede Komponente des innovativen KWK-Systems die bereitgestellte Energiemenge jeweils aufgeschlüsselt nach Wärme und Strom sowie die dafür eingesetzte Energiemenge jeweils aufgeschlüsselt nach Brennstoffen und Strom umfassen. Die Sätze 2 und 3 sind nicht anzuwenden bei KWK-Anlagen und innovativen KWK-Systemen mit einer elektrischen KWK-Leistung bis zu 2 Megawatt.
 
 (3) Soweit es für die Überprüfung der Angaben nach Absatz 2 erforderlich ist, ist § 11 Absatz 1 des Kraft-Wärme-Kopplungsgesetzes entsprechend anzuwenden.
 
@@ -431,6 +569,8 @@ Der Höchstwert in den Ausschreibungen beträgt für
 3. abzüglich der vor Ablauf des 52. auf die Bekanntgabe des Zuschlags nach § 15 Absatz 2 folgenden Monats in Dauerbetrieb genommenen elektrischen KWK-Leistung multipliziert mit 50 Euro pro Kilowatt oder
 
 4. abzüglich der vor Ablauf des 54. auf die Bekanntgabe des Zuschlags nach § 15 Absatz 2 folgenden Monats in Dauerbetrieb genommenen elektrischen KWK-Leistung multipliziert mit 66 Euro pro Kilowatt.
+
+Die Höhe der Pönale nach Absatz 1 Nummer 3 berechnet sich aus der Gebotsmenge des bezuschlagten Gebots multipliziert mit 1 Euro für jede nicht oder nicht rechtzeitig erfolgte Jahresmeldung. Die Höhe der Pönale nach Absatz 1 Nummer 4 berechnet sich aus der Gebotsmenge des bezuschlagten Gebots multipliziert mit 70 Euro pro Kilowatt elektrischer KWK-Leistung.
 
 (3) Die Forderung nach Absatz 1 muss durch Überweisung eines entsprechenden Geldbetrages auf ein Geldkonto des Übertragungsnetzbetreibers erfüllt werden. Dabei ist die Zuschlagsnummer des Gebots zu übermitteln, für das die Pönale geleistet wird.
 
@@ -482,13 +622,39 @@ Die ausschreibende Stelle darf Festlegungen nach § 29 Absatz 1 des Energiewirts
 
 (1) Voraussetzung für den Anspruch auf Zuschlagszahlung eines innovativen KWK-Systems ist die Zulassung durch das Bundesamt für Wirtschaft und Ausfuhrkontrolle. Die Zulassung ist beim Bundesamt für Wirtschaft und Ausfuhrkontrolle zu beantragen. Das Bundesamt für Wirtschaft und Ausfuhrkontrolle erteilt die Zulassung, wenn
 
-1. die KWK-Anlage des innovativen KWK-Systems a)eine neue KWK-Anlage ist oderb)eine modernisierte KWK-Anlage ist und aa)die Kosten der Modernisierung der wesentlichen die Effizienz bestimmenden Anlagenteile mindestens 50 Prozent derjenigen Kosten betragen, die die Neuerrichtung einer KWK-Anlage mit gleicher Leistung nach aktuellem Stand der Technik gekostet hätte, undbb)die Modernisierung frühestens zehn Jahre nach der erstmaligen Aufnahme des Dauerbetriebs der KWK-Anlage oder nach der Wiederaufnahme des Dauerbetriebs einer bereits modernisierten Anlage erfolgt undc)die übrigen Voraussetzungen für die Zulassung von neuen oder modernisierten KWK-Anlagen nach § 10 Absatz 1 des Kraft-Wärme-Kopplungsgesetzes erfüllt, eine neue KWK-Anlage ist oder eine modernisierte KWK-Anlage ist und aa)die Kosten der Modernisierung der wesentlichen die Effizienz bestimmenden Anlagenteile mindestens 50 Prozent derjenigen Kosten betragen, die die Neuerrichtung einer KWK-Anlage mit gleicher Leistung nach aktuellem Stand der Technik gekostet hätte, undbb)die Modernisierung frühestens zehn Jahre nach der erstmaligen Aufnahme des Dauerbetriebs der KWK-Anlage oder nach der Wiederaufnahme des Dauerbetriebs einer bereits modernisierten Anlage erfolgt und die Kosten der Modernisierung der wesentlichen die Effizienz bestimmenden Anlagenteile mindestens 50 Prozent derjenigen Kosten betragen, die die Neuerrichtung einer KWK-Anlage mit gleicher Leistung nach aktuellem Stand der Technik gekostet hätte, und die Modernisierung frühestens zehn Jahre nach der erstmaligen Aufnahme des Dauerbetriebs der KWK-Anlage oder nach der Wiederaufnahme des Dauerbetriebs einer bereits modernisierten Anlage erfolgt und die übrigen Voraussetzungen für die Zulassung von neuen oder modernisierten KWK-Anlagen nach § 10 Absatz 1 des Kraft-Wärme-Kopplungsgesetzes erfüllt,
+1. die KWK-Anlage des innovativen KWK-Systems
 
-2. die Komponenten zur Bereitstellung innovativer erneuerbarer Wärme des innovativen KWK-Systems a)fabrikneu sind,b)ausreichend dimensioniert sind, um im Auslegungszustand mit dem innovativen KWK-System pro Kalenderjahr mindestens 30 Prozent der Referenzwärme als innovative erneuerbare Wärme bereitzustellen,c)die jeweils geltenden technischen Anforderungen der Richtlinien zur Förderung von Maßnahmen zur Nutzung erneuerbarer Energien im Wärmemarkt erfüllen undd)nur einer KWK-Anlage zugeordnet sind, fabrikneu sind, ausreichend dimensioniert sind, um im Auslegungszustand mit dem innovativen KWK-System pro Kalenderjahr mindestens 30 Prozent der Referenzwärme als innovative erneuerbare Wärme bereitzustellen, die jeweils geltenden technischen Anforderungen der Richtlinien zur Förderung von Maßnahmen zur Nutzung erneuerbarer Energien im Wärmemarkt erfüllen und nur einer KWK-Anlage zugeordnet sind,
+a) eine neue KWK-Anlage ist oder
+
+b) eine modernisierte KWK-Anlage ist und
+
+aa) die Kosten der Modernisierung der wesentlichen die Effizienz bestimmenden Anlagenteile mindestens 50 Prozent derjenigen Kosten betragen, die die Neuerrichtung einer KWK-Anlage mit gleicher Leistung nach aktuellem Stand der Technik gekostet hätte, und
+
+bb) die Modernisierung frühestens zehn Jahre nach der erstmaligen Aufnahme des Dauerbetriebs der KWK-Anlage oder nach der Wiederaufnahme des Dauerbetriebs einer bereits modernisierten Anlage erfolgt und
+
+c) die übrigen Voraussetzungen für die Zulassung von neuen oder modernisierten KWK-Anlagen nach § 10 Absatz 1 des Kraft-Wärme-Kopplungsgesetzes erfüllt,
+
+2. die Komponenten zur Bereitstellung innovativer erneuerbarer Wärme des innovativen KWK-Systems
+
+a) fabrikneu sind,
+
+b) ausreichend dimensioniert sind, um im Auslegungszustand mit dem innovativen KWK-System pro Kalenderjahr mindestens 30 Prozent der Referenzwärme als innovative erneuerbare Wärme bereitzustellen,
+
+c) die jeweils geltenden technischen Anforderungen der Richtlinien zur Förderung von Maßnahmen zur Nutzung erneuerbarer Energien im Wärmemarkt erfüllen und
+
+d) nur einer KWK-Anlage zugeordnet sind,
 
 3. die KWK-Anlage und die Komponenten zur Bereitstellung innovativer erneuerbarer Wärme des innovativen KWK-Systems am gleichen Wärmenetz angeschlossen sind oder zwischen beiden eine wärmetechnische Direktleitung besteht,
 
-4. die einzelnen Komponenten des innovativen KWK-Systems a)gemeinsam geregelt und gesteuert werden undb)durch mess- und eichrechtskonforme Messeinrichtungen dazu in der Lage sind, zu messen aa)für jeden Monat die eingesetzten Brennstoffe und die bereitgestellte Wärme sowiebb)für jedes 15-Minuten-Intervall die eingesetzte und die erzeugte Strommenge, gemeinsam geregelt und gesteuert werden und durch mess- und eichrechtskonforme Messeinrichtungen dazu in der Lage sind, zu messen aa)für jeden Monat die eingesetzten Brennstoffe und die bereitgestellte Wärme sowiebb)für jedes 15-Minuten-Intervall die eingesetzte und die erzeugte Strommenge, für jeden Monat die eingesetzten Brennstoffe und die bereitgestellte Wärme sowie für jedes 15-Minuten-Intervall die eingesetzte und die erzeugte Strommenge,
+4. die einzelnen Komponenten des innovativen KWK-Systems
+
+a) gemeinsam geregelt und gesteuert werden und
+
+b) durch mess- und eichrechtskonforme Messeinrichtungen dazu in der Lage sind, zu messen
+
+aa) für jeden Monat die eingesetzten Brennstoffe und die bereitgestellte Wärme sowie
+
+bb) für jedes 15-Minuten-Intervall die eingesetzte und die erzeugte Strommenge,
 
 5. das innovative KWK-System technisch dazu in der Lage ist, die Wärmeleistung, die aus dem KWK-Prozess maximal ausgekoppelt werden kann, zu mindestens 30 Prozent mit einem mit der Anlage verbundenen elektrischen Wärmeerzeuger zu erzeugen.
 
@@ -580,7 +746,17 @@ Für Strom aus KWK-Anlagen im Bundesgebiet darf eine Zahlung nach dem geöffnete
 
 4. der Betreiber der KWK-Anlage seinen Anspruch nach § 18 der Stromnetzentgeltverordnung nicht geltend machen darf,
 
-5. die KWK-Anlage a)die Anforderungen nach § 9 Absatz 1, 1a oder 2 des Erneuerbare-Energien-Gesetzes erfüllt,b)Strom auf der Basis von Abfall, Abwärme, Biomasse oder gasförmigen oder flüssigen Brennstoffen gewinnt,c)hocheffizient ist,d)keine bestehende Fernwärmeversorgung aus KWK-Anlagen verdrängt unde)eine elektrische Leistung von höchstens 50 Megawatt aufweist und die Anforderungen nach § 9 Absatz 1, 1a oder 2 des Erneuerbare-Energien-Gesetzes erfüllt, Strom auf der Basis von Abfall, Abwärme, Biomasse oder gasförmigen oder flüssigen Brennstoffen gewinnt, hocheffizient ist, keine bestehende Fernwärmeversorgung aus KWK-Anlagen verdrängt und eine elektrische Leistung von höchstens 50 Megawatt aufweist und
+5. die KWK-Anlage
+
+a) die Anforderungen nach § 9 Absatz 1, 1a oder 2 des Erneuerbare-Energien-Gesetzes erfüllt,
+
+b) Strom auf der Basis von Abfall, Abwärme, Biomasse oder gasförmigen oder flüssigen Brennstoffen gewinnt,
+
+c) hocheffizient ist,
+
+d) keine bestehende Fernwärmeversorgung aus KWK-Anlagen verdrängt und
+
+e) eine elektrische Leistung von höchstens 50 Megawatt aufweist und
 
 6. der Betreiber der KWK-Anlage eine Eigenerklärung gegenüber dem zuständigen Netzbetreiber abzugeben hat, dass die gesamte Einspeiseleistung der KWK-Anlage jederzeit durch den Netzbetreiber ferngesteuert reduziert werden kann.
 

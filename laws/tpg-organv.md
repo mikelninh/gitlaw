@@ -2,7 +2,7 @@
 
 **Abkürzung:** TPG-OrganV
 **Ausfertigungsdatum:** 2013-02-11
-**Stand:** Geändert durch Art. 1 V v. 28.5.2014 I 601, 1582
+**Stand:** Zuletzt geändert Art. 2 Abs. 3 G v. 12.5.2026 I Nr. 143
 
 ---
 
@@ -10,33 +10,33 @@
 
 (1) Diese Verordnung regelt die Anforderungen an
 
-1.
+1. die Organ- und Spendercharakterisierung nach § 10a Absatz 1 des Transplantationsgesetzes,
 
-2.
+2. das Verfahren für die Übermittlung von Angaben über die Organ- und Spendercharakterisierung,
 
-3.
+3. die Kennzeichnung der Behälter für den Transport von Organen nach § 10a Absatz 3 des Transplantationsgesetzes,
 
-4.
+4. das Verfahren für die Übermittlung von Angaben, die für die Sicherstellung der Rückverfolgbarkeit der Organe notwendig sind,
 
-5.
+5. die Meldung, Dokumentation, Untersuchung und Bewertung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen und, soweit beim Organspender gleichzeitig Gewebe entnommen wurde, die Meldung an die Gewebeeinrichtung, die das Gewebe entgegengenommen hat, sowie
 
-6.
+6. die Meldung von Vorfällen bei der Lebendspende von Organen, die mit der Qualität und Sicherheit des gespendeten Organs zusammenhängen können, und die Meldung von schwerwiegenden unerwünschten Reaktionen beim Lebendspender.
 
 (2) Im Sinne dieser Verordnung ist
 
-1.
+1. das zuständige Transplantationszentrum das Transplantationszentrum, in dem das Organ aufgrund der Vermittlungsentscheidung der Vermittlungsstelle im Geltungsbereich des Transplantationsgesetzes übertragen werden soll;
 
-2.
+2. der Ursprungsmitgliedstaat der Mitgliedstaat der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, in dem das Organ außerhalb des Geltungsbereichs des Transplantationsgesetzes zum Zweck der Übertragung entnommen wird;
 
-3.
+3. der Bestimmungsmitgliedstaat der Mitgliedstaat der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, in den das Organ außerhalb des Geltungsbereichs des Transplantationsgesetzes zum Zweck der Übertragung vermittelt wird;
 
-4.
+4. eine bevollmächtigte Stelle im Ursprungsmitgliedstaat oder eine bevollmächtigte Stelle im Bestimmungsmitgliedstaat eine Einrichtung, der die Aufgaben nach Artikel 17 Absatz 1 der Richtlinie 2010/53/EU des Europäischen Parlaments und des Rates vom 7. Juli 2010 über Qualitäts- und Sicherheitsstandards für zur Transplantation bestimmte menschliche Organe (ABl. L 207 vom 6.8.2010, S. 14, L 243 vom 16.9.2010, S. 68) übertragen wurden, oder eine europäische Organisation für den Organaustausch, der nach Maßgabe des Artikels 21 der Richtlinie 2010/53/EU Aufgaben übertragen wurden;
 
-5.
+5. ein schwerwiegender Zwischenfall jedes unerwünschte und unerwartete Ereignis von der Spende bis zur Transplantation, das zur Übertragung einer Infektionskrankheit, zum Tod oder zu Zuständen führen könnte, die lebensbedrohlich sind, eine Behinderung oder einen Funktionsverlust zur Folge haben oder eine Krankenhausbehandlung oder Morbidität nach sich ziehen oder verlängern;
 
-6.
+6. eine schwerwiegende unerwünschte Reaktion jede unbeabsichtigte Reaktion, einschließlich einer Infektionskrankheit, beim Lebendspender oder Empfänger, die mit irgendeinem Glied der Kette von der Spende bis zur Transplantation in Zusammenhang stehen könnte und die lebensbedrohlich ist, eine Behinderung oder einen Funktionsverlust zur Folge hat oder eine Krankenhausbehandlung oder Morbidität nach sich zieht oder verlängert;
 
-7.
+7. die Spezifikation des Organs, die anatomische Beschreibung eines Organs einschließlich Angaben zur Art des Organs und zur Lage im menschlichen Körper sowie Angaben dazu, ob es sich um ein vollständiges Organ oder um einen Teil eines Organs handelt, mit Angaben des Lappens oder Segments des Organs.
 
 ## Abschnitt 1: Organ- und Spendercharakterisierung
 
@@ -44,53 +44,53 @@
 
 Folgende Angaben sind unbeschadet des § 10a Absatz 4 Satz 3 des Transplantationsgesetzes durch die von der Koordinierungsstelle beauftragte Person unter ärztlicher Beratung und Anleitung oder durch den verantwortlichen Arzt des Transplantationszentrums bei jeder Organspende unter Berücksichtigung des Standes der medizinischen Wissenschaft und Technik zu erheben:
 
-1.
+1. das Entnahmekrankenhaus,
 
-2.
+2. Spendertyp,
 
-3.
+3. Blutgruppe,
 
-4.
+4. Geschlecht,
 
-5.
+5. Todesursache,
 
-6.
+6. Todeszeitpunkt,
 
-7.
+7. Geburtsdatum oder geschätztes Alter,
 
-8.
+8. Gewicht,
 
-9.
+9. Größe,
 
-10.
+10. gegenwärtig bestehender oder zurückliegender intravenöser Drogenkonsum,
 
-11.
+11. gegenwärtig bestehende oder zurückliegende maligne Neoplasien,
 
-12.
+12. andere gegenwärtig bestehende übertragbare Krankheiten,
 
-12a.
+12a. innerhalb der letzten 30 Tage durchgeführte Impfungen mit Lebendimpfstoffen,
 
-13.
+13. Ergebnisse der HIV-, Hepatitis-C- und Hepatitis-B-Tests,
 
-14.
+14. grundlegende Angaben zur Bewertung der Funktion des gespendeten Organs.
 
 ### § 3 — Weitere Angaben zur Organ- und Spendercharakterisierung
 
 Folgende Angaben sind nach ärztlicher Beurteilung durch die von der Koordinierungsstelle beauftragte Person unter ärztlicher Beratung und Anleitung oder durch den verantwortlichen Arzt des Transplantationszentrums unter Berücksichtigung des Standes der medizinischen Wissenschaft und Technik, der Verfügbarkeit der entsprechenden Angaben und der besonderen Umstände des jeweiligen Falles zu erheben:
 
-1.
+1. als allgemeine Angaben die Kontaktangaben des Entnahmekrankenhauses und der Koordinierungs- und Vermittlungsstelle, die zur Koordinierung, zur Verteilung und zur Rückverfolgung der gespendeten Organe benötigt werden;
 
-2.
+2. als Spenderdaten die demographischen und anthropometrischen Angaben, die zur Gewährleistung einer angemessenen Übereinstimmung zwischen Spender, Organ und Empfänger benötigt werden;
 
-3.
+3. als Spenderanamnese die Krankengeschichte des Spenders, insbesondere Umstände, die die Eignung der Organe für die Transplantation beeinträchtigen und die Gefahr der Übertragung von Krankheiten bedingen könnten;
 
-4.
+4. als körperliche und klinische Daten die Daten aus klinischen Untersuchungen, die zur Bewertung des physiologischen Zustands des potenziellen Spenders benötigt werden, sowie Untersuchungsergebnisse, die auf Umstände hindeuten, die bei der Untersuchung der Krankengeschichte des Spenders nicht bemerkt wurden und sich auf die Eignung der Organe für die Transplantation auswirken oder die Gefahr der Übertragung von Krankheiten bedingen könnten;
 
-5.
+5. als Laborwerte die Daten, die zur Beurteilung der funktionalen Charakterisierung der Organe und zur Erkennung potenziell übertragbarer Krankheiten und möglicher Kontraindikationen einer Organspende benötigt werden;
 
-6.
+6. als bildgebende Untersuchungen die Untersuchungen mit bildgebenden Verfahren, die zur Beurteilung des anatomischen, morphologischen und funktionellen Status der zur Transplantation vorgesehenen Organe benötigt werden;
 
-7.
+7. als Therapie die Behandlungen, die beim Spender durchgeführt wurden und maßgeblich für die Beurteilung des funktionalen Zustands der Organe und der Eignung für eine Organspende sind, insbesondere die Anwendung von Antibiotika, inotrop beeinflussenden Maßnahmen oder Transfusionen.
 
 ### § 4 — Anwendung des Dringlichkeitsverfahrens der Richtlinie 2010/53/EU
 
@@ -112,15 +112,17 @@ Bei der Erhebung der Angaben zur Organ- und Spendercharakterisierung nach den §
 
 ### § 7 — Kennzeichnung der Behälter für den Transport von Organen
 
-(1) Die für den Transport der Organe verwendeten Behälter sind mit folgenden Angaben zu versehen: Diese Angaben können auch in englischer Sprache erfolgen.
+(1) Die für den Transport der Organe verwendeten Behälter sind mit folgenden Angaben zu versehen:
 
-1.
+1. Bezeichnung der Koordinierungsstelle, einschließlich ihrer Anschrift und Telefonnummer;
 
-2.
+2. Bezeichnung des Transplantationszentrums, in der das Organ übertragen werden soll, einschließlich seiner Anschrift und Telefonnummer;
 
-3.
+3. Hinweis, dass der Behälter ein Organ enthält, unter Angabe der Art des Organs sowie, gegebenenfalls, seiner Links- oder Rechtsseitigkeit, und die Aufschrift „MIT VORSICHT ZU HANDHABEN“;
 
-4.
+4. empfohlene Transportbedingungen, einschließlich Anweisungen für die geeignete Umgebungstemperatur und Lage des Behälters.
+
+Diese Angaben können auch in englischer Sprache erfolgen.
 
 (2) Beim Transport innerhalb derselben Einrichtung müssen die in Absatz 1 genannten Anforderungen nicht eingehalten werden.
 
@@ -130,21 +132,23 @@ Bei der Erhebung der Angaben zur Organ- und Spendercharakterisierung nach den §
 
 (1) Wird ein Organ in einen Bestimmungsmitgliedstaat zum Zweck der Übertragung vermittelt, hat die verantwortliche Person der Vermittlungsstelle unverzüglich die zuständige Behörde oder die bevollmächtigte Stelle im Bestimmungsmitgliedstaat zu unterrichten über
 
-1.
+1. die Spezifikation des Organs,
 
-2.
+2. die Kenn-Nummer nach § 13 Absatz 1 des Transplantationsgesetzes,
 
-3.
+3. das Datum der Entnahme,
 
-4.
+4. den Namen der von der Koordinierungsstelle beauftragten Person und dessen Kontaktdaten.
 
-(2) Ist ein Organ aus einem Ursprungsmitgliedstaat zum Zweck der Übertragung vermittelt worden, hat die verantwortliche Person der Vermittlungsstelle unverzüglich die zuständige Behörde oder die bevollmächtigte Stelle im Ursprungsmitgliedstaat zu unterrichten über Erhält die Vermittlungsstelle die Angaben nach Absatz 1 von der zuständigen Behörde oder der bevollmächtigten Stelle im Ursprungsmitgliedstaat, hat die verantwortliche Person der Vermittlungsstelle den Erhalt der Angaben unverzüglich gegenüber der zuständigen Behörde oder der bevollmächtigten Stelle im Ursprungsmitgliedstaat zu bestätigen.
+(2) Ist ein Organ aus einem Ursprungsmitgliedstaat zum Zweck der Übertragung vermittelt worden, hat die verantwortliche Person der Vermittlungsstelle unverzüglich die zuständige Behörde oder die bevollmächtigte Stelle im Ursprungsmitgliedstaat zu unterrichten über
 
-1.
+1. die nationale Empfängeridentifikationsnummer oder, wenn das Organ nicht transplantiert wurde, über die endgültige Verwendung des Organs,
 
-2.
+2. gegebenenfalls das Datum der Transplantation,
 
-3.
+3. den Namen und die Kontaktdaten des Transplantationszentrums.
+
+Erhält die Vermittlungsstelle die Angaben nach Absatz 1 von der zuständigen Behörde oder der bevollmächtigten Stelle im Ursprungsmitgliedstaat, hat die verantwortliche Person der Vermittlungsstelle den Erhalt der Angaben unverzüglich gegenüber der zuständigen Behörde oder der bevollmächtigten Stelle im Ursprungsmitgliedstaat zu bestätigen.
 
 ### § 9 — Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen
 
@@ -152,15 +156,15 @@ Bei der Erhebung der Angaben zur Organ- und Spendercharakterisierung nach den §
 
 (2) Zur unverzüglichen Meldung jedes schwerwiegenden Zwischenfalls und jeder schwerwiegenden unerwünschten Reaktion nach Absatz 1, einschließlich der Meldung aller sachdienlichen und notwendigen Angaben, an die Koordinierungsstelle sind verpflichtet:
 
-1.
+1. der Transplantationsbeauftragte des Entnahmekrankenhauses,
 
-2.
+2. Ärzte, die bei dem Organspender die Leichenschau vornehmen oder vorgenommen haben,
 
-3.
+3. die Behörden, in deren Gewahrsam oder Mitgewahrsam sich der Leichnam des Organspenders befindet oder befunden hat,
 
-4.
+4. die von der Koordinierungsstelle beauftragten Dritten und
 
-5.
+5. der verantwortliche Arzt des Transplantationszentrums.
 
 (3) Die Meldung der von der Koordinierungsstelle beauftragten Person nach Absatz 1 hat bei der Entnahme und Übertragung eines vermittlungspflichtigen Organs unverzüglich auch an die Vermittlungsstelle nach § 12 des Transplantationsgesetzes zu erfolgen. Wurde beim Spender gleichzeitig Gewebe entnommen, hat die Meldung der von der Koordinierungsstelle beauftragten Person nach Absatz 1 unverzüglich auch an die Gewebeeinrichtungen, die das Gewebe zur Be- oder Verarbeitung entgegengenommen haben, zu erfolgen. In den Fällen der Sätze 1 und 2 darf die Koordinierungsstelle die Angaben aus den Begleitpapieren mit den personenbezogenen Daten des Spenders zur weiteren Information über diesen nur gemeinsam verwenden, insbesondere zusammenführen und an die Vermittlungsstelle nach § 12 des Transplantationsgesetzes oder an die Gewebeeinrichtungen, die das Gewebe zur Be- oder Verarbeitung entgegengenommen haben, weitergeben, soweit dies zur Abwehr einer zu befürchtenden gesundheitlichen Gefährdung der Organ- oder Gewebeempfänger erforderlich ist.
 
@@ -168,13 +172,15 @@ Bei der Erhebung der Angaben zur Organ- und Spendercharakterisierung nach den §
 
 ### § 10 — Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen beim grenzüberschreitenden Organaustausch
 
-(1) Meldet die von der Koordinierungsstelle beauftragte Person nach § 9 Absatz 3 Satz 1 der Vermittlungsstelle einen schwerwiegenden Zwischenfall oder eine schwerwiegende unerwünschte Reaktion im Zusammenhang hat die von der Koordinierungsstelle beauftragte Person einen ersten Bericht nach Maßgabe der Anlage 1 zu erstellen und diesen Bericht unverzüglich an die Vermittlungsstelle zu übermitteln. Sind nach dem ersten Bericht weitere Informationen verfügbar, hat die von der Koordinierungsstelle beauftragte Person diese unverzüglich an die Vermittlungsstelle zu übermitteln.
+(1) Meldet die von der Koordinierungsstelle beauftragte Person nach § 9 Absatz 3 Satz 1 der Vermittlungsstelle einen schwerwiegenden Zwischenfall oder eine schwerwiegende unerwünschte Reaktion im Zusammenhang
 
-1.
+1. mit einem Organ, das aus einem Ursprungsmitgliedstaat zum Zweck der Übertragung vermittelt worden ist, oder
 
-2.
+2. mit einem Organ, das in einen Bestimmungsmitgliedstaat zum Zweck der Übertragung vermittelt worden ist, oder
 
-3.
+3. mit einem Spender, dessen Organ in einen Bestimmungsmitgliedstaat zum Zweck der Übertragung vermittelt worden ist,
+
+hat die von der Koordinierungsstelle beauftragte Person einen ersten Bericht nach Maßgabe der Anlage 1 zu erstellen und diesen Bericht unverzüglich an die Vermittlungsstelle zu übermitteln. Sind nach dem ersten Bericht weitere Informationen verfügbar, hat die von der Koordinierungsstelle beauftragte Person diese unverzüglich an die Vermittlungsstelle zu übermitteln.
 
 (2) Die von der Koordinierungsstelle beauftragte Person hat in den Fällen des Absatz 1 Satz 1 Nummer 2 und 3 in der Regel innerhalb von drei Monaten nach Vorlage des ersten Berichts einen Abschlussbericht nach Maßgabe der Anlage 2 nach Erhebung relevanter Angaben in Abstimmung mit den zuständigen Behörden oder beauftragten Stellen der betroffenen Bestimmungsmitgliedstaaten zu erstellen und diesen unverzüglich an die Vermittlungsstelle zu übermitteln. Die von der Koordinierungsstelle beauftragte Person hat in den Fällen des Absatz 1 Satz 1 Nummer 1 den zuständigen Behörden oder beauftragten Stellen der betroffenen Ursprungsmitgliedstaaten rechtzeitig relevante Informationen zur Verfügung zu stellen und die Vermittlungsstelle hierüber zu unterrichten.
 
@@ -184,7 +190,7 @@ Bei der Erhebung der Angaben zur Organ- und Spendercharakterisierung nach den §
 
 ### § 11 — Meldung von Vorfällen bei der Lebendspende von Organen
 
-Der behandelnde Arzt eines Lebendspenders ist verpflichtet, jeden Vorfall, der im Rahmen der ärztlich empfohlenen Nachbetreuung nach § 8 Absatz 3 Satz 1 des Transplantationsgesetzes beim lebenden Spender festgestellt wird und der sich auf die Qualität und Sicherheit des gespendeten Organs auswirkt, oder jede schwerwiegende unerwünschte Reaktion nach § 6 Absatz 4 Satz 2 beim lebenden Spender, die infolge der Entnahme des Organs entstanden sein könnte, unverzüglich an das Transplantationszentrum zu melden, welches das Organ übertragen hat.
+Der behandelnde Arzt eines Lebendspenders ist verpflichtet, jeden Vorfall, der im Rahmen der ärztlich empfohlenen Nachbetreuung nach § 8 Absatz 4 des Transplantationsgesetzes beim lebenden Spender festgestellt wird und der sich auf die Qualität und Sicherheit des gespendeten Organs auswirkt, oder jede schwerwiegende unerwünschte Reaktion nach § 6 Absatz 4 Satz 2 beim lebenden Spender, die infolge der Entnahme des Organs entstanden sein könnte, unverzüglich an das Transplantationszentrum zu melden, welches das Organ übertragen hat.
 
 ## Abschnitt 4: Gemeinsame Vorschriften, Ordnungswidrigkeiten
 
@@ -192,13 +198,15 @@ Der behandelnde Arzt eines Lebendspenders ist verpflichtet, jeden Vorfall, der i
 
 (1) Die Vermittlungsstelle und die Koordinierungsstelle stellen personell sicher, dass eine Person ständig für Notfälle zur Verfügung steht und dass die Angaben nach dieser Verordnung entgegengenommen und unverzüglich weitergeleitet werden. Erhält die Vermittlungsstelle oder die Koordinierungsstelle Angaben, für die sie nicht nach dieser Verordnung zuständig sind, leitet die nach Satz 1 verantwortliche Person die Angaben unverzüglich an die nach dieser Verordnung verantwortliche Stelle weiter.
 
-(2) Die Übermittlung oder Weiterleitung von Angaben nach den §§ 5, 6, 8 und 10 erfolgt schriftlich, elektronisch oder per Fax. Sie enthält zusätzlich Die Angaben sind zu dokumentieren und auf Anfrage zur Verfügung zu stellen, soweit dies nach den Vorschriften dieser Verordnung und dem Transplantationsgesetz zulässig ist.
+(2) Die Übermittlung oder Weiterleitung von Angaben nach den §§ 5, 6, 8 und 10 erfolgt schriftlich, elektronisch oder per Fax. Sie enthält zusätzlich
 
-1.
+1. Datum und Uhrzeit der Übermittlung,
 
-2.
+2. die Kontaktdaten der für die Übermittlung verantwortlichen Person der Vermittlungs- oder Koordinierungsstelle sowie
 
-3.
+3. den folgenden Hinweis: „Enthält personenbezogene Daten. Vor unerlaubter Verbreitung und dem Zugang durch Unbefugte schützen.“
+
+Die Angaben sind zu dokumentieren und auf Anfrage zur Verfügung zu stellen, soweit dies nach den Vorschriften dieser Verordnung und dem Transplantationsgesetz zulässig ist.
 
 (3) Die Vermittlungsstelle stellt in Abstimmung mit der Koordinierungsstelle sicher, dass die Angaben, die nach dieser Verordnung im Rahmen des Organaustauschs weitergeleitet werden, in einer gemeinsamen oder vereinbarten Sprache gemacht werden oder, falls keine Sprache vereinbart worden ist, auf Englisch gemacht werden.
 
@@ -218,60 +226,64 @@ Die Vermittlungsstelle und die Koordinierungsstelle stellen sicher, dass die rel
 
 Ordnungswidrig im Sinne des § 20 Absatz 1 Nummer 11 des Transplantationsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 9 Absatz 1, auch in Verbindung mit Absatz 3 Satz 1 oder Satz 2, nicht sicherstellt, dass ein schwerwiegender Zwischenfall oder eine schwerwiegende unerwünschte Reaktion weitergemeldet wird, oder
 
-2.
+2. entgegen § 9 Absatz 2 Nummer 1, 2, 4 oder Nummer 5 eine Meldung nicht oder nicht rechtzeitig macht.
 
 ### Anlage 1
 
+(Fundstelle: BGBl. 2014, 604)
+
 Der Erstbericht über den Verdacht schwerwiegender Zwischenfälle oder schwerwiegender unerwünschter Reaktionen nach § 10 Absatz 1 Satz 1 muss folgende Angaben enthalten:
 
-1.
+1. berichterstattender Mitgliedstaat: Deutschland,
 
-2.
+2. Berichtsnummer: DEU/276,
 
-3.
+3. Kontaktdaten der Koordinierungsstelle: Telefonnummer, E-Mail-Adresse und gegebenenfalls Faxnummer,
 
-4.
+4. Kontaktdaten der von der Koordinierungsstelle beauftragten Person nach § 9 Absatz 1: Telefonnummer, E-Mail-Adresse und gegebenenfalls Faxnummer,
 
-5.
+5. Datum und Uhrzeit des Berichts (JJJJ/MM/TT hh/mm),
 
-6.
+6. Ursprungsmitgliedstaat,
 
-7.
+7. Kenn-Nummer nach § 13 Absatz 1 Satz 1 des Transplantationsgesetzes, oder, sofern das Organ aus einem anderen Ursprungsmitgliedstaat stammt, die nationale Spenderidentifikationsnummer,
 
-8.
+8. alle Bestimmungsländer, sofern bekannt,
 
-9.
+9. nationale Empfängeridentifikationsnummer(n),
 
-10.
+10. Datum und Uhrzeit des Eintritts des schwerwiegenden Zwischenfalls oder der schwerwiegenden unerwünschten Reaktion (JJJJ/MM/TT hh/mm),
 
-11.
+11. Datum und Uhrzeit der Feststellung des schwerwiegenden Zwischenfalls oder der schwerwiegenden unerwünschten Reaktion (JJJJ/MM/TT hh/mm),
 
-12.
+12. Beschreibung des schwerwiegenden Zwischenfalls oder der schwerwiegenden unerwünschten Reaktion,
 
-13.
+13. tatsächliche oder vorgeschlagene Sofortmaßnahmen.
 
 ### Anlage 2
 
+(Fundstelle: BGBl. 2014, 604)
+
 Der Abschlussbericht über schwerwiegende Zwischenfälle oder schwerwiegende unerwünschte Reaktionen nach § 10 Absatz 2 enthält folgende Angaben:
 
-1.
+1. berichterstattender Mitgliedstaat Deutschland,
 
-2.
+2. Berichtsnummer: DEU/276,
 
-3.
+3. Kontaktdaten der Koordinierungsstelle: Telefonnummer, E-Mail-Adresse und gegebenenfalls Faxnummer,
 
-4.
+4. Datum und Uhrzeit des Berichts (JJJJ/MM/TT hh/mm),
 
-5.
+5. Nummer(n) des ersten Berichts/der ersten Berichte (Anlage 1),
 
-6.
+6. Fallbeschreibung,
 
-7.
+7. betroffene Mitgliedstaaten oder Vertragsstaaten des Europäischen Wirtschaftsraums,
 
-8.
+8. Untersuchungsergebnis und Schlussfolgerungen,
 
-9.
+9. Präventiv- und Korrekturmaßnahmen,
 
-10.
+10. Schlussfolgerung und mögliche Folgemaßnahmen.

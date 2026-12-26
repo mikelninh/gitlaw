@@ -16,6 +16,8 @@ Auf Grund des § 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes –
 
 – Anlage 2 Nummer 28 durch Artikel 1 Nummer 11 der Verordnung vom 15. September 2020 (BGBl. I S. 1990) eingefügt worden ist,
 
+verordnet das Bundesministerium der Finanzen:
+
 ### Inhaltsübersicht
 
 ## Abschnitt 1: Allgemeines
@@ -64,6 +66,28 @@ Dienstvorgesetzte oder Dienstvorgesetzter der Anwärterinnen und Anwärter ist d
 
 ### § 6 — Bewertung der Leistungen
 
+(1) Die Leistungen der Anwärterinnen und Anwärter werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen zu berücksichtigen.
 
 (3) Wenn eine Leistung von mehr als einer oder einem Prüfenden bewertet wird oder wenn die Bewertungen mehrerer Leistungen zu einer Bewertung zusammengefasst werden, wird als Bewertung eine Rangpunktzahl berechnet. Soweit in dieser Verordnung nicht etwas anderes bestimmt ist, sind Rangpunktzahlen das arithmetische Mittel der Einzelwertungen und werden auf zwei Nachkommastellen ohne Rundung berechnet.
@@ -95,6 +119,8 @@ Erholungsurlaub wird grundsätzlich während der vorlesungsfreien Zeiten des Bac
 2. einer Beamtin oder einem Beamten des höheren Dienstes des Bundes und
 
 3. zwei Beamtinnen oder Beamten des gehobenen Dienstes des Bundes.
+
+Mitglieder einer Auswahlkommission können auch vergleichbare Tarifbeschäftigte sein, die über eine entsprechende Qualifikation verfügen.
 
 (2a) Das Informationstechnikzentrum Bund kann festlegen, dass bis zum 31. Dezember 2024 eine Auswahlkommission – abweichend von Absatz 2 Satz 1 – nur aus folgenden Mitgliedern besteht:
 
@@ -129,6 +155,14 @@ Erholungsurlaub wird grundsätzlich während der vorlesungsfreien Zeiten des Bac
 ## Abschnitt 3: Vorbereitungsdienst
 
 ### § 12 — Aufbau des Vorbereitungsdienstes
+
+Der Vorbereitungsdienst gliedert sich wie folgt:
+
+|  | Abschnitt | Ausbildungsort | Dauer |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | Bachelorstudium | Universität | 27 Monate |
+| 2 | berufspraktische Studienzeiten | Informationstechnikzentrum Bund | insgesamt 9 Monate während der vorlesungsfreien Zeiten des Bachelorstudiums |
 
 ### § 13 — Einführungsveranstaltung
 
@@ -182,6 +216,8 @@ Vor dem Bachelorstudium erhalten die Anwärterinnen und Anwärter in einer ein- 
 
 2. die Rangpunktzahl der berufspraktischen Studienzeiten.
 
+Die Rangpunktzahl der berufspraktischen Studienzeiten wird aus den Rangpunkten der Ausbildungsabschnitte der berufspraktischen Studienzeiten gebildet.
+
 (3) Spätestens vor Beginn der mündlichen Abschlussprüfung erhält die Anwärterin oder der Anwärter eine Ausfertigung des Zeugnisses über die berufspraktischen Studienzeiten.
 
 ## Abschnitt 4: Laufbahnprüfung
@@ -203,6 +239,8 @@ Die Laufbahnprüfung besteht aus
 1. zwei Beamtinnen oder Beamten des höheren Dienstes des Bundes, von denen eine Person den Vorsitz innehat, und
 
 2. einer Beamtin oder einem Beamten des gehobenen Dienstes des Bundes.
+
+Mindestens ein Mitglied der Prüfungskommission muss eine Beamtin oder ein Beamter des technischen Verwaltungsdienstes sein. Als Mitglieder der Prüfungskommission können auch vergleichbare Arbeitnehmerinnen und Arbeitnehmer bestellt werden. Das Informationstechnikzentrum Bund bestellt für jeden Einstellungsjahrgang die Mitglieder der Prüfungskommission und eine ausreichende Anzahl von Ersatzmitgliedern. Bei der Besetzung der Prüfungskommission sind Frauen und Männer in einem ausgewogenen Verhältnis zu berücksichtigen.
 
 (3) Die Mitglieder der Prüfungskommission sind bei ihrer Prüfungstätigkeit unabhängig und nicht weisungsgebunden.
 
@@ -301,6 +339,44 @@ Die Laufbahnprüfung besteht aus
 2. die Rangpunktzahl der berufspraktischen Studienzeiten mit 5 Prozent,
 
 3. die Rangpunktzahl der mündlichen Abschlussprüfung mit 20 Prozent.
+
+Das Ergebnis wird kaufmännisch auf eine ganze Zahl gerundet.
+
+(3) Der Note der Bachelorprüfung entspricht die folgende Rangpunktzahl:
+
+| Note | Rangpunktzahl |
+| --- | --- |
+| 1,0 | 15,0 |
+| 1,1 | 14,7 |
+| 1,2 | 14,4 |
+| 1,3 | 14,1 |
+| 1,4 | 13,8 |
+| 1,5 | 13,5 |
+| 1,6 | 13,2 |
+| 1,7 | 12,9 |
+| 1,8 | 12,6 |
+| 1,9 | 12,3 |
+| 2,0 | 12,0 |
+| 2,1 | 11,7 |
+| 2,2 | 11,4 |
+| 2,3 | 11,1 |
+| 2,4 | 10,8 |
+| 2,5 | 10,5 |
+| 2,6 | 10,2 |
+| 2,7 | 9,9 |
+| 2,8 | 9,6 |
+| 2,9 | 9,3 |
+| 3,0 | 9,0 |
+| 3,1 | 8,7 |
+| 3,2 | 8,4 |
+| 3,3 | 8,1 |
+| 3,4 | 7,8 |
+| 3,5 | 7,5 |
+| 3,6 | 7,0 |
+| 3,7 | 6,5 |
+| 3,8 | 6,0 |
+| 3,9 | 5,5 |
+| 4,0 | 5,0 |
 
 (4) Der Rangpunktzahl der Laufbahnprüfung wird die entsprechende Note nach § 6 Absatz 1 zugeordnet und als Abschlussnote festgesetzt.
 

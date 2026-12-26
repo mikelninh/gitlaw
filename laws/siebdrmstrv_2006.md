@@ -5,6 +5,7 @@ der Meisterprüfung im Siebdrucker-Handwerk
 **Abkürzung:** SiebdrMstrV 2006
 **Ausfertigungsdatum:** 2006-09-05
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 58 V v. 18.1.2022 I 39
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

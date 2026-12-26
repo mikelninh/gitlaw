@@ -14,6 +14,8 @@ Eine Kapitalgesellschaft (Gesellschaft mit beschränkter Haftung, Gesellschaft m
 
 2. als Abspaltung zur Neugründung unter Fortbestand der übertragenden Gesellschaft durch Übertragung eines Teils oder mehrerer Teile des Vermögens dieser Gesellschaft jeweils als Gesamtheit auf eine oder mehrere dadurch gegründete neue Kapitalgesellschaft oder Kapitalgesellschaften
 
+gegen Gewährung von Geschäftsanteilen oder Aktien der neuen Kapitalgesellschaften an die Treuhandanstalt oder im Falle des mittelbaren Besitzes von Geschäftsanteilen an die Gesellschaft, in deren Hand sich die Geschäftsanteile der übertragenden Gesellschaft mit beschränkter Haftung befinden.
+
 ### § 2 — Spaltungsplan
 
 (1) Das Vertretungsorgan der übertragenden Gesellschaft hat einen Spaltungsplan aufzustellen. Dieser muß mindestens folgende Angaben enthalten:
@@ -86,8 +88,7 @@ Im Falle des § 4 Abs. 1 hat der Vorstand der übertragenden Aktiengesellschaft 
 
 (2) Das Vertretungsorgan der übertragenden Gesellschaft hat die Treuhandanstalt vor der Beschlußfassung über jede wesentliche Veränderung des Vermögens dieser Gesellschaft, die zwischen der Aufstellung des Spaltungsplans und dem Zeitpunkt der Beschlußfassung eingetreten ist, zu unterrichten.
 
-### § 8 — Anmeldung und Eintragung der neuen
-Gesellschaften
+### § 8 — Anmeldung und Eintragung der neuen Gesellschaften
 
 (1) Das Vertretungsorgan der übertragenden Gesellschaft hat jede neue Gesellschaft bei dem Gericht, in dessen Bezirk sie ihren Sitz haben soll, zur Eintragung in das Handelsregister anzumelden. Es hat ferner einen Hinweis auf die bevorstehende Spaltung zur Eintragung in das Handelsregister des Sitzes der übertragenden Gesellschaft anzumelden.
 
@@ -117,22 +118,19 @@ Gesellschaften
 
 (3) Ist bei einer Aufspaltung ein Gegenstand im Spaltungsplan keiner der neuen Gesellschaften zugeteilt worden und läßt sich die Zuteilung auch nicht durch Auslegung ermitteln, so geht der Gegenstand auf alle neuen Gesellschaften in dem Verhältnis über, das sich aus dem Plan für die Aufteilung des Überschusses der Aktivseite der Schlußbilanz der übertragenden Gesellschaft über deren Passivseite ergibt; ist eine Zuteilung des Gegenstandes an mehrere Gesellschaften nicht möglich, so ist sein Gegenwert in dem bezeichneten Verhältnis zu verteilen. Ist eine Verbindlichkeit im Spaltungsplan keiner der neuen Gesellschaften zugewiesen worden und läßt sich die Zuweisung auch nicht durch Auslegung ermitteln, so haften die an der Spaltung beteiligten Gesellschaften als Gesamtschuldner. Eine Haftung dieser Gesellschaften tritt nicht ein, soweit die Treuhandanstalt gegenüber dem Registergericht am Sitz der übertragenden Gesellschaft erklärt hat, für die Erfüllung von Verbindlichkeiten einzustehen.
 
-### § 11 — Schutz der Gläubiger sowie der Inhaber
-von Sonderrechten
+### § 11 — Schutz der Gläubiger sowie der Inhaber von Sonderrechten
 
 (1) Für die Verbindlichkeiten der übertragenden Gesellschaft haften die an der Spaltung beteiligten Gesellschaften als Gesamtschuldner bis zu dem Betrag, den die Gläubiger erhalten hätten, wenn die Spaltung nicht durchgeführt worden wäre. Den Gläubigern der übertragenden Gesellschaft ist, wenn sie sich binnen sechs Monaten nach der Bekanntmachung der Eintragung der Spaltung in das Handelsregister des Sitzes dieser Gesellschaft zu diesem Zweck melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Bekanntmachung der Eintragung auf dieses Recht hinzuweisen. Das Recht steht Gläubigern nicht zu, die im Falle des Insolvenzverfahrens ein Recht auf vorzugsweise Befriedigung aus einer Deckungsmasse haben, die nach gesetzlicher Vorschrift zu ihrem Schutz errichtet und staatlich überwacht ist. § 10 Abs. 3 Satz 3 gilt entsprechend.
 
 (2) Den Inhabern von Rechten in einer übertragenden Gesellschaft, die kein Stimmrecht gewähren, insbesondere den Inhabern von Anteilen ohne Stimmrecht, von Wandelschuldverschreibungen, von Gewinnschuldverschreibungen und von Genußrechten, sind gleichwertige Rechte in einer der neuen Gesellschaften zu gewähren, soweit dies nicht durch eine Umgestaltung der bisherigen Rechte in der übertragenden Gesellschaft geschehen kann. Für die Erfüllung dieser Verpflichtung haften die an der Spaltung beteiligten Gesellschaften als Gesamtschuldner.
 
-### § 12 — Heilung unwirksamer Einzelübertragungen,
-Haftung für Altverbindlichkeiten
+### § 12 — Heilung unwirksamer Einzelübertragungen, Haftung für Altverbindlichkeiten
 
 (1) Sollte das Vermögen oder ein Teil des Vermögens eines Rechtsträgers, der ehemals eine Wirtschaftseinheit im Sinne des § 1 Abs. 1 der Verordnung zur Umwandlung von volkseigenen Kombinaten, Betrieben und Einrichtungen in Kapitalgesellschaften vom 1. März 1990 (GBl. I Nr. 14 S. 107) oder des § 1 Abs. 4 des Treuhandgesetzes vom 17. Juni 1990 (GBl. I Nr. 33 S. 300) war, oder das einem solchen Rechtsträger nach § 11 Abs. 2 Satz 2 oder § 23 des Treuhandgesetzes zufallende Vermögen oder ein Teil dieses Vermögens vor dem Tage des Inkrafttretens dieses Gesetzes im Wege der realen Teilung jeweils als Gesamtheit auf eine oder mehrere neue Kapitalgesellschaften übergehen und ist der Übergang deswegen nicht wirksam geworden, weil für einen solchen Vermögensübergang eine rechtliche Grundlage fehlte, so sind hierauf beruhende Mängel des Rechtsübergangs des einzelnen Gegenstandes mit der Eintragung der neuen Kapitalgesellschaft im Handelsregister geheilt. Zum Nachweis des Rechtsübergangs gegenüber dem Grundbuchamt oder dem Schiffsregistergericht genügt eine Bescheinigung der Treuhandanstalt; in der Bescheinigung sind die übergegangenen Rechte nach § 28 der Grundbuchordnung zu bezeichnen.
 
 (2) Für die Erfüllung von Verbindlichkeiten des Rechtsträgers, die vor der Eintragung einer nach Absatz 1 gegründeten Kapitalgesellschaft entstanden sind, haften alle an dem Vorgang beteiligten Rechtsträger und neuen Kapitalgesellschaften als Gesamtschuldner. Die Haftung tritt nicht ein, soweit die Treuhandanstalt gegenüber dem Registergericht am Sitz des übertragenden Rechtsträgers erklärt hat, für die Erfüllung von Verbindlichkeiten einzustehen.
 
-### § 13 — Übergangsmandat des Betriebsrats bei
-Betriebsspaltung
+### § 13 — Übergangsmandat des Betriebsrats bei Betriebsspaltung
 
 (1) Hat die Spaltung der Gesellschaft die Spaltung eines Betriebs zur Folge, so bleibt dessen Betriebsrat im Amt und führt die Geschäfte für die ihm bislang zugeordneten Betriebsteile weiter, soweit sie über die in § 1 des Betriebsverfassungsgesetzes genannte Arbeitnehmerzahl verfügen und nicht in einen Betrieb eingegliedert werden, in dem ein Betriebsrat besteht. Das Übergangsmandat endet, sobald in den Betriebsteilen ein neuer Betriebsrat gewählt und das Wahlergebnis bekanntgegeben ist, spätestens jedoch drei Monate nach Wirksamwerden der Spaltung der Gesellschaft.
 

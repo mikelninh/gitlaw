@@ -61,7 +61,15 @@ Die nachfolgenden Regelungen über die Mitbestimmung der Arbeitnehmer kraft Vere
 
 1. die formwechselnde oder die sich spaltende Gesellschaft in den sechs Monaten vor der Offenlegung des Plans für das grenzüberschreitende Vorhaben eine durchschnittliche Zahl von Arbeitnehmern beschäftigt, die mindestens vier Fünfteln des im Recht des Mitgliedstaats der formwechselnden oder der sich spaltenden Gesellschaft festgelegten Schwellenwerts entspricht, der die Mitbestimmung der Arbeitnehmer auslöst,
 
-2. das für die aus einem grenzüberschreitenden Vorhaben hervorgehende Gesellschaft maßgebende innerstaatliche Recht nicht mindestens den gleichen Umfang an Mitbestimmung der Arbeitnehmer vorsieht, wie er in der formwechselnden oder der sich spaltenden Gesellschaft bestand; der Umfang an Mitbestimmung der Arbeitnehmer bemisst sich nach dem Anteil der Arbeitnehmervertreter a)im Aufsichts- oder Verwaltungsorgan,b)in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt oderc)im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist,oder im Aufsichts- oder Verwaltungsorgan, in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt oder im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist,
+2. das für die aus einem grenzüberschreitenden Vorhaben hervorgehende Gesellschaft maßgebende innerstaatliche Recht nicht mindestens den gleichen Umfang an Mitbestimmung der Arbeitnehmer vorsieht, wie er in der formwechselnden oder der sich spaltenden Gesellschaft bestand; der Umfang an Mitbestimmung der Arbeitnehmer bemisst sich nach dem Anteil der Arbeitnehmervertreter
+
+a) im Aufsichts- oder Verwaltungsorgan,
+
+b) in Ausschüssen, in denen die Mitbestimmung der Arbeitnehmer erfolgt oder
+
+c) im Leitungsgremium, das für die Ergebniseinheiten der Gesellschaften zuständig ist,
+
+oder
 
 3. das für die aus dem grenzüberschreitenden Vorhaben hervorgehende Gesellschaft maßgebende innerstaatliche Recht für Arbeitnehmer in Betrieben dieser Gesellschaft, die sich in anderen Mitgliedstaaten befinden, nicht den gleichen Anspruch auf Ausübung von Mitbestimmung vorsieht, wie sie den Arbeitnehmern in demjenigen Mitgliedstaat gewährt wird, in dem die aus dem grenzüberschreitenden Vorhaben hervorgehende Gesellschaft ihren Sitz hat.
 
@@ -207,6 +215,8 @@ In eine Niederschrift, die von der oder dem Vorsitzenden und einem weiteren Mitg
 
 3. die jeweiligen Mehrheiten, mit denen der Beschluss nach Nummer 1 oder Nummer 2 gefasst worden ist.
 
+Eine Abschrift der Niederschrift ist der Leitung zu übermitteln.
+
 ### § 21 — Information über das Verhandlungsergebnis
 
 Die Leitung informiert die Arbeitnehmervertretungen, die Sprecherausschüsse sowie die in inländischen Betrieben vertretenen Gewerkschaften unverzüglich über das Ergebnis der Verhandlungen nach § 20 Satz 1 Nummer 1 oder Nummer 2. Besteht keine Arbeitnehmervertretung, erfolgt die Information gegenüber den Arbeitnehmern.
@@ -283,6 +293,8 @@ Die Regelungen dieses Kapitels finden ab dem Zeitpunkt der Eintragung der aus de
 
 4. für ein Mitglied nach § 9 Absatz 4 nur der Sprecherausschuss, der das Mitglied vorgeschlagen hat.
 
+Für das Abberufungsverfahren gelten die §§ 11 bis 13 entsprechend mit der Maßgabe, dass an die Stelle der formwechselnden oder der sich spaltenden Gesellschaft, der betroffenen Tochtergesellschaften und der betroffenen Betriebe die aus dem grenzüberschreitenden Vorhaben hervorgehende Gesellschaft, ihre Tochtergesellschaften und Betriebe treten; abweichend von § 11 Absatz 4 Satz 3 und 4 und von § 13 Absatz 1 Satz 3 ist für den Beschluss eine Mehrheit von drei Vierteln der abgegebenen Stimmen erforderlich.
+
 (2) Die Wahl eines Mitglieds oder eines Ersatzmitglieds der Arbeitnehmer aus dem Inland im Aufsichts- oder Verwaltungsorgan kann angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen wurde und eine Berichtigung nicht erfolgt ist, es sei denn, dass durch den Verstoß das Wahlergebnis nicht geändert oder beeinflusst werden konnte. Zur Anfechtung berechtigt sind die in Absatz 1 Satz 2 Genannten und die Leitung der aus dem grenzüberschreitenden Vorhaben hervorgegangenen Gesellschaft. Die Klage muss innerhalb eines Monats nach der Bekanntgabe gemäß § 27 Absatz 3 Satz 4 oder 5 erhoben werden.
 
 ### § 29 — Rechtsstellung; Innere Ordnung
@@ -348,6 +360,14 @@ Bei der Wahrnehmung ihrer Aufgaben genießen
 1. die Mitglieder des besonderen Verhandlungsgremiums und
 
 2. die Arbeitnehmervertreter im Aufsichts- oder Verwaltungsorgan der aus dem grenzüberschreitenden Vorhaben hervorgehenden Gesellschaft,
+
+die Beschäftigte der aus einem grenzüberschreitenden Vorhaben hervorgehenden Gesellschaft, ihrer Tochtergesellschaften oder Betriebe oder der formwechselnden oder der sich spaltenden Gesellschaft, betroffenen Tochtergesellschaften oder betroffenen Betriebe sind, den gleichen Schutz und die gleichen Sicherheiten wie die Arbeitnehmervertreter nach den Gesetzen und Gepflogenheiten desjenigen Mitgliedstaats, in dem sie beschäftigt sind. Dies gilt insbesondere für
+
+1. den Kündigungsschutz,
+
+2. die Teilnahme an den Sitzungen der jeweiligen in Satz 1 genannten Gremien und
+
+3. die Entgeltfortzahlung.
 
 ### § 36 — Missbrauchsverbot
 

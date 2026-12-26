@@ -2,7 +2,8 @@
 
 **Abkürzung:** AltvDV
 **Ausfertigungsdatum:** 2002-12-17
-**Stand:** Neugefasst durch Bek. v. 28.2.2005 I 487;
+**Stand:** zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371
+**Hinweis:** Neugefasst durch Bek. v. 28.2.2005 I 487;
 
 ---
 
@@ -18,6 +19,8 @@
 
 3. dieser Verordnung
 
+sowie eine nach diesen Vorschriften bestehende Anzeige- und Mitteilungspflicht zwischen den am Verfahren Beteiligten erfolgen in Form eines amtlich vorgeschriebenen Datensatzes.
+
 (2) Absatz 1 gilt nicht für
 
 1. Mitteilungen an den Zulageberechtigten,
@@ -27,6 +30,8 @@
 3. Anzeigen nach den §§ 5 und 13 oder
 
 4. Mitteilungen nach den §§ 6, 10 Absatz 2 Satz 2 und § 11 Absatz 1 und 3.
+
+Wird die Mitteilung nach § 11 Abs. 1 und 3 über die zentrale Stelle übermittelt, ist Absatz 1 anzuwenden. Die Mitteilung des Anbieters an den Zulageberechtigten nach § 90 Abs. 1 Satz 3 des Einkommensteuergesetzes kann mit der Bescheinigung nach § 92 des Einkommensteuergesetzes erfolgen.
 
 ### § 2 — Technisches Übermittlungsformat
 
@@ -41,6 +46,8 @@
 2. § 32b Absatz 3 des Einkommensteuergesetzes, soweit auf § 22a des Einkommensteuergesetzes verwiesen wird, § 52 Absatz 30b des Einkommensteuergesetzes oder
 
 3. den Abschnitten 3 und 4 dieser Verordnung
+
+hat vorbehaltlich des Satzes 2 den Anforderungen der ISO/IEC 8859-15, Ausgabe März 1999, zu entsprechen. Absatz 2 Satz 2 und 3 gilt entsprechend.
 
 ### § 2a — DIN- und ISO/IEC-Normen
 
@@ -68,7 +75,7 @@ DIN- und ISO/IEC-Normen, auf die in dieser Verordnung verwiesen wird, sind im Be
 
 ### § 5 — Identifikation der am Verfahren Beteiligten
 
-(1) Der Anbieter, die zuständige Stelle und die Familienkassen haben der zentralen Stelle auf Anforderung anzuzeigen:
+(1) Der Anbieter, die zuständige Stelle und die Familienkassen der Bundesagentur für Arbeit haben der zentralen Stelle auf Anforderung anzuzeigen:
 
 1. die Kundenart,
 
@@ -83,8 +90,6 @@ DIN- und ISO/IEC-Normen, auf die in dieser Verordnung verwiesen wird, sind im Be
 6. die Art der Verbindung.
 
 (2) Der Anbieter hat zusätzlich zu den in Absatz 1 aufgeführten Angaben eine Zertifizierungsnummer sowie die Bankverbindung, über welche die Zulagenzahlungen abgewickelt werden sollen, anzuzeigen. Hat der Anbieter ausschließlich Daten nach § 10 Absatz 2a, 2b und 4b des Einkommensteuergesetzes zu übermitteln, ist die Angabe der Bankverbindung nicht erforderlich.
-
-(2a) Die Familienkassen haben zusätzlich zu den in Absatz 1 aufgeführten Angaben eine von ihnen im Außenverhältnis gegenüber dem Kindergeldempfänger verwendete Kurzbezeichnung der Familienkasse anzuzeigen.
 
 (3) Im Fall der Beauftragung eines Auftragnehmers (§ 87d der Abgabenordnung) hat der Auftraggeber der zentralen Stelle auch die in Absatz 1 genannten Daten des Auftragnehmers anzuzeigen. Eine Mandanten- oder Institutionsnummer des Beteiligten beim Auftragnehmer ist ebenfalls anzuzeigen.
 
@@ -120,9 +125,9 @@ DIN- und ISO/IEC-Normen, auf die in dieser Verordnung verwiesen wird, sind im Be
 
 ### § 8 — (weggefallen)
 
-### § 9 — Besondere Mitteilungspflicht der Familienkasse
+### § 9 — Besondere Mitteilungspflicht der Familienkassen der Bundesagentur für Arbeit
 
-Hat die zuständige Familienkasse der zentralen Stelle die Daten für die Gewährung der Kinderzulage übermittelt und wird für diesen gemeldeten Zeitraum das Kindergeld insgesamt zurückgefordert, hat die Familienkasse dies der zentralen Stelle unverzüglich mitzuteilen.
+Haben die Familienkassen der Bundesagentur für Arbeit der zentralen Stelle die Daten für die Gewährung der Kinderzulage übermittelt und wird für diesen gemeldeten Zeitraum das Kindergeld insgesamt zurückgefordert, so haben die Familienkassen der Bundesagentur für Arbeit dies der zentralen Stelle unverzüglich mitzuteilen.
 
 ### § 10 — Besondere Mitteilungspflichten des Anbieters
 
@@ -212,6 +217,8 @@ Bescheide über Forderungen der zentralen Stelle werden von den Hauptzollämtern
 
 9. die im Wohnförderkonto (§ 92a Abs. 2 Satz 1 des Einkommensteuergesetzes) zu berücksichtigenden Beträge.
 
+Werden zugunsten des Altersvorsorgevertrags auch nicht geförderte Beiträge geleistet, sind die Erträge anteilig den geförderten und den nicht geförderten Beiträgen zuzuordnen und entsprechend aufzuzeichnen. Die auf den 31. Dezember des jeweiligen Kalenderjahres fortgeschriebenen Beträge sind gesondert aufzuzeichnen.
+
 (2) Für einen Anbieter nach § 80 zweite Alternative des Einkommensteuergesetzes gilt Absatz 1 sinngemäß. Darüber hinaus hat er Aufzeichnungen zu führen über
 
 1. Beiträge, auf die § 3 Nr. 63 des Einkommensteuergesetzes angewendet wurde; hierzu gehören auch die Beiträge im Sinne des § 5 Abs. 3 Satz 2 der Lohnsteuer-Durchführungsverordnung,
@@ -229,6 +236,8 @@ Bescheide über Forderungen der zentralen Stelle werden von den Hauptzollämtern
 1. die Wiedergabe während der Dauer der Aufbewahrungsfrist verfügbar bleibt und innerhalb angemessener Zeit lesbar gemacht werden kann und
 
 2. die lesbar gemachte Wiedergabe mit der schriftlichen Unterlage bildlich und inhaltlich übereinstimmt.
+
+Das Vorliegen der Voraussetzung nach Satz 1 Nr. 2 ist vor der Vernichtung der schriftlichen Unterlage zu dokumentieren.
 
 (5) Sonstige Vorschriften über Aufzeichnungs- und Aufbewahrungspflichten bleiben unberührt.
 
@@ -283,3 +292,5 @@ Die in § 10 Absatz 4b Satz 4 des Einkommensteuergesetzes genannten mitteilungsp
 2. den Beginn und das Ende des Zeitraums, für den der steuerfreie Zuschuss und die Erstattung der Vorsorgeaufwendungen erfolgt sind, und
 
 3. das Jahr des Zuflusses oder Abflusses.
+
+Eine Mitteilungspflicht nach Satz 1 besteht nicht, wenn die mitteilungspflichtige Stelle der Finanzverwaltung die Zahlung der geleisteten und zurückgeforderten steuerfreien Zuschüsse und der erstatteten Vorsorgeaufwendungen bereits auf Grund anderer Vorschriften elektronisch mitzuteilen hat.

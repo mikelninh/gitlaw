@@ -1,5 +1,4 @@
-# Verordnung über die Höhe der Aufwandsentschädigung für vom Dienst
-freigestellte Personalvertretungsmitglieder
+# Verordnung über die Höhe der Aufwandsentschädigung für vom Dienst freigestellte Personalvertretungsmitglieder
 
 **Abkürzung:** PersVEntV
 **Ausfertigungsdatum:** 1974-07-18

@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total_laws": 290,
-    "total_edges": 242,
-    "total_paragraphs": 94178
+    "total_laws": 271,
+    "total_edges": 239,
+    "total_paragraphs": 96005
   },
   "nodes": [
     {
@@ -20,6 +20,20 @@
       "out_degree": 0
     },
     {
+      "id": "AEG 1994",
+      "name": "Allgemeines Eisenbahngesetz",
+      "paragraph_count": 92,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "AENTG 2009",
+      "name": "Gesetz über zwingende Arbeitsbedingungen für grenzüberschreitend entsandte und für regelmäßig im Inland beschäftigte Arbeitnehmer und Arbeitnehmerinnen",
+      "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
       "id": "AGRSTATG",
       "name": "Gesetz über Agrarstatistiken",
       "paragraph_count": 0,
@@ -30,7 +44,7 @@
       "id": "AKTG",
       "name": "Aktiengesetz",
       "paragraph_count": 0,
-      "in_degree": 1,
+      "in_degree": 3,
       "out_degree": 31
     },
     {
@@ -45,7 +59,7 @@
       "name": "Verordnung über die versicherungsmathematische Bestätigung, den Erläuterungsbericht und den Angemessenheitsbericht des Verantwortlichen Aktuars",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 8
+      "out_degree": 6
     },
     {
       "id": "ALKSTG",
@@ -58,21 +72,7 @@
       "id": "ALKSTV",
       "name": "Verordnung zur Durchführung des Alkoholsteuergesetzes",
       "paragraph_count": 0,
-      "in_degree": 2,
-      "out_degree": 0
-    },
-    {
-      "id": "ANZV",
-      "name": "ANZV",
-      "paragraph_count": 0,
       "in_degree": 3,
-      "out_degree": 0
-    },
-    {
-      "id": "AO",
-      "name": "AO",
-      "paragraph_count": 0,
-      "in_degree": 1,
       "out_degree": 0
     },
     {
@@ -80,14 +80,14 @@
       "name": "Abgabenordnung",
       "paragraph_count": 501,
       "in_degree": 0,
-      "out_degree": 105
+      "out_degree": 28
     },
     {
-      "id": "AOEG",
-      "name": "AOEG",
+      "id": "ASTG",
+      "name": "Gesetz über die Besteuerung bei Auslandsbeziehungen",
       "paragraph_count": 0,
-      "in_degree": 88,
-      "out_degree": 0
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "ASYLBLG",
@@ -111,8 +111,8 @@
       "out_degree": 1
     },
     {
-      "id": "AUFENTHG",
-      "name": "AUFENTHG",
+      "id": "AUSGSTG",
+      "name": "Gesetz zur Durchführung der EU-Verordnung über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe",
       "paragraph_count": 0,
       "in_degree": 1,
       "out_degree": 0
@@ -122,25 +122,25 @@
       "name": "Gesetz zur Ausführung des Abkommens vom 27. Februar 1953 über deutsche Auslandsschulden",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 3
+      "out_degree": 4
     },
     {
       "id": "AUSLWBENTSCHG",
       "name": "Gesetz zur näheren Regelung der Entschädigungsansprüche für Auslandsbonds",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 14
+      "out_degree": 16
     },
     {
       "id": "AUSLWBG",
       "name": "Gesetz zur Bereinigung von deutschen Schuldverschreibungen, die auf ausländische Währung lauten",
       "paragraph_count": 0,
-      "in_degree": 15,
+      "in_degree": 17,
       "out_degree": 0
     },
     {
       "id": "AUSLWBGDV 9",
-      "name": "Neunte Durchführungsverordnung zum Bereinigungsgesetz für deutsche",
+      "name": "Neunte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Zweite Ergänzung des Verzeichnisses der Auslandsbonds)",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -149,7 +149,7 @@
       "id": "AWAFFV",
       "name": "Allgemeine Waffengesetz-Verordnung",
       "paragraph_count": 0,
-      "in_degree": 1,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
@@ -162,7 +162,7 @@
     {
       "id": "AZRG-DV",
       "name": "Verordnung zur Durchführung des Gesetzes über das Ausländerzentralregister",
-      "paragraph_count": 23,
+      "paragraph_count": 24,
       "in_degree": 0,
       "out_degree": 1
     },
@@ -181,15 +181,8 @@
       "out_degree": 1
     },
     {
-      "id": "BAFÖG-EINKOMMENSV",
-      "name": "Verordnung zur Bezeichnung der als Einkommen geltenden sonstigen",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 8
-    },
-    {
       "id": "BAFÖGFACHLEHRERV",
-      "name": "Verordnung über die Ausbildungsförderung für den Besuch von Instituten",
+      "name": "Verordnung über die Ausbildungsförderung für den Besuch von Instituten zur Ausbildung von Fachlehrern und Sportlehrern",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -198,7 +191,14 @@
       "id": "BBANKG",
       "name": "Gesetz über die Deutsche Bundesbank",
       "paragraph_count": 0,
-      "in_degree": 12,
+      "in_degree": 14,
+      "out_degree": 1
+    },
+    {
+      "id": "BBAUG",
+      "name": "Baugesetzbuch",
+      "paragraph_count": 0,
+      "in_degree": 1,
       "out_degree": 0
     },
     {
@@ -209,18 +209,11 @@
       "out_degree": 1
     },
     {
-      "id": "BBESG",
-      "name": "Bundesbesoldungsgesetz",
+      "id": "BBIG 2005",
+      "name": "Berufsbildungsgesetz",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "BBG",
-      "name": "BBG",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
+      "out_degree": 3
     },
     {
       "id": "BBPLG",
@@ -231,8 +224,15 @@
     },
     {
       "id": "BBVANPG 91",
-      "name": "Gesetz über die Anpassung von Dienst- und Versorgungsbezügen in Bund und",
+      "name": "Gesetz über die Anpassung von Dienst- und Versorgungsbezügen in Bund und Ländern 1991",
       "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "BDSG 2018",
+      "name": "Bundesdatenschutzgesetz",
+      "paragraph_count": 87,
       "in_degree": 0,
       "out_degree": 1
     },
@@ -240,7 +240,7 @@
       "id": "BEAMTVG",
       "name": "Gesetz über die Versorgung der Beamten und Richter des Bundes",
       "paragraph_count": 0,
-      "in_degree": 4,
+      "in_degree": 8,
       "out_degree": 1
     },
     {
@@ -254,7 +254,7 @@
       "id": "BEG",
       "name": "Bundesgesetz zur Entschädigung für Opfer der nationalsozialistischen Verfolgung",
       "paragraph_count": 275,
-      "in_degree": 101,
+      "in_degree": 100,
       "out_degree": 1
     },
     {
@@ -276,7 +276,14 @@
       "name": "Dritte Verordnung zur Durchführung des Bundesentschädigungsgesetzes",
       "paragraph_count": 54,
       "in_degree": 0,
-      "out_degree": 49
+      "out_degree": 46
+    },
+    {
+      "id": "BEGDV 5",
+      "name": "Fünfte Verordnung zur Durchführung des Bundesentschädigungsgesetzes",
+      "paragraph_count": 3,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "BEGDV 6",
@@ -287,7 +294,7 @@
     },
     {
       "id": "BEGDV6ERGVO",
-      "name": "Verordnung zur Änderung und Ergänzung der Sechsten Verordnung zur",
+      "name": "Verordnung zur Änderung und Ergänzung der Sechsten Verordnung zur Durchführung des Bundesentschädigungsgesetzes",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 5
@@ -300,11 +307,11 @@
       "out_degree": 2
     },
     {
-      "id": "BERVERSV",
-      "name": "BERVERSV",
+      "id": "BESVNG 2",
+      "name": "Zweites Gesetz zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern",
       "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
+      "in_degree": 0,
+      "out_degree": 3
     },
     {
       "id": "BETRAVG",
@@ -314,36 +321,36 @@
       "out_degree": 0
     },
     {
-      "id": "BEWÄNDG 1971",
-      "name": "Gesetz zur Änderung bewertungsrechtlicher und anderer steuerrechtlicher",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "BFSTRMG",
       "name": "Gesetz über die Erhebung von streckenbezogenen Gebühren für die Benutzung von Bundesautobahnen und Bundesstraßen",
       "paragraph_count": 0,
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 0
     },
     {
       "id": "BGB",
       "name": "Bürgerliches Gesetzbuch",
-      "paragraph_count": 2518,
-      "in_degree": 11,
-      "out_degree": 20
+      "paragraph_count": 2524,
+      "in_degree": 12,
+      "out_degree": 32
     },
     {
       "id": "BGBEG",
       "name": "Einführungsgesetz zum Bürgerlichen Gesetzbuche",
-      "paragraph_count": 220,
-      "in_degree": 7,
+      "paragraph_count": 230,
+      "in_degree": 18,
       "out_degree": 0
     },
     {
+      "id": "BGEBG",
+      "name": "Gesetz über Gebühren und Auslagen des Bundes",
+      "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
       "id": "BGRUVERKOLYMPG",
-      "name": "Gesetz über den Verkauf von bundeseigenem Gelände in München zur",
+      "name": "Gesetz über den Verkauf von bundeseigenem Gelände in München zur Errichtung frei finanzierter Wohnungen, die während der Olympischen Spiele 1972 als Olympisches Dorf der Männer benutzt werden sollen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -360,13 +367,13 @@
       "name": "Bundeshaushaltsordnung",
       "paragraph_count": 124,
       "in_degree": 3,
-      "out_degree": 22
+      "out_degree": 18
     },
     {
       "id": "BIMSCHG",
       "name": "Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge",
       "paragraph_count": 0,
-      "in_degree": 1,
+      "in_degree": 3,
       "out_degree": 0
     },
     {
@@ -384,11 +391,39 @@
       "out_degree": 1
     },
     {
+      "id": "BKAG 2018",
+      "name": "Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten",
+      "paragraph_count": 108,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
       "id": "BLG",
       "name": "Bundesleistungsgesetz",
       "paragraph_count": 97,
+      "in_degree": 1,
+      "out_degree": 1
+    },
+    {
+      "id": "BMELDDÜV 2 2015",
+      "name": "Verordnung zur Durchführung von regelmäßigen Datenübermittlungen der Meldebehörden an Behörden oder sonstige öffentliche Stellen des Bundes",
+      "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
+    },
+    {
+      "id": "BMG",
+      "name": "Bundesmeldegesetz",
+      "paragraph_count": 61,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
+      "id": "BNATSCHG 2009",
+      "name": "Gesetz über Naturschutz und Landschaftspflege",
+      "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 3
     },
     {
       "id": "BNDG",
@@ -402,19 +437,40 @@
       "name": "Bundesnotarordnung",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 3
+      "out_degree": 2
+    },
+    {
+      "id": "BODVERKFKRV",
+      "name": "Verordnung über den anerkannten Umschulungsabschluss Geprüfte Fachkraft Bodenverkehrsdienst im Luftverkehr",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 0
     },
     {
       "id": "BOKRAFT 1975",
       "name": "Verordnung über den Betrieb von Kraftfahrunternehmen im Personenverkehr",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 10
+      "out_degree": 8
+    },
+    {
+      "id": "BOSOG",
+      "name": "Gesetz über die Sonderung unvermessener und überbauter Grundstücke nach der Karte",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 0
     },
     {
       "id": "BQFG",
       "name": "Gesetz über die Feststellung der Gleichwertigkeit von Berufsqualifikationen",
       "paragraph_count": 20,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "BRPHV",
+      "name": "Verordnung über die Raumordnung im Bund für einen länderübergreifenden Hochwasserschutz",
+      "paragraph_count": 2,
       "in_degree": 0,
       "out_degree": 1
     },
@@ -427,7 +483,7 @@
     },
     {
       "id": "BRÜG",
-      "name": "Bundesgesetz zur Regelung der rückerstattungsrechtlichen",
+      "name": "Bundesgesetz zur Regelung der rückerstattungsrechtlichen Geldverbindlichkeiten des Deutschen Reichs und gleichgestellter Rechtsträger",
       "paragraph_count": 0,
       "in_degree": 13,
       "out_degree": 0
@@ -438,13 +494,6 @@
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 13
-    },
-    {
-      "id": "BSTATG",
-      "name": "BSTATG",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
     },
     {
       "id": "BSTATG 1987",
@@ -517,6 +566,13 @@
       "out_degree": 0
     },
     {
+      "id": "DWDG",
+      "name": "Gesetz über den Deutschen Wetterdienst",
+      "paragraph_count": 14,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
       "id": "EAEG",
       "name": "Anlegerentschädigungsgesetz",
       "paragraph_count": 19,
@@ -535,21 +591,21 @@
       "name": "Gesetz für den Ausbau erneuerbarer Energien",
       "paragraph_count": 200,
       "in_degree": 0,
-      "out_degree": 4
+      "out_degree": 31
     },
     {
       "id": "EEMD-ZVANL I",
       "name": "Vereinbarung über die Durchführung des Prüfverfahrens zur Erbringung mautdienstbezogener Leistungen",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 6
+      "out_degree": 2
     },
     {
       "id": "EEMD-ZVANL II",
       "name": "Vertrag über die Durchführung des europäischen elektronischen Mautdienstes auf Bundesstraßen im Geltungsbereich des Bundesfernstraßenmautgesetzes",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 12
+      "out_degree": 8
     },
     {
       "id": "EGGMBHG",
@@ -562,14 +618,7 @@
       "id": "EINSIG",
       "name": "Einlagensicherungsgesetz",
       "paragraph_count": 0,
-      "in_degree": 15,
-      "out_degree": 1
-    },
-    {
-      "id": "EKFV",
-      "name": "Verordnung über die Teilnahme von Elektrokleinstfahrzeugen am Straßenverkehr",
-      "paragraph_count": 0,
-      "in_degree": 0,
+      "in_degree": 16,
       "out_degree": 1
     },
     {
@@ -595,7 +644,7 @@
     },
     {
       "id": "ENTSCHG",
-      "name": "Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener",
+      "name": "Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener Vermögensfragen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 2
@@ -612,7 +661,7 @@
       "name": "Gesetz über die Elektrizitäts- und Gasversorgung",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 113
+      "out_degree": 121
     },
     {
       "id": "ESBO",
@@ -625,21 +674,21 @@
       "id": "ESTG",
       "name": "Einkommensteuergesetz",
       "paragraph_count": 0,
-      "in_degree": 16,
-      "out_degree": 3
+      "in_degree": 20,
+      "out_degree": 7
     },
     {
       "id": "EU/EWRHWV 2016",
       "name": "Verordnung über die für Staatsangehörige eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz geltenden Voraussetzungen für die Ausübung eines zulassungspflichtigen Handwerks",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 3
+      "out_degree": 7
     },
     {
       "id": "EUPAG",
       "name": "Gesetz über die Tätigkeit europäischer Patentanwälte in Deutschland",
       "paragraph_count": 0,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
@@ -657,46 +706,11 @@
       "out_degree": 1
     },
     {
-      "id": "EVO",
-      "name": "EVO",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
-    },
-    {
-      "id": "EÜG",
-      "name": "Gesetz über den Einfluß von Eignungsübungen der Streitkräfte auf Vertragsverhältnisse der Arbeitnehmer und Handelsvertreter sowie auf Beamtenverhältnisse",
-      "paragraph_count": 13,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "FATCA-USA-UMSV",
-      "name": "Verordnung zur Umsetzung der Verpflichtungen aus dem Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten und hinsichtlich der als Gesetz über die Steuerehrlichkeit bezüglich Auslandskonten bekannten US-amerikanischen Informations- und Meldebestimmungen",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "FEV",
-      "name": "FEV",
-      "paragraph_count": 0,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
-      "id": "FEV 2010",
-      "name": "Verordnung über die Zulassung von Personen zum Straßenverkehr",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 4
-    },
-    {
       "id": "FGO",
       "name": "Finanzgerichtsordnung",
-      "paragraph_count": 167,
+      "paragraph_count": 168,
       "in_degree": 1,
-      "out_degree": 1
+      "out_degree": 0
     },
     {
       "id": "FINAUSGLG 2005",
@@ -710,7 +724,14 @@
       "name": "Gesetz über die Bundesanstalt für Finanzdienstleistungsaufsicht",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 4
+    },
+    {
+      "id": "FLURBG",
+      "name": "Flurbereinigungsgesetz",
+      "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "FLÜHG",
@@ -741,16 +762,23 @@
       "out_degree": 1
     },
     {
-      "id": "FUTTMV",
-      "name": "FUTTMV",
-      "paragraph_count": 0,
+      "id": "G10 2001",
+      "name": "Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses",
+      "paragraph_count": 29,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "GAPDZV",
+      "name": "Verordnung zur Durchführung der GAP-Direktzahlungen",
+      "paragraph_count": 30,
       "in_degree": 1,
       "out_degree": 0
     },
     {
-      "id": "G10 2001",
-      "name": "Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses",
-      "paragraph_count": 29,
+      "id": "GAPINVEKOSV",
+      "name": "Verordnung zur Durchführung des Integrierten Verwaltungs- und Kontrollsystems",
+      "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
     },
@@ -760,13 +788,6 @@
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
-    },
-    {
-      "id": "GBBERG",
-      "name": "GBBERG",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
     },
     {
       "id": "GBO",
@@ -783,24 +804,24 @@
       "out_degree": 1
     },
     {
-      "id": "GEEV",
-      "name": "GEEV",
+      "id": "GELDWNOG",
+      "name": "Gesetz über den Erlaß von Rechtsverordnungen auf dem Gebiet der Neuordnung des Geldwesens und über die Neufestsetzung des Nennkapitals von Geldinstituten in der Rechtsform von Kapitalgesellschaften",
       "paragraph_count": 0,
-      "in_degree": 3,
-      "out_degree": 0
+      "in_degree": 0,
+      "out_degree": 2
     },
     {
       "id": "GENG",
       "name": "Gesetz betreffend die Erwerbs- und Wirtschaftsgenossenschaften",
       "paragraph_count": 0,
-      "in_degree": 6,
+      "in_degree": 9,
       "out_degree": 0
     },
     {
-      "id": "GESCHMMG",
-      "name": "GESCHMMG",
+      "id": "GEPBETRWMAPROBUSMANFV",
+      "name": "Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Betriebswirt nach dem Berufsbildungsgesetz und Geprüfte Betriebswirtin nach dem Berufsbildungsgesetz-Master Professional in Business Management nach dem Berufsbildungsgesetz",
       "paragraph_count": 0,
-      "in_degree": 6,
+      "in_degree": 1,
       "out_degree": 0
     },
     {
@@ -808,7 +829,7 @@
       "name": "Gewerbeordnung",
       "paragraph_count": 0,
       "in_degree": 14,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
       "id": "GEWSTG",
@@ -821,7 +842,7 @@
       "id": "GG",
       "name": "Grundgesetz für die Bundesrepublik Deutschland",
       "paragraph_count": 201,
-      "in_degree": 45,
+      "in_degree": 76,
       "out_degree": 0
     },
     {
@@ -830,13 +851,6 @@
       "paragraph_count": 15,
       "in_degree": 0,
       "out_degree": 1
-    },
-    {
-      "id": "GKG",
-      "name": "GKG",
-      "paragraph_count": 0,
-      "in_degree": 2,
-      "out_degree": 0
     },
     {
       "id": "GMBHG",
@@ -864,21 +878,21 @@
       "name": "Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Ergänzung der Millionenkreditvorschriften nach dem Kreditwesengesetz",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 6
+      "out_degree": 9
     },
     {
       "id": "GVG",
       "name": "Gerichtsverfassungsgesetz",
-      "paragraph_count": 215,
+      "paragraph_count": 216,
       "in_degree": 2,
       "out_degree": 1
     },
     {
       "id": "GWB",
       "name": "Gesetz gegen Wettbewerbsbeschränkungen",
-      "paragraph_count": 238,
-      "in_degree": 1,
-      "out_degree": 86
+      "paragraph_count": 240,
+      "in_degree": 0,
+      "out_degree": 91
     },
     {
       "id": "GWG 2017",
@@ -886,20 +900,6 @@
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 2
-    },
-    {
-      "id": "GÜKG",
-      "name": "GÜKG",
-      "paragraph_count": 0,
-      "in_degree": 14,
-      "out_degree": 0
-    },
-    {
-      "id": "GÜKG§6AV",
-      "name": "Verordnung über die Anerkennung von Stadt- und Landkreisen nach § 6a des",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 14
     },
     {
       "id": "HAG",
@@ -931,38 +931,38 @@
     },
     {
       "id": "HEILPRGDV 1",
-      "name": "Erste Durchführungsverordnung zum Gesetz über die berufsmäßige Ausübung",
+      "name": "Erste Durchführungsverordnung zum Gesetz über die berufsmäßige Ausübung der Heilkunde ohne Bestallung (Heilpraktikergesetz)",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 2
     },
     {
-      "id": "HG",
-      "name": "HG",
-      "paragraph_count": 0,
-      "in_degree": 6,
-      "out_degree": 0
-    },
-    {
       "id": "HGB",
       "name": "Handelsgesetzbuch",
-      "paragraph_count": 688,
-      "in_degree": 5,
-      "out_degree": 66
+      "paragraph_count": 689,
+      "in_degree": 8,
+      "out_degree": 82
     },
     {
       "id": "HGBEG",
       "name": "Einführungsgesetz zum Handelsgesetzbuch",
       "paragraph_count": 84,
-      "in_degree": 54,
+      "in_degree": 65,
       "out_degree": 0
     },
     {
       "id": "HINSCHG",
       "name": "Gesetz für einen besseren Schutz hinweisgebender Personen",
       "paragraph_count": 0,
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 14
+    },
+    {
+      "id": "HKNRG",
+      "name": "Gesetz zur Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen sowie zur Schaffung von Herkunftsnachweisregistern für Gas, Wärme oder Kälte aus erneuerbaren Energien",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 0
     },
     {
       "id": "HUFBESCHLG 2006",
@@ -993,18 +993,25 @@
       "out_degree": 1
     },
     {
-      "id": "INHKONTROLLV",
-      "name": "Verordnung über die Anzeigen nach § 2c des Kreditwesengesetzes und § 17 des Versicherungsaufsichtsgesetzes",
+      "id": "INNAUSV",
+      "name": "Verordnung zu den Innovationsausschreibungen",
       "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 3
+      "in_degree": 16,
+      "out_degree": 0
     },
     {
-      "id": "INVSTG",
-      "name": "INVSTG",
+      "id": "IREGBV",
+      "name": "Verordnung zum Betrieb des Implantateregisters Deutschland",
       "paragraph_count": 0,
-      "in_degree": 6,
+      "in_degree": 8,
       "out_degree": 0
+    },
+    {
+      "id": "IREGG",
+      "name": "Gesetz zum Implantateregister Deutschland",
+      "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 8
     },
     {
       "id": "JGG",
@@ -1016,13 +1023,13 @@
     {
       "id": "KAGB",
       "name": "Kapitalanlagegesetzbuch",
-      "paragraph_count": 405,
-      "in_degree": 29,
+      "paragraph_count": 416,
+      "in_degree": 49,
       "out_degree": 0
     },
     {
       "id": "KARG",
-      "name": "Gesetz über Änderungen von Vorschriften des Zweiten Buches der",
+      "name": "Gesetz über Änderungen von Vorschriften des Zweiten Buches der Reichsversicherungsordnung und zur Ergänzung des Sozialgerichtsgesetzes",
       "paragraph_count": 14,
       "in_degree": 0,
       "out_degree": 2
@@ -1038,7 +1045,7 @@
       "id": "KFWV",
       "name": "Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht",
       "paragraph_count": 0,
-      "in_degree": 14,
+      "in_degree": 84,
       "out_degree": 0
     },
     {
@@ -1052,28 +1059,28 @@
       "id": "KMAG",
       "name": "Gesetz zur Aufsicht über Märkte für Kryptowerte",
       "paragraph_count": 51,
-      "in_degree": 1,
+      "in_degree": 9,
       "out_degree": 0
     },
     {
-      "id": "KRAFTNAV",
-      "name": "Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung",
+      "id": "KONZVGV",
+      "name": "Verordnung über die Vergabe von Konzessionen",
       "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
+      "in_degree": 2,
+      "out_degree": 0
     },
     {
       "id": "KREDWG",
       "name": "Gesetz über das Kreditwesen",
       "paragraph_count": 0,
-      "in_degree": 11,
-      "out_degree": 16
+      "in_degree": 18,
+      "out_degree": 118
     },
     {
       "id": "KRZWMG",
       "name": "Gesetz über den Zweitmarkt für notleidende Kredite und über Kreditdienstleistungsinstitute",
       "paragraph_count": 0,
-      "in_degree": 2,
+      "in_degree": 8,
       "out_degree": 0
     },
     {
@@ -1087,21 +1094,14 @@
       "id": "KVBG",
       "name": "Gesetz zur Reduzierung und zur Beendigung der Kohleverstromung",
       "paragraph_count": 67,
-      "in_degree": 38,
+      "in_degree": 40,
       "out_degree": 0
     },
     {
       "id": "KWKAUSV",
       "name": "Verordnung zur Einführung von Ausschreibungen zur Ermittlung der Höhe der Zuschlagszahlungen für KWK-Anlagen und für innovative KWK-Systeme",
       "paragraph_count": 0,
-      "in_degree": 19,
-      "out_degree": 3
-    },
-    {
-      "id": "KWKG",
-      "name": "KWKG",
-      "paragraph_count": 0,
-      "in_degree": 4,
+      "in_degree": 54,
       "out_degree": 0
     },
     {
@@ -1109,13 +1109,13 @@
       "name": "Gesetz für die Erhaltung, die Modernisierung und den Ausbau der Kraft-Wärme-Kopplung",
       "paragraph_count": 51,
       "in_degree": 0,
-      "out_degree": 19
+      "out_degree": 56
     },
     {
       "id": "LAG",
       "name": "Gesetz über den Lastenausgleich",
       "paragraph_count": 174,
-      "in_degree": 35,
+      "in_degree": 33,
       "out_degree": 0
     },
     {
@@ -1123,7 +1123,7 @@
       "name": "Elftes Gesetz zur Änderung des Lastenausgleichsgesetzes",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 12
     },
     {
       "id": "LAGÄNDG 14",
@@ -1137,53 +1137,32 @@
       "name": "Viertes Gesetz zur Änderung des Lastenausgleichsgesetzes",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 27
+      "out_degree": 14
     },
     {
       "id": "LASAARDV 2",
-      "name": "Zweite Verordnung zur Durchführung des Gesetzes zur Einführung von",
+      "name": "Zweite Verordnung zur Durchführung des Gesetzes zur Einführung von Vorschriften des Lastenausgleichsrechts im Saarland",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "LASAAREG",
-      "name": "Gesetz zur Einführung von Vorschriften des Lastenausgleichsrechts im",
+      "name": "Gesetz zur Einführung von Vorschriften des Lastenausgleichsrechts im Saarland",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 3
     },
     {
-      "id": "LFÜG",
-      "name": "Gesetz über den Übergang auf das neue Lebensmittel- und Futtermittelrecht",
-      "paragraph_count": 6,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "LUFTBO",
       "name": "Betriebsordnung für Luftfahrtgerät",
       "paragraph_count": 0,
-      "in_degree": 2,
+      "in_degree": 1,
       "out_degree": 0
     },
     {
-      "id": "LUFTBODV 1 2008",
-      "name": "Erste Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Anwendungsbestimmungen zu Anhang III - EU-OPS - der VO (EWG) Nr. 3922/91",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "LUFTBODV 3 2009",
-      "name": "Dritte Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Ausrüstung und Betrieb des Luftfahrtgerätes außerhalb von Luftfahrtunternehmen)",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "LUFTBODV 4",
-      "name": "Vierte Durchführungsverordnung zur",
+      "name": "Vierte Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Ausrüstung und Betrieb von Heißluftballonen und Heißluft-Luftschiffen)",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -1199,28 +1178,28 @@
       "id": "LUFTPERSV",
       "name": "Verordnung über Luftfahrtpersonal",
       "paragraph_count": 0,
-      "in_degree": 9,
+      "in_degree": 8,
       "out_degree": 0
     },
     {
       "id": "LUFTPERSVDV 2",
-      "name": "Zweite Durchführungsverordnung zur Verordnung über Luftfahrtpersonal",
+      "name": "Zweite Durchführungsverordnung zur Verordnung über Luftfahrtpersonal (Anwendungsbestimmungen für die Ausbildung und Prüfung für den Erwerb von Lizenzen und Berechtigungen für Luftfahrer gemäß der Verordnung über Luftfahrtpersonal)",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 9
+      "out_degree": 8
     },
     {
       "id": "LUFTSIG",
       "name": "Luftsicherheitsgesetz",
       "paragraph_count": 0,
       "in_degree": 1,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "LUFTVG",
       "name": "Luftverkehrsgesetz",
       "paragraph_count": 0,
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 0
     },
     {
@@ -1229,13 +1208,6 @@
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
-    },
-    {
-      "id": "LUFTVO",
-      "name": "LUFTVO",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
     },
     {
       "id": "LWERZGSCHULPROG",
@@ -1252,17 +1224,17 @@
       "out_degree": 0
     },
     {
-      "id": "MAUTSYSG",
-      "name": "MAUTSYSG",
-      "paragraph_count": 0,
-      "in_degree": 9,
-      "out_degree": 0
-    },
-    {
       "id": "MESSBG",
       "name": "Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen",
       "paragraph_count": 0,
-      "in_degree": 132,
+      "in_degree": 138,
+      "out_degree": 0
+    },
+    {
+      "id": "MESSEG",
+      "name": "Gesetz über das Inverkehrbringen und die Bereitstellung von Messgeräten auf dem Markt, ihre Verwendung und Eichung sowie über Fertigpackungen",
+      "paragraph_count": 0,
+      "in_degree": 2,
       "out_degree": 0
     },
     {
@@ -1276,33 +1248,19 @@
       "id": "MPDG",
       "name": "Gesetz zur Durchführung unionsrechtlicher Vorschriften betreffend Medizinprodukte",
       "paragraph_count": 110,
-      "in_degree": 2,
-      "out_degree": 1
+      "in_degree": 5,
+      "out_degree": 3
     },
     {
       "id": "MPG",
       "name": "Gesetz über Medizinprodukte",
       "paragraph_count": 2,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 3
     },
     {
-      "id": "MUSCHG",
-      "name": "MUSCHG",
-      "paragraph_count": 0,
-      "in_degree": 4,
-      "out_degree": 0
-    },
-    {
-      "id": "MV",
-      "name": "Verordnung über Mitteilungen an die Finanzbehörden durch andere Behörden und öffentlich-rechtliche Rundfunkanstalten",
-      "paragraph_count": 12,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "MVSCHPANO",
-      "name": "Schiffahrtspolizeiliche Anordnung über die Ergänzung von Schiffahrtszeichen auf den Seeschiffahrtsstraßen im Bereich des Landes Mecklenburg-Vorpommern",
+      "id": "NATOTRSTATVTRG",
+      "name": "Gesetz zu dem Abkommen zwischen den Parteien des Nordatlantikvertrags vom 19. Juni 1951 über die Rechtsstellung ihrer Truppen und zu den Zusatzvereinbarungen vom 3. August 1959 zu diesem Abkommen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -1311,7 +1269,7 @@
       "id": "NDAV",
       "name": "Verordnung über Allgemeine Bedingungen für den Netzanschluss und dessen Nutzung für die Gasversorgung in Niederdruck",
       "paragraph_count": 30,
-      "in_degree": 3,
+      "in_degree": 7,
       "out_degree": 0
     },
     {
@@ -1329,11 +1287,18 @@
       "out_degree": 1
     },
     {
+      "id": "OZG",
+      "name": "Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen",
+      "paragraph_count": 17,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
       "id": "PATG",
       "name": "Patentgesetz",
       "paragraph_count": 0,
       "in_degree": 1,
-      "out_degree": 6
+      "out_degree": 0
     },
     {
       "id": "PBEFG",
@@ -1350,11 +1315,18 @@
       "out_degree": 5
     },
     {
+      "id": "PFAV",
+      "name": "Verordnung betreffend die Aufsicht über Pensionsfonds und über die Durchführung reiner Beitragszusagen in der betrieblichen Altersversorgung",
+      "paragraph_count": 49,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
       "id": "PKDBSA",
       "name": "Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG Köln (Anlage zur Verordnung über die Feststellung der Satzung der Pensionskasse Deutscher Eisenbahnen und Straßenbahnen VVaG)",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 79
+      "out_degree": 33
     },
     {
       "id": "PLANSIG",
@@ -1379,49 +1351,112 @@
     },
     {
       "id": "RAG 1",
-      "name": "Erstes Gesetz über die Anpassung der Renten aus den gesetzlichen",
-      "paragraph_count": 10,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "RAG 2",
-      "name": "Zweites Gesetz über die Anpassung der Renten aus den gesetzlichen",
+      "name": "Erstes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen aus Anlaß der Veränderung der allgemeinen Bemessungsgrundlage für das Jahr 1958",
       "paragraph_count": 10,
       "in_degree": 0,
       "out_degree": 2
     },
     {
-      "id": "RAG 3",
-      "name": "Drittes Gesetz über die Anpassung der Renten aus den gesetzlichen",
-      "paragraph_count": 9,
+      "id": "RAG 11",
+      "name": "Elftes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
+      "paragraph_count": 16,
       "in_degree": 0,
       "out_degree": 1
+    },
+    {
+      "id": "RAG 12",
+      "name": "Zwölftes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung (Art. 4 d. Dritten Rentenversicherungs- Änderungsgesetzes - 3. RVÄndG)",
+      "paragraph_count": 15,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "RAG 13",
+      "name": "Dreizehntes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
+      "paragraph_count": 17,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "RAG 14",
+      "name": "Vierzehntes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
+      "paragraph_count": 17,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "RAG 15",
+      "name": "Fünfzehntes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
+      "paragraph_count": 16,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "RAG 16",
+      "name": "Sechzehntes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
+      "paragraph_count": 17,
+      "in_degree": 0,
+      "out_degree": 1
+    },
+    {
+      "id": "RAG 2",
+      "name": "Zweites Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen aus Anlaß der Veränderung der allgemeinen Bemessungsgrundlage für das Jahr 1959",
+      "paragraph_count": 10,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "RAG 20",
+      "name": "Gesetz zur Zwanzigsten Rentenanpassung und zur Verbesserung der Finanzgrundlagen der gesetzlichen Rentenversicherung",
+      "paragraph_count": 21,
+      "in_degree": 0,
+      "out_degree": 20
+    },
+    {
+      "id": "RAG 3",
+      "name": "Drittes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen aus Anlaß der Veränderung der allgemeinen Bemessungsgrundlage für das Jahr 1960",
+      "paragraph_count": 9,
+      "in_degree": 0,
+      "out_degree": 2
     },
     {
       "id": "RAG 4",
-      "name": "Viertes Gesetz über die Anpassung der Renten aus den gesetzlichen",
+      "name": "Viertes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen aus Anlaß der Veränderung der allgemeinen Bemessungsgrundlage für das Jahr 1961",
       "paragraph_count": 12,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "RAG 5",
-      "name": "Fünftes Gesetz über die Anpassung der Renten aus den gesetzlichen",
+      "name": "Fünftes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen aus Anlaß der Veränderung der allgemeinen Bemessungsgrundlage für das Jahr 1962",
       "paragraph_count": 12,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 2
     },
     {
       "id": "RAG 6",
-      "name": "Sechstes Gesetz über die Anpassung der Renten aus den gesetzlichen",
+      "name": "Sechstes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
       "paragraph_count": 18,
+      "in_degree": 0,
+      "out_degree": 2
+    },
+    {
+      "id": "RAG 7",
+      "name": "Siebentes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung",
+      "paragraph_count": 16,
       "in_degree": 0,
       "out_degree": 1
     },
     {
+      "id": "REVIERJAGDMEISTERPRV",
+      "name": "Verordnung über die Meisterprüfung zum anerkannten Fortbildungsabschluss Revierjagdmeister und Revierjagdmeisterin",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 0
+    },
+    {
       "id": "RVERMVG§6DV",
-      "name": "Verordnung zur Durchführung des § 6 des Gesetzes zur vorläufigen Regelung",
+      "name": "Verordnung zur Durchführung des § 6 des Gesetzes zur vorläufigen Regelung der Rechtsverhältnisse des Reichsvermögens und der preußischen Beteiligungen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -1430,19 +1465,12 @@
       "id": "RVO",
       "name": "Reichsversicherungsordnung",
       "paragraph_count": 31,
-      "in_degree": 12,
+      "in_degree": 24,
       "out_degree": 0
     },
     {
       "id": "SAARGLV",
-      "name": "Verordnung über die Gleichstellung von aus dem Saargebiet verdrängten",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "SACHENR-DV",
-      "name": "Verordnung zur Durchführung des Grundbuchbereinigungsgesetzes und anderer Vorschriften auf dem Gebiet des Sachenrechts",
+      "name": "Verordnung über die Gleichstellung von aus dem Saargebiet verdrängten Deutschen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -1451,33 +1479,19 @@
       "id": "SAG",
       "name": "Gesetz zur Sanierung und Abwicklung von Instituten und Finanzgruppen",
       "paragraph_count": 205,
-      "in_degree": 4,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
-      "id": "SBG 2016",
-      "name": "Soldatinnen- und Soldatenbeteiligungsgesetz",
-      "paragraph_count": 65,
-      "in_degree": 0,
-      "out_degree": 2
-    },
-    {
-      "id": "SCHNELLLG",
-      "name": "Gesetz über die Bereitstellung flächendeckender Schnellladeinfrastruktur für reine Batterieelektrofahrzeuge",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "SCHUV",
-      "name": "Verordnung über die Erfüllung von Entschädigungs- und",
+      "name": "Verordnung über die Erfüllung von Entschädigungs- und Ausgleichsleistungsansprüchen durch Begebung und Zuteilung von Schuldverschreibungen des Entschädigungsfonds",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
     },
     {
-      "id": "SEESCHSTRO",
-      "name": "SEESCHSTRO",
+      "id": "SEEANLG",
+      "name": "Seeanlagengesetz",
       "paragraph_count": 0,
       "in_degree": 1,
       "out_degree": 0
@@ -1497,27 +1511,6 @@
       "out_degree": 0
     },
     {
-      "id": "SGB",
-      "name": "SGB",
-      "paragraph_count": 0,
-      "in_degree": 60,
-      "out_degree": 0
-    },
-    {
-      "id": "SGB 1",
-      "name": "Sozialgesetzbuch (SGB) Erstes Buch (I) - Allgemeiner Teil - (Artikel I des Gesetzes vom 11. Dezember 1975, BGBl. I S. 3015)",
-      "paragraph_count": 83,
-      "in_degree": 0,
-      "out_degree": 2
-    },
-    {
-      "id": "SGB 10",
-      "name": "Zehntes Buch Sozialgesetzbuch - Sozialverwaltungsverfahren und Sozialdatenschutz -",
-      "paragraph_count": 135,
-      "in_degree": 0,
-      "out_degree": 4
-    },
-    {
       "id": "SGB 12",
       "name": "Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022)",
       "paragraph_count": 194,
@@ -1526,15 +1519,8 @@
     },
     {
       "id": "SGB 2",
-      "name": "Sozialgesetzbuch (SGB) Zweites Buch (II) - Bürgergeld, Grundsicherung für Arbeitsuchende - (Artikel 1 des Gesetzes vom 24. Dezember 2003, BGBl. I S. 2954)",
-      "paragraph_count": 152,
-      "in_degree": 0,
-      "out_degree": 3
-    },
-    {
-      "id": "SGB 5",
-      "name": "Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477)",
-      "paragraph_count": 695,
+      "name": "Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende",
+      "paragraph_count": 156,
       "in_degree": 0,
       "out_degree": 1
     },
@@ -1546,11 +1532,18 @@
       "out_degree": 2
     },
     {
-      "id": "SGB 9 2018",
-      "name": "Sozialgesetzbuch Neuntes Buch – Rehabilitation und Teilhabe von Menschen mit Behinderungen – (Artikel 1 des Gesetzes v. 23. Dezember 2016, BGBl. I S. 3234)",
-      "paragraph_count": 249,
+      "id": "SOKASIG",
+      "name": "Gesetz zur Sicherung der Sozialkassenverfahren im Baugewerbe",
+      "paragraph_count": 0,
+      "in_degree": 2,
+      "out_degree": 0
+    },
+    {
+      "id": "SPV",
+      "name": "Sonderungsplanverordnung",
+      "paragraph_count": 13,
       "in_degree": 0,
-      "out_degree": 2
+      "out_degree": 1
     },
     {
       "id": "STANDAG 2017",
@@ -1560,31 +1553,24 @@
       "out_degree": 1
     },
     {
-      "id": "STBERG",
-      "name": "Steuerberatungsgesetz",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "STGB",
       "name": "Strafgesetzbuch",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 5
+    },
+    {
+      "id": "STGBEG",
+      "name": "Einführungsgesetz zum Strafgesetzbuch",
       "paragraph_count": 0,
       "in_degree": 1,
       "out_degree": 0
     },
     {
-      "id": "STGEBO 2011",
-      "name": "Gebührenordnung für Maßnahmen im Straßenverkehr",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "STPO",
       "name": "Strafprozeßordnung",
       "paragraph_count": 0,
-      "in_degree": 0,
+      "in_degree": 2,
       "out_degree": 5
     },
     {
@@ -1595,67 +1581,18 @@
       "out_degree": 2
     },
     {
-      "id": "STRBEG",
-      "name": "Gesetz über die strafbefreiende Erklärung von Einkünften aus",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "STRLSCHG",
       "name": "Gesetz zum Schutz vor der schädlichen Wirkung ionisierender Strahlung",
       "paragraph_count": 0,
-      "in_degree": 2,
+      "in_degree": 4,
       "out_degree": 0
     },
     {
       "id": "STROMNEV",
       "name": "Verordnung über die Entgelte für den Zugang zu Elektrizitätsversorgungsnetzen",
       "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "STVO",
-      "name": "STVO",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
-    },
-    {
-      "id": "STVZO",
-      "name": "STVZO",
-      "paragraph_count": 0,
-      "in_degree": 10,
-      "out_degree": 0
-    },
-    {
-      "id": "STVZOAUSNV 23",
-      "name": "Dreiundzwanzigste Verordnung über Ausnahmen von den Vorschriften der",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 3
-    },
-    {
-      "id": "STVZOAUSNV 25",
-      "name": "Fünfundzwanzigste Verordnung über Ausnahmen von den Vorschriften der",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 2
-    },
-    {
-      "id": "STVZOAUSNV 6",
-      "name": "Sechste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 2
-    },
-    {
-      "id": "SVG",
-      "name": "SVG",
-      "paragraph_count": 0,
       "in_degree": 2,
-      "out_degree": 0
+      "out_degree": 1
     },
     {
       "id": "SVORGSAARG",
@@ -1672,36 +1609,8 @@
       "out_degree": 0
     },
     {
-      "id": "TEXTILKENNZG",
-      "name": "TEXTILKENNZG",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
-    },
-    {
-      "id": "TGV",
-      "name": "TGV",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
-    },
-    {
-      "id": "TGV 1986",
-      "name": "Verordnung über das Trennungsgeld bei Versetzungen und Abordnungen im Inland",
-      "paragraph_count": 12,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "TVMINDESTLOHN VFLUGHSIK 4",
       "name": "Rechtsnormen des Entgelttarifvertrags für Sicherheitskräfte an Verkehrsflughäfen vom 8. April 2025",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "TVMINDESTLOHNGEBÄUDE 2024",
-      "name": "Rechtsnormen des Tarifvertrags zur Regelung der Mindestlöhne für gewerbliche Arbeitnehmer",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -1714,24 +1623,17 @@
       "out_degree": 9
     },
     {
-      "id": "UKRAINEAUFENTHFGV",
-      "name": "Verordnung zur Regelung der Fortgeltung der gemäß § 24 Absatz 1 Aufenthaltsgesetz erteilten Aufenthaltserlaubnisse für vorübergehend Schutzberechtigte aus der Ukraine",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "UMSTG",
       "name": "Drittes Gesetz zur Neuordnung des Geldwesens",
       "paragraph_count": 0,
       "in_degree": 1,
-      "out_degree": 1
+      "out_degree": 6
     },
     {
       "id": "UMWRG",
       "name": "Gesetz über ergänzende Vorschriften zu Rechtsbehelfen in Umweltangelegenheiten nach der EG-Richtlinie 2003/35/EG",
       "paragraph_count": 0,
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 3
     },
     {
@@ -1749,32 +1651,11 @@
       "out_degree": 1
     },
     {
-      "id": "USTG",
-      "name": "USTG",
-      "paragraph_count": 0,
-      "in_degree": 3,
-      "out_degree": 0
-    },
-    {
       "id": "UVPG",
       "name": "Gesetz über die Umweltverträglichkeitsprüfung",
-      "paragraph_count": 79,
+      "paragraph_count": 80,
       "in_degree": 0,
       "out_degree": 3
-    },
-    {
-      "id": "VAG",
-      "name": "VAG",
-      "paragraph_count": 0,
-      "in_degree": 9,
-      "out_degree": 0
-    },
-    {
-      "id": "VAG 2016",
-      "name": "Gesetz über die Beaufsichtigung der Versicherungsunternehmen",
-      "paragraph_count": 402,
-      "in_degree": 0,
-      "out_degree": 1
     },
     {
       "id": "VERGWERKEREGV",
@@ -1801,8 +1682,15 @@
       "id": "VERMANLG",
       "name": "Gesetz über Vermögensanlagen",
       "paragraph_count": 0,
-      "in_degree": 4,
+      "in_degree": 6,
       "out_degree": 0
+    },
+    {
+      "id": "VERMVERMIV",
+      "name": "Verordnung zur Durchführung des § 11a des Vermögensanlagengesetzes",
+      "paragraph_count": 0,
+      "in_degree": 0,
+      "out_degree": 1
     },
     {
       "id": "VGG",
@@ -1819,45 +1707,38 @@
       "out_degree": 0
     },
     {
-      "id": "VSBG",
-      "name": "Gesetz über die alternative Streitbeilegung in Verbrauchersachen",
-      "paragraph_count": 43,
-      "in_degree": 0,
-      "out_degree": 1
-    },
-    {
       "id": "VSORGLASTVTEILSTVTR",
       "name": "Staatsvertrag über die Verteilung von Versorgungslasten bei bund- und länderübergreifenden Dienstherrenwechseln",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 6
+      "out_degree": 8
+    },
+    {
+      "id": "VSTDÜV",
+      "name": "Verordnung zur elektronischen Übermittlung von Daten für die Verbrauchsteuern und die Luftverkehrsteuer",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 0
     },
     {
       "id": "VSTG 1974",
       "name": "Vermögensteuergesetz",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 1
-    },
-    {
-      "id": "VVG",
-      "name": "VVG",
-      "paragraph_count": 0,
-      "in_degree": 1,
-      "out_degree": 0
+      "out_degree": 2
     },
     {
       "id": "VVG 2008",
       "name": "Gesetz über den Versicherungsvertrag",
-      "paragraph_count": 223,
+      "paragraph_count": 224,
       "in_degree": 0,
-      "out_degree": 5
+      "out_degree": 2
     },
     {
       "id": "VVGEG",
       "name": "Einführungsgesetz zum Versicherungsvertragsgesetz",
-      "paragraph_count": 9,
-      "in_degree": 5,
+      "paragraph_count": 10,
+      "in_degree": 2,
       "out_degree": 0
     },
     {
@@ -1871,15 +1752,22 @@
       "id": "VWVFG",
       "name": "Verwaltungsverfahrensgesetz",
       "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 7
+      "in_degree": 1,
+      "out_degree": 8
+    },
+    {
+      "id": "VWVG",
+      "name": "Verwaltungs-Vollstreckungsgesetz",
+      "paragraph_count": 0,
+      "in_degree": 1,
+      "out_degree": 0
     },
     {
       "id": "WAFFG 2002",
       "name": "Waffengesetz",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 6
     },
     {
       "id": "WASTRG",
@@ -1890,7 +1778,7 @@
     },
     {
       "id": "WASTRGANLERMV",
-      "name": "Verordnung zur Übertragung der Ermächtigung zum Erlaß von",
+      "name": "Verordnung zur Übertragung der Ermächtigung zum Erlaß von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des Betriebs von Anlagen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -1904,30 +1792,23 @@
     },
     {
       "id": "WASTRGTALSPERMV",
-      "name": "Verordnung zur Übertragung der Ermächtigung zum Erlaß von",
+      "name": "Verordnung zur Übertragung der Ermächtigung zum Erlaß von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Zulassung des Befahrens von Talsperren und Speicherbecken mit Wasserfahrzeugen",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
     },
     {
-      "id": "WBO",
-      "name": "Wehrbeschwerdeordnung",
-      "paragraph_count": 28,
-      "in_degree": 0,
-      "out_degree": 2
-    },
-    {
-      "id": "WDO",
-      "name": "WDO",
-      "paragraph_count": 0,
-      "in_degree": 4,
+      "id": "WG",
+      "name": "Wechselgesetz",
+      "paragraph_count": 98,
+      "in_degree": 5,
       "out_degree": 0
     },
     {
       "id": "WINDSEEG",
       "name": "Gesetz zur Entwicklung und Förderung der Windenergie auf See",
       "paragraph_count": 0,
-      "in_degree": 33,
+      "in_degree": 49,
       "out_degree": 0
     },
     {
@@ -1935,20 +1816,13 @@
       "name": "Gesetz über eine Berufsordnung der Wirtschaftsprüfer",
       "paragraph_count": 0,
       "in_degree": 0,
-      "out_degree": 6
-    },
-    {
-      "id": "WOSTICHPRG",
-      "name": "Gesetz über die Durchführung einer Repräsentativstatistik auf dem Gebiet",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 1
+      "out_degree": 9
     },
     {
       "id": "WPHG",
       "name": "Gesetz über den Wertpapierhandel",
       "paragraph_count": 0,
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 1
     },
     {
@@ -1962,43 +1836,36 @@
       "id": "WPIG",
       "name": "Gesetz zur Beaufsichtigung von Wertpapierinstituten",
       "paragraph_count": 0,
-      "in_degree": 8,
+      "in_degree": 16,
       "out_degree": 0
     },
     {
       "id": "WPPG",
       "name": "Gesetz über die Erstellung, Billigung und Veröffentlichung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei der Zulassung von Wertpapieren zum Handel an einem organisierten Markt zu veröffentlichen ist",
       "paragraph_count": 0,
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 0
     },
     {
       "id": "WPÜG",
       "name": "Wertpapiererwerbs- und Übernahmegesetz",
       "paragraph_count": 0,
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 0
     },
     {
-      "id": "WSG",
-      "name": "WSG",
+      "id": "WREGG",
+      "name": "Gesetz zur Einrichtung und zum Betrieb eines Registers zum Schutz des Wettbewerbs um öffentliche Aufträge und Konzessionen",
       "paragraph_count": 0,
       "in_degree": 1,
       "out_degree": 0
     },
     {
-      "id": "ZAG",
-      "name": "ZAG",
-      "paragraph_count": 0,
-      "in_degree": 2,
+      "id": "ZKG",
+      "name": "Gesetz über die Vergleichbarkeit von Zahlungskontoentgelten, den Wechsel von Zahlungskonten sowie den Zugang zu Zahlungskonten mit grundlegenden Funktionen",
+      "paragraph_count": 53,
+      "in_degree": 1,
       "out_degree": 0
-    },
-    {
-      "id": "ZAGMONAWV",
-      "name": "Verordnung zur Einreichung von Monatsausweisen nach dem Zahlungsdiensteaufsichtsgesetz",
-      "paragraph_count": 0,
-      "in_degree": 0,
-      "out_degree": 2
     },
     {
       "id": "ZOLLV",
@@ -2010,7 +1877,7 @@
     {
       "id": "ZPO",
       "name": "Zivilprozessordnung",
-      "paragraph_count": 1081,
+      "paragraph_count": 1082,
       "in_degree": 1,
       "out_degree": 2
     },
@@ -2023,14 +1890,14 @@
     },
     {
       "id": "ZUSTERGG",
-      "name": "Gesetz zur Ergänzung von Zuständigkeiten auf den Gebieten des",
+      "name": "Gesetz zur Ergänzung von Zuständigkeiten auf den Gebieten des Bürgerlichen Rechts, des Handelsrechts und des Strafrechts",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 2
     },
     {
       "id": "ÜBLG 2",
-      "name": "Zweites Gesetz zur Überleitung von Lasten und Deckungsmitteln auf den",
+      "name": "Zweites Gesetz zur Überleitung von Lasten und Deckungsmitteln auf den Bund",
       "paragraph_count": 0,
       "in_degree": 0,
       "out_degree": 1
@@ -2040,37 +1907,37 @@
     {
       "from": "GWB",
       "to": "MESSBG",
-      "weight": 85
+      "weight": 87
     },
     {
-      "from": "AO 1977",
-      "to": "AOEG",
+      "from": "KREDWG",
+      "to": "KFWV",
       "weight": 84
     },
     {
       "from": "HGB",
       "to": "HGBEG",
-      "weight": 54
+      "weight": 65
     },
     {
-      "from": "BEGDV 3",
-      "to": "BEG",
-      "weight": 49
+      "from": "KWKG 2016",
+      "to": "KWKAUSV",
+      "weight": 54
     },
     {
       "from": "ENWG 2005",
       "to": "MESSBG",
-      "weight": 45
+      "weight": 49
     },
     {
-      "from": "PKDBSA",
-      "to": "SGB",
-      "weight": 44
+      "from": "BEGDV 3",
+      "to": "BEG",
+      "weight": 46
     },
     {
       "from": "ENWG 2005",
       "to": "KVBG",
-      "weight": 36
+      "weight": 38
     },
     {
       "from": "BVERFGGO 2015",
@@ -2080,12 +1947,7 @@
     {
       "from": "ENWG 2005",
       "to": "WINDSEEG",
-      "weight": 32
-    },
-    {
-      "from": "LAGÄNDG 4",
-      "to": "LAG",
-      "weight": 27
+      "weight": 34
     },
     {
       "from": "MOG",
@@ -2108,9 +1970,14 @@
       "weight": 21
     },
     {
-      "from": "KWKG 2016",
-      "to": "KWKAUSV",
-      "weight": 19
+      "from": "RAG 20",
+      "to": "GG",
+      "weight": 20
+    },
+    {
+      "from": "BGB",
+      "to": "BGBEG",
+      "weight": 18
     },
     {
       "from": "BEGDV 1",
@@ -2118,18 +1985,23 @@
       "weight": 17
     },
     {
-      "from": "PKDBSA",
-      "to": "ESTG",
+      "from": "AUSLWBENTSCHG",
+      "to": "AUSLWBG",
       "weight": 16
     },
     {
-      "from": "AUSLWBENTSCHG",
-      "to": "AUSLWBG",
+      "from": "EEG 2014",
+      "to": "INNAUSV",
+      "weight": 16
+    },
+    {
+      "from": "EEG 2014",
+      "to": "WINDSEEG",
       "weight": 14
     },
     {
-      "from": "GÜKG§6AV",
-      "to": "GÜKG",
+      "from": "HGB",
+      "to": "KAGB",
       "weight": 14
     },
     {
@@ -2138,8 +2010,8 @@
       "weight": 14
     },
     {
-      "from": "KREDWG",
-      "to": "KFWV",
+      "from": "LAGÄNDG 4",
+      "to": "LAG",
       "weight": 14
     },
     {
@@ -2148,9 +2020,24 @@
       "weight": 14
     },
     {
+      "from": "PKDBSA",
+      "to": "ESTG",
+      "weight": 14
+    },
+    {
       "from": "BRÜGDV 1",
       "to": "BRÜG",
       "weight": 13
+    },
+    {
+      "from": "KREDWG",
+      "to": "KAGB",
+      "weight": 12
+    },
+    {
+      "from": "LAGÄNDG 11",
+      "to": "LAG",
+      "weight": 12
     },
     {
       "from": "BHO",
@@ -2158,8 +2045,23 @@
       "weight": 11
     },
     {
-      "from": "LUFTPERSVDV 2",
-      "to": "LUFTPERSV",
+      "from": "BGB",
+      "to": "KREDWG",
+      "weight": 9
+    },
+    {
+      "from": "GROMIKV 2014",
+      "to": "WPIG",
+      "weight": 9
+    },
+    {
+      "from": "KREDWG",
+      "to": "KMAG",
+      "weight": 9
+    },
+    {
+      "from": "WIPRO",
+      "to": "GENG",
       "weight": 9
     },
     {
@@ -2178,28 +2080,43 @@
       "weight": 8
     },
     {
+      "from": "IREGG",
+      "to": "IREGBV",
+      "weight": 8
+    },
+    {
+      "from": "LUFTPERSVDV 2",
+      "to": "LUFTPERSV",
+      "weight": 8
+    },
+    {
       "from": "UERGG",
       "to": "BBANKG",
       "weight": 8
     },
     {
-      "from": "BGB",
-      "to": "BGBEG",
+      "from": "VSORGLASTVTEILSTVTR",
+      "to": "BEAMTVG",
+      "weight": 8
+    },
+    {
+      "from": "ESTG",
+      "to": "GG",
       "weight": 7
     },
     {
-      "from": "HGB",
-      "to": "KAGB",
+      "from": "EU/EWRHWV 2016",
+      "to": "NDAV",
       "weight": 7
     },
     {
-      "from": "BGB",
-      "to": "KREDWG",
-      "weight": 6
+      "from": "KREDWG",
+      "to": "KRZWMG",
+      "weight": 7
     },
     {
-      "from": "BHO",
-      "to": "HG",
+      "from": "AKTUARV 2016",
+      "to": "HGB",
       "weight": 6
     },
     {
@@ -2208,19 +2125,39 @@
       "weight": 6
     },
     {
-      "from": "GROMIKV 2014",
-      "to": "WPIG",
+      "from": "VWVFG",
+      "to": "EUPAG",
       "weight": 6
     },
     {
-      "from": "PATG",
-      "to": "GESCHMMG",
+      "from": "WAFFG 2002",
+      "to": "AWAFFV",
       "weight": 6
     },
     {
-      "from": "WIPRO",
-      "to": "GENG",
-      "weight": 6
+      "from": "AO 1977",
+      "to": "VERMANLG",
+      "weight": 5
+    },
+    {
+      "from": "AO 1977",
+      "to": "WPÜG",
+      "weight": 5
+    },
+    {
+      "from": "AO 1977",
+      "to": "WPHG",
+      "weight": 5
+    },
+    {
+      "from": "AO 1977",
+      "to": "WPPG",
+      "weight": 5
+    },
+    {
+      "from": "AO 1977",
+      "to": "ESTG",
+      "weight": 5
     },
     {
       "from": "BEGDV6ERGVO",
@@ -2238,8 +2175,13 @@
       "weight": 5
     },
     {
+      "from": "BHO",
+      "to": "SAG",
+      "weight": 5
+    },
+    {
       "from": "EEMD-ZVANL II",
-      "to": "MAUTSYSG",
+      "to": "BFSTRMG",
       "weight": 5
     },
     {
@@ -2253,58 +2195,13 @@
       "weight": 5
     },
     {
-      "from": "VVG 2008",
-      "to": "VVGEG",
+      "from": "UMSTG",
+      "to": "WG",
       "weight": 5
     },
     {
-      "from": "VWVFG",
-      "to": "EUPAG",
-      "weight": 5
-    },
-    {
-      "from": "AKTUARV 2016",
-      "to": "HGB",
-      "weight": 4
-    },
-    {
-      "from": "AKTUARV 2016",
-      "to": "VAG",
-      "weight": 4
-    },
-    {
-      "from": "AO 1977",
-      "to": "VERMANLG",
-      "weight": 4
-    },
-    {
-      "from": "AO 1977",
-      "to": "WPÜG",
-      "weight": 4
-    },
-    {
-      "from": "AO 1977",
-      "to": "WPHG",
-      "weight": 4
-    },
-    {
-      "from": "AO 1977",
-      "to": "WPPG",
-      "weight": 4
-    },
-    {
-      "from": "BAFÖG-EINKOMMENSV",
-      "to": "SGB",
-      "weight": 4
-    },
-    {
-      "from": "BAFÖG-EINKOMMENSV",
-      "to": "MUSCHG",
-      "weight": 4
-    },
-    {
-      "from": "BHO",
-      "to": "SAG",
+      "from": "AUSLSCHULDABKAG",
+      "to": "BBANKG",
       "weight": 4
     },
     {
@@ -2313,48 +2210,18 @@
       "weight": 4
     },
     {
-      "from": "EEMD-ZVANL I",
-      "to": "MAUTSYSG",
+      "from": "KREDWG",
+      "to": "WPIG",
       "weight": 4
     },
     {
-      "from": "EEMD-ZVANL II",
-      "to": "BFSTRMG",
+      "from": "PKDBSA",
+      "to": "BGB",
       "weight": 4
     },
     {
-      "from": "FEV 2010",
-      "to": "FEV",
-      "weight": 4
-    },
-    {
-      "from": "SGB 10",
-      "to": "SGB",
-      "weight": 4
-    },
-    {
-      "from": "VSORGLASTVTEILSTVTR",
-      "to": "BEAMTVG",
-      "weight": 4
-    },
-    {
-      "from": "AO 1977",
-      "to": "USTG",
-      "weight": 3
-    },
-    {
-      "from": "BGB",
+      "from": "BESVNG 2",
       "to": "GG",
-      "weight": 3
-    },
-    {
-      "from": "BNOTO",
-      "to": "GG",
-      "weight": 3
-    },
-    {
-      "from": "EEG 2014",
-      "to": "GEEV",
       "weight": 3
     },
     {
@@ -2368,28 +2235,13 @@
       "weight": 3
     },
     {
-      "from": "EU/EWRHWV 2016",
-      "to": "NDAV",
-      "weight": 3
-    },
-    {
       "from": "HEILPRG",
       "to": "GG",
       "weight": 3
     },
     {
       "from": "HGB",
-      "to": "VAG",
-      "weight": 3
-    },
-    {
-      "from": "INHKONTROLLV",
-      "to": "ANZV",
-      "weight": 3
-    },
-    {
-      "from": "KWKAUSV",
-      "to": "KWKG",
+      "to": "KREDWG",
       "weight": 3
     },
     {
@@ -2398,8 +2250,13 @@
       "weight": 3
     },
     {
-      "from": "PKDBSA",
-      "to": "BGB",
+      "from": "MPDG",
+      "to": "STRLSCHG",
+      "weight": 3
+    },
+    {
+      "from": "MPG",
+      "to": "MPDG",
       "weight": 3
     },
     {
@@ -2408,13 +2265,18 @@
       "weight": 3
     },
     {
-      "from": "STVZOAUSNV 23",
-      "to": "STVZO",
-      "weight": 3
-    },
-    {
       "from": "ABBERGV",
       "to": "OFFSHOREBERGV",
+      "weight": 2
+    },
+    {
+      "from": "AEG 1994",
+      "to": "BIMSCHG",
+      "weight": 2
+    },
+    {
+      "from": "AENTG 2009",
+      "to": "SOKASIG",
       "weight": 2
     },
     {
@@ -2423,18 +2285,13 @@
       "weight": 2
     },
     {
-      "from": "AO 1977",
-      "to": "INVSTG",
-      "weight": 2
-    },
-    {
-      "from": "AUSLSCHULDABKAG",
-      "to": "BBANKG",
-      "weight": 2
-    },
-    {
       "from": "BAFLSBAÜBNG",
       "to": "LUFTVG",
+      "weight": 2
+    },
+    {
+      "from": "BEGSCHLGVERFV",
+      "to": "BEG",
       "weight": 2
     },
     {
@@ -2443,8 +2300,18 @@
       "weight": 2
     },
     {
+      "from": "BGB",
+      "to": "GG",
+      "weight": 2
+    },
+    {
       "from": "BNDG",
       "to": "SÜG",
+      "weight": 2
+    },
+    {
+      "from": "BNOTO",
+      "to": "GG",
       "weight": 2
     },
     {
@@ -2458,17 +2325,22 @@
       "weight": 2
     },
     {
-      "from": "ESTG",
-      "to": "INVSTG",
-      "weight": 2
-    },
-    {
-      "from": "GWG 2017",
+      "from": "FINDAG",
       "to": "KREDWG",
       "weight": 2
     },
     {
-      "from": "HGB",
+      "from": "GELDWNOG",
+      "to": "AKTG",
+      "weight": 2
+    },
+    {
+      "from": "GWB",
+      "to": "KONZVGV",
+      "weight": 2
+    },
+    {
+      "from": "GWG 2017",
       "to": "KREDWG",
       "weight": 2
     },
@@ -2488,8 +2360,23 @@
       "weight": 2
     },
     {
-      "from": "LAGÄNDG 11",
+      "from": "KSTG 1977",
+      "to": "GG",
+      "weight": 2
+    },
+    {
+      "from": "KWKG 2016",
+      "to": "STROMNEV",
+      "weight": 2
+    },
+    {
+      "from": "LASAARDV 2",
       "to": "LAG",
+      "weight": 2
+    },
+    {
+      "from": "RAG 1",
+      "to": "RVO",
       "weight": 2
     },
     {
@@ -2498,13 +2385,23 @@
       "weight": 2
     },
     {
-      "from": "SBG 2016",
-      "to": "WDO",
+      "from": "RAG 3",
+      "to": "RVO",
       "weight": 2
     },
     {
-      "from": "SGB 1",
-      "to": "SGB",
+      "from": "RAG 4",
+      "to": "RVO",
+      "weight": 2
+    },
+    {
+      "from": "RAG 5",
+      "to": "RVO",
+      "weight": 2
+    },
+    {
+      "from": "RAG 6",
+      "to": "RVO",
       "weight": 2
     },
     {
@@ -2513,33 +2410,18 @@
       "weight": 2
     },
     {
-      "from": "SGB 2",
-      "to": "SGB",
-      "weight": 2
-    },
-    {
       "from": "SGB 8",
       "to": "JGG",
       "weight": 2
     },
     {
-      "from": "SGB 9 2018",
-      "to": "SGB",
+      "from": "STGB",
+      "to": "STPO",
       "weight": 2
     },
     {
       "from": "STRABBO 1987",
       "to": "PBEFG",
-      "weight": 2
-    },
-    {
-      "from": "STVZOAUSNV 25",
-      "to": "STVZO",
-      "weight": 2
-    },
-    {
-      "from": "STVZOAUSNV 6",
-      "to": "STVZO",
       "weight": 2
     },
     {
@@ -2553,23 +2435,18 @@
       "weight": 2
     },
     {
-      "from": "VSORGLASTVTEILSTVTR",
-      "to": "SVG",
+      "from": "VSTG 1974",
+      "to": "GG",
       "weight": 2
     },
     {
-      "from": "WBO",
-      "to": "WDO",
+      "from": "VVG 2008",
+      "to": "VVGEG",
       "weight": 2
     },
     {
       "from": "WPI-ANZV",
       "to": "WPIG",
-      "weight": 2
-    },
-    {
-      "from": "ZAGMONAWV",
-      "to": "ZAG",
       "weight": 2
     },
     {
@@ -2588,6 +2465,26 @@
       "weight": 1
     },
     {
+      "from": "AO 1977",
+      "to": "VSTDÜV",
+      "weight": 1
+    },
+    {
+      "from": "AO 1977",
+      "to": "ALKSTV",
+      "weight": 1
+    },
+    {
+      "from": "AO 1977",
+      "to": "GG",
+      "weight": 1
+    },
+    {
+      "from": "ASTG",
+      "to": "ESTG",
+      "weight": 1
+    },
+    {
       "from": "ASYLBLG",
       "to": "GG",
       "weight": 1
@@ -2600,11 +2497,6 @@
     {
       "from": "ATG",
       "to": "STRLSCHG",
-      "weight": 1
-    },
-    {
-      "from": "AUSLSCHULDABKAG",
-      "to": "GKG",
       "weight": 1
     },
     {
@@ -2628,18 +2520,38 @@
       "weight": 1
     },
     {
+      "from": "BBANKG",
+      "to": "KAGB",
+      "weight": 1
+    },
+    {
       "from": "BBERGG",
       "to": "MARKSCHBERGV",
       "weight": 1
     },
     {
-      "from": "BBESG",
-      "to": "WSG",
+      "from": "BBIG 2005",
+      "to": "REVIERJAGDMEISTERPRV",
+      "weight": 1
+    },
+    {
+      "from": "BBIG 2005",
+      "to": "GEPBETRWMAPROBUSMANFV",
+      "weight": 1
+    },
+    {
+      "from": "BBIG 2005",
+      "to": "BODVERKFKRV",
       "weight": 1
     },
     {
       "from": "BBVANPG 91",
       "to": "GG",
+      "weight": 1
+    },
+    {
+      "from": "BDSG 2018",
+      "to": "HINSCHG",
       "weight": 1
     },
     {
@@ -2658,18 +2570,8 @@
       "weight": 1
     },
     {
-      "from": "BEGSCHLGVERFV",
+      "from": "BEGDV 5",
       "to": "BEG",
-      "weight": 1
-    },
-    {
-      "from": "BEGSCHLGVERFV",
-      "to": "GKG",
-      "weight": 1
-    },
-    {
-      "from": "BEWÄNDG 1971",
-      "to": "AOEG",
       "weight": 1
     },
     {
@@ -2678,13 +2580,18 @@
       "weight": 1
     },
     {
-      "from": "BGB",
-      "to": "VVG",
+      "from": "BGEBG",
+      "to": "MESSEG",
       "weight": 1
     },
     {
       "from": "BGRUVERKOLYMPG",
       "to": "BHO",
+      "weight": 1
+    },
+    {
+      "from": "BHO",
+      "to": "DWDG",
       "weight": 1
     },
     {
@@ -2703,23 +2610,43 @@
       "weight": 1
     },
     {
+      "from": "BKAG 2018",
+      "to": "GG",
+      "weight": 1
+    },
+    {
       "from": "BLG",
       "to": "GG",
       "weight": 1
     },
     {
-      "from": "BOKRAFT 1975",
-      "to": "STVO",
+      "from": "BMELDDÜV 2 2015",
+      "to": "BMG",
       "weight": 1
     },
     {
-      "from": "BOKRAFT 1975",
-      "to": "STVZO",
+      "from": "BNATSCHG 2009",
+      "to": "WINDSEEG",
+      "weight": 1
+    },
+    {
+      "from": "BNATSCHG 2009",
+      "to": "SEEANLG",
+      "weight": 1
+    },
+    {
+      "from": "BNATSCHG 2009",
+      "to": "BBAUG",
       "weight": 1
     },
     {
       "from": "BQFG",
       "to": "HWO",
+      "weight": 1
+    },
+    {
+      "from": "BRPHV",
+      "to": "UMWRG",
       "weight": 1
     },
     {
@@ -2749,17 +2676,12 @@
     },
     {
       "from": "EEG 2014",
-      "to": "WINDSEEG",
+      "to": "HKNRG",
       "weight": 1
     },
     {
       "from": "EINSIG",
       "to": "KREDWG",
-      "weight": 1
-    },
-    {
-      "from": "EKFV",
-      "to": "STVZO",
       "weight": 1
     },
     {
@@ -2778,11 +2700,6 @@
       "weight": 1
     },
     {
-      "from": "ESTG",
-      "to": "GG",
-      "weight": 1
-    },
-    {
       "from": "EUTERRORÜBKG",
       "to": "STGB",
       "weight": 1
@@ -2790,21 +2707,6 @@
     {
       "from": "EUWG",
       "to": "GG",
-      "weight": 1
-    },
-    {
-      "from": "EÜG",
-      "to": "BBG",
-      "weight": 1
-    },
-    {
-      "from": "FATCA-USA-UMSV",
-      "to": "AOEG",
-      "weight": 1
-    },
-    {
-      "from": "FGO",
-      "to": "AOEG",
       "weight": 1
     },
     {
@@ -2819,7 +2721,12 @@
     },
     {
       "from": "FINDAG",
-      "to": "BERVERSV",
+      "to": "ZKG",
+      "weight": 1
+    },
+    {
+      "from": "FLURBG",
+      "to": "VWVG",
       "weight": 1
     },
     {
@@ -2843,6 +2750,11 @@
       "weight": 1
     },
     {
+      "from": "GAPINVEKOSV",
+      "to": "GAPDZV",
+      "weight": 1
+    },
+    {
       "from": "GASNEV",
       "to": "MESSBG",
       "weight": 1
@@ -2858,8 +2770,18 @@
       "weight": 1
     },
     {
+      "from": "GEWO",
+      "to": "KREDWG",
+      "weight": 1
+    },
+    {
+      "from": "GEWO",
+      "to": "WPIG",
+      "weight": 1
+    },
+    {
       "from": "GEWSTG",
-      "to": "INVSTG",
+      "to": "GG",
       "weight": 1
     },
     {
@@ -2888,6 +2810,11 @@
       "weight": 1
     },
     {
+      "from": "GWB",
+      "to": "WREGG",
+      "weight": 1
+    },
+    {
       "from": "HBEGLEITG 1984",
       "to": "BAFÖG",
       "weight": 1
@@ -2908,53 +2835,18 @@
       "weight": 1
     },
     {
-      "from": "KRAFTNAV",
-      "to": "KWKG",
+      "from": "KREDWG",
+      "to": "EINSIG",
       "weight": 1
     },
     {
       "from": "KREDWG",
-      "to": "KRZWMG",
-      "weight": 1
-    },
-    {
-      "from": "KREDWG",
-      "to": "KMAG",
-      "weight": 1
-    },
-    {
-      "from": "KSTG 1977",
-      "to": "GG",
-      "weight": 1
-    },
-    {
-      "from": "KSTG 1977",
-      "to": "INVSTG",
+      "to": "SAG",
       "weight": 1
     },
     {
       "from": "LAGÄNDG 14",
       "to": "LAG",
-      "weight": 1
-    },
-    {
-      "from": "LASAARDV 2",
-      "to": "LAG",
-      "weight": 1
-    },
-    {
-      "from": "LFÜG",
-      "to": "FUTTMV",
-      "weight": 1
-    },
-    {
-      "from": "LUFTBODV 1 2008",
-      "to": "LUFTBO",
-      "weight": 1
-    },
-    {
-      "from": "LUFTBODV 3 2009",
-      "to": "LUFTVO",
       "weight": 1
     },
     {
@@ -2968,28 +2860,18 @@
       "weight": 1
     },
     {
+      "from": "LUFTSIG",
+      "to": "LUFTVG",
+      "weight": 1
+    },
+    {
       "from": "LUFTVGÄNDG 11",
       "to": "LUFTVG",
       "weight": 1
     },
     {
-      "from": "MPDG",
-      "to": "STRLSCHG",
-      "weight": 1
-    },
-    {
-      "from": "MPG",
-      "to": "MPDG",
-      "weight": 1
-    },
-    {
-      "from": "MV",
-      "to": "AOEG",
-      "weight": 1
-    },
-    {
-      "from": "MVSCHPANO",
-      "to": "SEESCHSTRO",
+      "from": "NATOTRSTATVTRG",
+      "to": "BLG",
       "weight": 1
     },
     {
@@ -2998,13 +2880,18 @@
       "weight": 1
     },
     {
-      "from": "PKDBSA",
-      "to": "RVO",
+      "from": "OZG",
+      "to": "VWVFG",
+      "weight": 1
+    },
+    {
+      "from": "PFAV",
+      "to": "HGB",
       "weight": 1
     },
     {
       "from": "PKDBSA",
-      "to": "VAG",
+      "to": "RVO",
       "weight": 1
     },
     {
@@ -3013,27 +2900,37 @@
       "weight": 1
     },
     {
-      "from": "RAG 1",
+      "from": "RAG 11",
       "to": "RVO",
       "weight": 1
     },
     {
-      "from": "RAG 3",
+      "from": "RAG 12",
       "to": "RVO",
       "weight": 1
     },
     {
-      "from": "RAG 4",
+      "from": "RAG 13",
       "to": "RVO",
       "weight": 1
     },
     {
-      "from": "RAG 5",
+      "from": "RAG 14",
       "to": "RVO",
       "weight": 1
     },
     {
-      "from": "RAG 6",
+      "from": "RAG 15",
+      "to": "RVO",
+      "weight": 1
+    },
+    {
+      "from": "RAG 16",
+      "to": "RVO",
+      "weight": 1
+    },
+    {
+      "from": "RAG 7",
       "to": "RVO",
       "weight": 1
     },
@@ -3048,16 +2945,6 @@
       "weight": 1
     },
     {
-      "from": "SACHENR-DV",
-      "to": "GBBERG",
-      "weight": 1
-    },
-    {
-      "from": "SCHNELLLG",
-      "to": "GWB",
-      "weight": 1
-    },
-    {
       "from": "SCHUV",
       "to": "BHO",
       "weight": 1
@@ -3068,8 +2955,8 @@
       "weight": 1
     },
     {
-      "from": "SGB 5",
-      "to": "SGB",
+      "from": "SPV",
+      "to": "BOSOG",
       "weight": 1
     },
     {
@@ -3078,18 +2965,18 @@
       "weight": 1
     },
     {
-      "from": "STBERG",
-      "to": "GG",
+      "from": "STGB",
+      "to": "STGBEG",
       "weight": 1
     },
     {
-      "from": "STGEBO 2011",
-      "to": "STVZO",
+      "from": "STGB",
+      "to": "MPDG",
       "weight": 1
     },
     {
-      "from": "STRBEG",
-      "to": "AO",
+      "from": "STGB",
+      "to": "AUSGSTG",
       "weight": 1
     },
     {
@@ -3103,28 +2990,13 @@
       "weight": 1
     },
     {
-      "from": "TGV 1986",
-      "to": "TGV",
-      "weight": 1
-    },
-    {
       "from": "TVMINDESTLOHN VFLUGHSIK 4",
       "to": "LUFTSIG",
       "weight": 1
     },
     {
-      "from": "TVMINDESTLOHNGEBÄUDE 2024",
-      "to": "SGB",
-      "weight": 1
-    },
-    {
       "from": "UERGG",
       "to": "UMSTG",
-      "weight": 1
-    },
-    {
-      "from": "UKRAINEAUFENTHFGV",
-      "to": "AUFENTHG",
       "weight": 1
     },
     {
@@ -3173,38 +3045,23 @@
       "weight": 1
     },
     {
-      "from": "VAG 2016",
-      "to": "VAG",
-      "weight": 1
-    },
-    {
       "from": "VERKSIG",
       "to": "EBO",
       "weight": 1
     },
     {
-      "from": "VSBG",
-      "to": "EVO",
-      "weight": 1
-    },
-    {
-      "from": "VSTG 1974",
-      "to": "GG",
+      "from": "VERMVERMIV",
+      "to": "VERMANLG",
       "weight": 1
     },
     {
       "from": "VWVFG",
-      "to": "TEXTILKENNZG",
+      "to": "MESSEG",
       "weight": 1
     },
     {
       "from": "VWVFG",
       "to": "PLANSIG",
-      "weight": 1
-    },
-    {
-      "from": "WAFFG 2002",
-      "to": "AWAFFV",
       "weight": 1
     },
     {
@@ -3228,11 +3085,6 @@
       "weight": 1
     },
     {
-      "from": "WOSTICHPRG",
-      "to": "BSTATG",
-      "weight": 1
-    },
-    {
       "from": "WPHG",
       "to": "WPPG",
       "weight": 1
@@ -3252,37 +3104,47 @@
     {
       "id": "MESSBG",
       "name": "Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen",
-      "in_degree": 132
+      "in_degree": 138
     },
     {
       "id": "BEG",
       "name": "Bundesgesetz zur Entschädigung für Opfer der nationalsozialistischen Verfolgung",
-      "in_degree": 101
+      "in_degree": 100
     },
     {
-      "id": "AOEG",
-      "name": "AOEG",
-      "in_degree": 88
-    },
-    {
-      "id": "SGB",
-      "name": "SGB",
-      "in_degree": 60
-    },
-    {
-      "id": "HGBEG",
-      "name": "Einführungsgesetz zum Handelsgesetzbuch",
-      "in_degree": 54
+      "id": "KFWV",
+      "name": "Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht",
+      "in_degree": 84
     },
     {
       "id": "GG",
       "name": "Grundgesetz für die Bundesrepublik Deutschland",
-      "in_degree": 45
+      "in_degree": 76
+    },
+    {
+      "id": "HGBEG",
+      "name": "Einführungsgesetz zum Handelsgesetzbuch",
+      "in_degree": 65
+    },
+    {
+      "id": "KWKAUSV",
+      "name": "Verordnung zur Einführung von Ausschreibungen zur Ermittlung der Höhe der Zuschlagszahlungen für KWK-Anlagen und für innovative KWK-Systeme",
+      "in_degree": 54
+    },
+    {
+      "id": "KAGB",
+      "name": "Kapitalanlagegesetzbuch",
+      "in_degree": 49
+    },
+    {
+      "id": "WINDSEEG",
+      "name": "Gesetz zur Entwicklung und Förderung der Windenergie auf See",
+      "in_degree": 49
     },
     {
       "id": "KVBG",
       "name": "Gesetz zur Reduzierung und zur Beendigung der Kohleverstromung",
-      "in_degree": 38
+      "in_degree": 40
     },
     {
       "id": "BVERFGG",
@@ -3292,17 +3154,7 @@
     {
       "id": "LAG",
       "name": "Gesetz über den Lastenausgleich",
-      "in_degree": 35
-    },
-    {
-      "id": "WINDSEEG",
-      "name": "Gesetz zur Entwicklung und Förderung der Windenergie auf See",
       "in_degree": 33
-    },
-    {
-      "id": "KAGB",
-      "name": "Kapitalanlagegesetzbuch",
-      "in_degree": 29
     },
     {
       "id": "LWERZGSCHULPROG",
@@ -3310,44 +3162,44 @@
       "in_degree": 26
     },
     {
+      "id": "RVO",
+      "name": "Reichsversicherungsordnung",
+      "in_degree": 24
+    },
+    {
       "id": "HAG",
       "name": "Heimarbeitsgesetz",
       "in_degree": 21
     },
     {
-      "id": "KWKAUSV",
-      "name": "Verordnung zur Einführung von Ausschreibungen zur Ermittlung der Höhe der Zuschlagszahlungen für KWK-Anlagen und für innovative KWK-Systeme",
-      "in_degree": 19
-    },
-    {
       "id": "ESTG",
       "name": "Einkommensteuergesetz",
-      "in_degree": 16
+      "in_degree": 20
+    },
+    {
+      "id": "BGBEG",
+      "name": "Einführungsgesetz zum Bürgerlichen Gesetzbuche",
+      "in_degree": 18
+    },
+    {
+      "id": "KREDWG",
+      "name": "Gesetz über das Kreditwesen",
+      "in_degree": 18
     },
     {
       "id": "AUSLWBG",
       "name": "Gesetz zur Bereinigung von deutschen Schuldverschreibungen, die auf ausländische Währung lauten",
-      "in_degree": 15
+      "in_degree": 17
     },
     {
       "id": "EINSIG",
       "name": "Einlagensicherungsgesetz",
-      "in_degree": 15
+      "in_degree": 16
     },
     {
-      "id": "BETRAVG",
-      "name": "Gesetz zur Verbesserung der betrieblichen Altersversorgung",
-      "in_degree": 14
-    },
-    {
-      "id": "GEWO",
-      "name": "Gewerbeordnung",
-      "in_degree": 14
-    },
-    {
-      "id": "GÜKG",
-      "name": "GÜKG",
-      "in_degree": 14
+      "id": "INNAUSV",
+      "name": "Verordnung zu den Innovationsausschreibungen",
+      "in_degree": 16
     }
   ]
 }

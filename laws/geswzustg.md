@@ -1,5 +1,4 @@
-# Gesetz über den Übergang von Zuständigkeiten auf dem Gebiete des Rechts
-des Gesundheitswesens
+# Gesetz über den Übergang von Zuständigkeiten auf dem Gebiete des Rechts des Gesundheitswesens
 
 **Abkürzung:** GesWZustG
 **Ausfertigungsdatum:** 1964-07-29
@@ -9,11 +8,13 @@ des Gesundheitswesens
 
 ### § 1
 
-Die in Gesetzen und Rechtsverordnungen begründeten Zuständigkeiten des Bundesministers des Innern auf dem Gebiete des Rechts des Gesundheitswesens gehen auf den Bundesminister für
+Die in Gesetzen und Rechtsverordnungen begründeten Zuständigkeiten des Bundesministers des Innern auf dem Gebiete des Rechts des Gesundheitswesens gehen auf den Bundesminister für Gesundheitswesen über. Dies gilt insbesondere für alle durch folgende Gesetze und Rechtsverordnungen begründeten Zuständigkeiten:
 
 1. Weingesetz vom 25. Juli 1930 (Reichsgesetzblatt I S. 356), zuletzt geändert durch das Gesetz zur Änderung des Weingesetzes vom 4. Juni 1957 (Bundesgesetzbl. I S. 595),
 
-2. a)Lebensmittelgesetz in der Fassung der Bekanntmachung vom 17. Januar 1936 (Reichsgesetzbl. I S. 17), zuletzt geändert durch Artikel 1 des Gesetzes zur Änderung und Ergänzung des Lebensmittelgesetzes vom 21. Dezember 1958 (Bundesgesetzbl. I S. 950), b)Gesetz zur Änderung und Ergänzung des Lebensmittelgesetzes vom 21. Dezember 1958 (Bundesgesetzbl. I S. 950), Lebensmittelgesetz in der Fassung der Bekanntmachung vom 17. Januar 1936 (Reichsgesetzbl. I S. 17), zuletzt geändert durch Artikel 1 des Gesetzes zur Änderung und Ergänzung des Lebensmittelgesetzes vom 21. Dezember 1958 (Bundesgesetzbl. I S. 950), Gesetz zur Änderung und Ergänzung des Lebensmittelgesetzes vom 21. Dezember 1958 (Bundesgesetzbl. I S. 950),
+2. a) Lebensmittelgesetz in der Fassung der Bekanntmachung vom 17. Januar 1936 (Reichsgesetzbl. I S. 17), zuletzt geändert durch Artikel 1 des Gesetzes zur Änderung und Ergänzung des Lebensmittelgesetzes vom 21. Dezember 1958 (Bundesgesetzbl. I S. 950),
+
+b) Gesetz zur Änderung und Ergänzung des Lebensmittelgesetzes vom 21. Dezember 1958 (Bundesgesetzbl. I S. 950),
 
 3. Getreidegesetz vom 4. November 1950 (Bundesgesetzbl. I S. 721), zuletzt geändert durch das Sechste Gesetz zur Änderung des Getreidegesetzes vom 2. August 1961 (Bundesgesetzbl. I S. 1168),
 

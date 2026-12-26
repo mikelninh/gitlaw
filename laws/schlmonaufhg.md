@@ -1,5 +1,4 @@
-# Gesetz über die Aufhebung des staatlichen Schleppmonopols auf den
-westdeutschen Kanälen
+# Gesetz über die Aufhebung des staatlichen Schleppmonopols auf den westdeutschen Kanälen
 
 **Abkürzung:** SchlMonAufhG
 **Ausfertigungsdatum:** 1967-08-02
@@ -25,3 +24,5 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 2. das Preußische Gesetz vom 30. April 1913, betreffend das Schleppmonopol auf dem Rhein-Weser-Kanal und auf dem Lippe-Kanal (Preußische Gesetzsammlung S. 217),
 
 3. § 12 des Preußischen Gesetzes vom 4. Dezember 1920, betreffend die Vollendung des Mittellandkanals und die durch sie bedingten Ergänzungsbauten an vorhandenen Wasserstraßen (Preußische Gesetzsammlung 1921 S. 67),
+
+4. 5. 6.

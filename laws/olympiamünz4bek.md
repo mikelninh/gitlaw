@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung einer Bundesmünze im Nennwert von 10
-Deutschen Mark (4. Motiv der Olympiamünze)
+# Bekanntmachung über die Ausprägung einer Bundesmünze im Nennwert von 10 Deutschen Mark (4. Motiv der Olympiamünze)
 
 **Abkürzung:** OlympiaMünz4Bek
 **Ausfertigungsdatum:** 1972-04-18
@@ -18,12 +17,30 @@ Deutschen Mark (4. Motiv der Olympiamünze)
 
 (5) Die Bildseite zeigt aus der Vogelperspektive einen Teil der Sportstätten und der zeltartigen Überdachung des Olympischen Geländes in München. Die blockartig angeordnete Aufschrift lautet:
 
+OLYMPISCHE SPIELE MÜNCHEN 26.8.-10.9.1972.
+
 (6) Auf der Wertseite ist der Adler - im Einklang mit der Gestaltung der Bildseite - in leicht asymmetrischer Form dargestellt. In dem Feld unterhalb des Adlers sind die schräg gestaffelte Aufschrift
 
+BUNDESREPUBLIK DEUTSCHLAND
+
+10 DEUTSCHE MARK
+
+und das jeweilige Münzzeichen untergebracht.
+
 (7) Der glatte Münzrand ist mit der vertieften Inschrift
+
+CITIUS ALTIUS FORTIUS
+
+und mit Ornamenten zwischen den Worten versehen.
 
 (8) Dies wird namens der Bundesregierung bekanntgegeben.
 
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft und Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1972, 607

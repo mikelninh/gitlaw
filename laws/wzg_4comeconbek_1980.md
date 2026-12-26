@@ -17,4 +17,12 @@ Der Bundesminister der Justiz
 
 ### Anlage 1 — Bezeichnungen, Abkürzungen und Kennzeichen des Rates für Gegenseitige Wirtschaftshilfe
 
+Fundstelle: BGBl. I 1980, 149)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 2
+
+Fundstelle: BGBl. I 1980, 150)
+
+[Abbildung: siehe amtliche Fassung]

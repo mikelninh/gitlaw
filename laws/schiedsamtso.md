@@ -1,5 +1,4 @@
-# Verordnung über die Schiedsämter für die vertragsärztliche
-(vertragszahnärztliche) Versorgung
+# Verordnung über die Schiedsämter für die vertragsärztliche (vertragszahnärztliche) Versorgung
 
 **Abkürzung:** SchiedsAmtsO
 **Ausfertigungsdatum:** 1957-05-28
@@ -102,3 +101,5 @@ Die Gebühr wird fällig, sobald das Schiedsamt oder das sektorenübergreifende 
 Die Gebühr ist von jeder der beteiligten Vertragsparteien in gleichen Anteilen zu tragen. Sind auf Seiten einer Vertragspartei mehrere Körperschaften an dem Vertrag beteiligt, so haften sie gesamtschuldnerisch für den nach Satz 1 anfallenden Gebührenanteil.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit

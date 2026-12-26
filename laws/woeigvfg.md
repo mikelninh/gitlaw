@@ -2,7 +2,8 @@
 
 **Abkürzung:** WoEigVfg
 **Ausfertigungsdatum:** 1951-08-01
-**Stand:** Neugefasst durch Bek. v. 24.1.1995 I 134;
+**Stand:** zuletzt geändert durch Art. 8 G v. 16.10.2020 I 2187
+**Hinweis:** Neugefasst durch Bek. v. 24.1.1995 I 134;
 
 ---
 
@@ -76,12 +77,18 @@ Die nähere Einrichtung der Wohnungs- und Teileigentumsgrundbücher sowie der Wo
 
 (Inkrafttreten)
 
-### Anlage 1 — (zu § 9)
+### Anlage 1 — (zu § 9) (Wohnungs- und Teileigentumsgrundbuch)
+
+(Inhalt: nicht darstellbares Muster eines Wohnungs- und Teileigentumsgrundbuchs Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 70 - 76)
 
 ### Anlage 2 — (weggefallen)
 
 -
 
-### Anlage 3 — (zu § 9)
+### Anlage 3 — (zu § 9) (Aufschrift und Bestandsverzeichnis eines Wohnungserbbaugrundbuchs)
 
-### Anlage 4 — (zu § 9)
+(Inhalt: nicht darstellbares Muster einer Aufschrift und Bestandsverzeichnis eines Wohnungserbbaugrundbuchs Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 78 - 80)
+
+### Anlage 4 — (zu § 9) (Probeeintragungen in einen Hypothekenbrief bei Aufteilung des Eigentums am belasteten Grundstück in Wohnungseigentumsrechte nach § 8 des Wohnungseigentumsgesetzes)
+
+(Inhalt: nicht darstellbares Muster eines Hypothekenbriefes, Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 81)

@@ -15,13 +15,15 @@ Auf Grund des § 15 der Erneuerbare-Energien-Verordnung vom 17. Februar 2015 (BG
 
 ### § 1 — Anwendungsbereich
 
-Für die im Flächenentwicklungsplan vom 18. Dezember 2020
+Für die im Flächenentwicklungsplan vom 18. Dezember 2020, der am 18. Dezember 2020 auf der Internetseite der Bundesamtes für Seeschifffahrt und Hydrographie bekanntgemacht wurde, festgelegten Flächen N-6.6 und N-6.7 in der deutschen ausschließlichen Wirtschaftszone der Nordsee werden durch diese Verordnung
 
 1. die Eignung nach § 12 Absatz 5 Satz 1 des Windenergie-auf-See-Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258, 2310), das zuletzt durch Artikel 10 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2512) geändert worden ist, festgestellt,
 
 2. Vorgaben für das spätere Vorhaben nach § 12 Absatz 5 Satz 3 und 4 des Windenergie-auf-See-Gesetzes festgelegt und
 
 3. die auf den Flächen zu installierende Leistung nach § 12 Absatz 5 Satz 1 in Verbindung mit § 10 Absatz 3 des Windenergie-auf-See-Gesetzes festgestellt.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -43,7 +45,15 @@ Im Sinne dieser Verordnung ist oder sind
 
 8. „Offshore-Plattform“ eine Anlage im Sinne der Nummer 2, die eine künstliche Standfläche im Meer mit allen erforderlichen Infrastrukturkomponenten und Sicherheitsausrüstungen unabhängig von ihrer Konstruktionsform und der Art ihrer Nutzung, aber keine Windenergieanlage ist,
 
-9. „Träger des Vorhabens“ unbeschadet der Regelung des § 78 des Windenergie-auf-See-Gesetzes a)die natürliche oder juristische Person, die in der Ausschreibung der Bundesnetzagentur nach § 54 des Windenergie-auf-See-Gesetzes den Zuschlag und damit nach § 55 des Windenergie-auf-See-Gesetzes das Recht erhält, ein Zulassungsverfahren auf der jeweiligen Fläche zu führen,b)der Adressat des Planfeststellungsbeschlusses oder der Plangenehmigung im Sinne des § 78 Absatz 1 Nummer 1 des Windenergie-auf-See-Gesetzes oderc)der Rechtsnachfolger der natürlichen oder juristischen Person nach Buchstabe a oder Buchstabe b. die natürliche oder juristische Person, die in der Ausschreibung der Bundesnetzagentur nach § 54 des Windenergie-auf-See-Gesetzes den Zuschlag und damit nach § 55 des Windenergie-auf-See-Gesetzes das Recht erhält, ein Zulassungsverfahren auf der jeweiligen Fläche zu führen, der Adressat des Planfeststellungsbeschlusses oder der Plangenehmigung im Sinne des § 78 Absatz 1 Nummer 1 des Windenergie-auf-See-Gesetzes oder der Rechtsnachfolger der natürlichen oder juristischen Person nach Buchstabe a oder Buchstabe b.
+9. „Träger des Vorhabens“ unbeschadet der Regelung des § 78 des Windenergie-auf-See-Gesetzes
+
+a) die natürliche oder juristische Person, die in der Ausschreibung der Bundesnetzagentur nach § 54 des Windenergie-auf-See-Gesetzes den Zuschlag und damit nach § 55 des Windenergie-auf-See-Gesetzes das Recht erhält, ein Zulassungsverfahren auf der jeweiligen Fläche zu führen,
+
+b) der Adressat des Planfeststellungsbeschlusses oder der Plangenehmigung im Sinne des § 78 Absatz 1 Nummer 1 des Windenergie-auf-See-Gesetzes oder
+
+c) der Rechtsnachfolger der natürlichen oder juristischen Person nach Buchstabe a oder Buchstabe b.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ## Kapitel 1: Feststellung der Eignung und der Erforderlichkeit der Realisierung von Windenergieanlagen auf See
 
@@ -56,6 +66,14 @@ Im Sinne dieser Verordnung ist oder sind
 ## Unterabschnitt 1: Auswirkungen des Vorhabens auf die Meeresumwelt
 
 ### § 4 — Monitoring
+
+(1) Als Grundlage für das Monitoring gemäß § 77 Absatz 3 Nummer 1 des Windenergie-auf-See-Gesetzes ist das Ergebnis der Basisaufnahme auf der Grundlage der Ergebnisse eines vor Baubeginn durchzuführenden dritten Untersuchungsjahres zu aktualisieren, wenn zwischen dem Ende der Basisaufnahme und dem Baubeginn nicht mehr als fünf Jahre liegen. Liegen zwischen dem Ende der Basisaufnahme und dem Baubeginn mehr als fünf Jahre, so ist die Basisaufnahme vor Baubeginn vollständig zu wiederholen. Die gemäß dem „Standard Untersuchung der Auswirkungen von Offshore-Windenergieanlagen auf die Meeresumwelt“ bestehende Möglichkeit, einen Antrag auf Verkürzung der Untersuchungen zur Aktualisierung der Basisaufnahme zu stellen, bleibt unberührt.
+
+(2) Die Untersuchungen der Meeresumwelt sind nach dem Stand der Wissenschaft und Technik durchzuführen. Die Einhaltung des Stands der Wissenschaft und Technik wird vermutet, wenn die Untersuchungen unter Beachtung des „Standard Untersuchung der Auswirkungen von Offshore-Windenergieanlagen auf die Meeresumwelt“ durchgeführt werden.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 5 — Verlegung und Dimensionierung von parkinternen Seekabelsystemen
 
@@ -81,15 +99,25 @@ Im Sinne dieser Verordnung ist oder sind
 
 (1) Bei der Gründung und Installation einer Anlage hat der Träger des Vorhabens nach dem Stand der Technik diejenige Arbeitsmethode anzuwenden, die nach den vorgefundenen Umständen so geräuscharm wie möglich ist.
 
+(2) Die durch Rammarbeiten verursachten Schallemissionen dürfen in einer Entfernung von 750 Metern für den Breitband-Einzelereignispegel SEL05 den Wert von 160 Dezibel und für den Spitzenschalldruckpegel den Wert von 190 Dezibel nicht überschreiten.
+
 (3) Bei Rammarbeiten ist die Dauer des Rammvorgangs einschließlich der Vergrämung auf ein Mindestmaß zu begrenzen.
 
 (4) Der Träger des Vorhabens hat diejenige Anlagenkonstruktion zu wählen, die nach dem Stand der Technik so betriebsschallarm wie möglich ist.
 
 (5) Sprengungen sind unzulässig. § 35 Absatz 2 Satz 3 und 4 bleibt unberührt.
 
+Einzelereignispegel in dB re 1 μPa² s; dB = Dezibel; re = in reference to; 1 μPa = 1 MikroPascal; 1 μPa² s = 1 MikroPascal zum Quadrat * Sekunde; der Bezugspegel für Wasser ist 1 μPa.
+
+Spitzenschalldruckpegel in dB re 1 μPa; dB = Dezibel; re = in reference to; 1 μPa = 1 MikroPascal; 1 μPa² s = 1 MikroPascal zum Quadrat * Sekunde; der Bezugspegel für Wasser ist 1 μPa.
+
 ### § 8 — Zeitliche Koordination von Rammarbeiten
 
+(1) Der Träger des Vorhabens hat zur Einhaltung der Vorgaben des „Konzept für den Schutz der Schweinswale vor Schallbelastungen bei der Errichtung von Off-shore-Windparks in der deutschen Nordsee“ von 2013 die Durchführung von Rammarbeiten mit den Trägern der Vorhaben parallel fertigzustellender Offshore-Windparks und Offshore-Plattformen in der deutschen ausschließlichen Wirtschaftszone der Nordsee vorab zeitlich abzustimmen.
+
 (2) Die Möglichkeit des Bundesamtes für Seeschifffahrt und Hydrographie, dem Träger des Vorhabens zeitliche Vorgaben zur Durchführung von Rammarbeiten zu machen, soweit dies trotz erfolgter Abstimmung im Vorfeld zur Einhaltung der Grenzwerte des „Konzept für den Schutz der Schweinswale vor Schallbelastungen bei der Errichtung von Offshore-Windparks in der deutschen Nordsee“ von 2013 notwendig ist, bleibt unberührt.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, Stresemannstraße 128-130, 10117 Berlin.
 
 ### § 9 — Abfälle
 
@@ -126,6 +154,8 @@ Zur Anlagenkühlung ist grundsätzlich ein geschlossenes Kühlsystem einzusetzen
 2. geeignete Probenahmestellen an Zu- und Ablauf vorzusehen und
 
 3. das Abwasser regelmäßig zu beproben und zu analysieren.
+
+Die Chlorierung von Abwässern ist nicht zulässig.
 
 ### § 13 — Ölgehalt des Drainagewassers
 
@@ -173,15 +203,41 @@ Zur Anlagenkühlung ist grundsätzlich ein geschlossenes Kühlsystem einzusetzen
 
 (2) Bei der Errichtung weiterer Offshore-Windparks unmittelbar angrenzend an die Fläche hat der Träger des Vorhabens die Kennzeichnung zur Sicherheit des Schiffsverkehrs nach Absatz 1 Satz 1 und 2 Nummer 1 und 2 in Abstimmung mit den Trägern der angrenzenden Vorhaben entsprechend der gesamten Bebauungssituation im Verkehrsraum anzupassen.
 
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Robert-Schuman-Platz 1, 53175 Bonn.
+
 ## Unterabschnitt 3: Besondere Vorschriften für die Sicherheit und Leichtigkeit des Schiffsverkehrs
 
 ### § 18 — Seeraumbeobachtung
 
+Der Träger des Vorhabens hat eine Seeraumbeobachtung für die Fläche nach dem Stand der Technik durchzuführen und die erforderlichen Maßnahmen zur Vermeidung von Kollisionen zu ergreifen. Die Einhaltung des Stands der Technik wird vermutet, wenn die Vorgaben der Durchführungsrichtlinie „Seeraumbeobachtung Offshore-Windparks“ des Bundesministeriums für Verkehr und digitale Infrastruktur eingehalten werden.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Invalidenstraße 44, 10115 Berlin.
+
 ### § 19 — Bauweise
+
+(1) Der Träger des Vorhabens hat die Anlagen nach dem Stand der Technik in einer Weise zu konstruieren und zu errichten, dass im Fall einer Schiffskollision der Schiffskörper so wenig wie möglich beschädigt wird. Die Einhaltung des Stands der Technik wird vermutet, wenn die Anforderungen des „Standard Konstruktion – Mindestanforderungen an die konstruktive Ausführung von Offshore-Bauwerken in der ausschließlichen Wirtschaftszone (AWZ)“ erfüllt werden.
 
 (2) Die Bebauung der Fläche soll zusammenhängend erfolgen. Die zu errichtenden Anlagen sollen sich in die Bebauungssituation des Gebiets, in dem die Fläche liegt, integrieren.
 
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
 ### § 20 — Verkehrssicherung während der Bauphase
+
+(1) Zur Sicherung des Umfelds der Baustelle und zur Vermeidung von Kollisionen mit Schiffen hat der Träger des Vorhabens ab Installationsbeginn und während der gesamten Installationsphase ein Verkehrssicherungsfahrzeug im Baustellenumfeld einzusetzen. Das Verkehrssicherungsfahrzeug ist bereits ab Beginn bauvorbereitender Maßnahmen einzusetzen, soweit dies zur Verkehrssicherung erforderlich ist. Das Verkehrssicherungsfahrzeug ist ausschließlich zum Zweck der Verkehrssicherung einzusetzen. Das Verkehrssicherungsfahrzeug und seine Nutzung haben dem Stand der Technik zu entsprechen. Die Einhaltung des Stands der Technik wird vermutet, wenn die Anforderungen an Verkehrssicherungsfahrzeuge der „Richtlinie Offshore-Anlagen zur Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs“ erfüllt werden.
+
+(2) Bis zur Inbetriebnahme der regulären Kennzeichnung hat der Träger des Vorhabens die Anlagen nach dem Stand der Technik behelfsmäßig visuell und funktechnisch zu kennzeichnen. Die Einhaltung des Stands der Technik wird vermutet, wenn die Anforderungen an die behelfsmäßige visuelle Kennzeichnung und an die Automatic-Identification-System-Kennzeichnung der „Richtlinie Offshore-Anlagen zur Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs“ erfüllt werden.
+
+(3) Der Träger des Vorhabens hat das Baufeld nach dem Stand der Technik durch Auslegung befeuerter Kardinaltonnen als allgemeine Gefahrenstelle zu kennzeichnen. Die Einhaltung des Stands der Technik wird vermutet, wenn die Anforderungen an die Auslegung schwimmender Schifffahrtszeichen der „Richtlinie Offshore-Anlagen zur Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs“ erfüllt werden.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
 
 ### § 21 — Anforderungen an Fahrzeuge und Arbeitsgeräte
 
@@ -205,9 +261,23 @@ Soweit die parkinterne Verkabelung der jeweiligen Fläche in einem im Raumordnun
 
 ### § 24 — Hubschrauberwindenbetrieb und Windenbetriebsflächen
 
+(1) Auf einer Windenergieanlage ist die Windenbetriebsfläche durch den Träger des Vorhabens nach dem „Standard Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ auszugestalten, zu kennzeichnen und zu betreiben.
+
+(2) Eine Windenbetriebsfläche als Rettungsfläche einer Offshore-Plattform ist durch den Träger des Vorhabens nach dem „Standard Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ auszugestalten, zu kennzeichnen und zu nutzen.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Robert-Schuman-Platz 1, 53175 Bonn.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Robert-Schuman-Platz 1, 53175 Bonn.
+
 ### § 25 — Hubschrauberlandedeck
 
+Wenn ein Hubschrauberlandedeck auf einer Offshore-Plattform des Offshore-Windparks eingerichtet wird, sind für dessen Einrichtung und Betrieb die Regelungen des „Standard Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ einzuhalten.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Robert-Schuman-Platz 1, 53175 Bonn.
+
 ### § 26 — Flugkorridore
+
+(1) Der Träger des Vorhabens hat für ein Hubschrauberlandedeck nach § 25 in der jeweiligen Fläche Flugkorridore nach den Absätzen 2 und 5 vorzusehen, wenn die nach Teil 3 Kapitel 5 des „Standard Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ jeweils erforderliche Hindernisfreiheit in der Fläche nicht gewährleistet werden kann.
 
 (2) Flugkorridore sind so zu planen, dass die im Flächenentwicklungsplan festgelegten benachbarten Flächen möglichst wenig beeinträchtigt werden. Die Anzahl der Flugkorridore ist so zu bemessen, dass ein sicherer Betrieb des Hubschrauberlandedecks gewährleistet ist.
 
@@ -217,9 +287,17 @@ Soweit die parkinterne Verkabelung der jeweiligen Fläche in einem im Raumordnun
 
 2. Hindernisbegrenzungsflächen eines in den Planunterlagen eines Zulassungsverfahrens zum Stand der ortsüblichen Bekanntmachung der Planauslegung nach § 68 Absatz 3 Satz 1 des Windenergie-auf-See-Gesetzes in Verbindung mit § 73 Absatz 5 Satz 1 des Verwaltungsverfahrensgesetzes festgelegten Hubschrauberlandedecks des Dritten beeinträchtigt werden können.
 
+Der Träger des Vorhabens hat sich hinsichtlich der Ausrichtung und Dimensionierung der Flugkorridore des Dritten mit diesem abzustimmen.
+
 (4) Befinden sich bereits Flugkorridore des Hubschrauberlandedecks eines Dritten auf der jeweiligen Fläche oder sind entsprechende Vorhaben bereits zugelassen, hat der Träger des Vorhabens für die betreffenden Bereiche die Hindernisfreiheit nach Absatz 5 sicherzustellen.
 
+(5) Für die Einrichtung von Flugkorridoren sind die Regelungen des „Standard Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ einzuhalten.
+
 (6) Soweit Flugkorridore Dritter in der jeweiligen Fläche liegen oder unmittelbar an diese angrenzen, hat der Träger des Vorhabens die Installation von Turmanstrahlungen an den betroffenen Windenergieanlagen zu dulden und den Fernzugriff zum Zweck der Steuerung der Turmanstrahlung zu ermöglichen, sofern eine Turmanstrahlung gemäß dem „Standard Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ erforderlich ist. In diesem Fall ist dem Dritten als Betreiber der Turmanstrahlung zum Zweck des geregelten Betriebs, zur Wartung während der üblichen Betriebs- und Geschäftszeiten und zur Störungsbehebung Zugang zu den betreffenden Windenergieanlagen zu gewähren, soweit keine anderweitigen Vereinbarungen über Wartung und Betrieb einschließlich der Störungsbehebung getroffen wurden.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Robert-Schuman-Platz 1, 53175 Bonn.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesministerium für Digitales und Verkehr, Robert-Schuman-Platz 1, 53175 Bonn.
 
 ## Unterabschnitt 5: Sicherheit und Gesundheitsschutz
 
@@ -278,6 +356,10 @@ Die auf der jeweiligen Fläche zu errichtenden Windenergieanlagen müssen einen 
 2. „Standard Baugrunderkundung – Mindestanforderungen an die Baugrunderkundung und -untersuchung für Offshore-Windenergieanlagen, Offshore-Stationen und Stromkabel“.
 
 (2) Der Träger des Vorhabens hat mindestens die Systeme, deren Ausfall oder Fehlfunktion die Integrität der Anlagen, die Sicherheit des Verkehrs oder die Meeresumwelt gefährden können, so auszuführen, dass bei einem Ausfall oder einer Fehlfunktion sowohl eine Überwachung als auch ein vollständiger Zugriff auch vom Land aus möglich sind.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig niedergelegt.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig niedergelegt.
 
 ### § 35 — Ermittlung, Dokumentation und Meldung von Objekten und errichteten Anlagen
 

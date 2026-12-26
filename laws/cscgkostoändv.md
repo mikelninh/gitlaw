@@ -1,5 +1,4 @@
-# Verordnung zum Container-Sicherheits-Zulassungsschild und zur Änderung
-der Kostenordnung
+# Verordnung zum Container-Sicherheits-Zulassungsschild und zur Änderung der Kostenordnung
 
 **Abkürzung:** CSCGKostOÄndV
 **Ausfertigungsdatum:** 1985-12-11
@@ -27,3 +26,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

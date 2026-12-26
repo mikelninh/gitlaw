@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Übertragung der Befugnis zur
-Festsetzung von Amtsbezeichnungen
+# Anordnung des Bundespräsidenten über die Übertragung der Befugnis zur Festsetzung von Amtsbezeichnungen
 
 **Abkürzung:** BPräsAmtsbezÜbAnO
 **Ausfertigungsdatum:** 1968-03-29

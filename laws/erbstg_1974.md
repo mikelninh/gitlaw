@@ -2,7 +2,8 @@
 
 **Abkürzung:** ErbStG 1974
 **Ausfertigungsdatum:** 1974-04-17
-**Stand:** Neugefasst durch Bek. v. 27.2.1997 I 378;
+**Stand:** zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192
+**Hinweis:** Neugefasst durch Bek. v. 27.2.1997 I 378;
 
 ---
 
@@ -24,11 +25,27 @@
 
 (2) Soweit nichts anderes bestimmt ist, gelten die Vorschriften dieses Gesetzes über die Erwerbe von Todes wegen auch für Schenkungen und Zweckzuwendungen, die Vorschriften über Schenkungen auch für Zweckzuwendungen unter Lebenden.
 
+> § 1 Abs. 1 Nr. 4: Mit GG vereinbar, soweit Stiftungen im Sinne von § 1 Abs. 1 Nr. 4 ErbStG betroffen sind, BVerfGE v. 8.3.1983 I 525 - 2 BvL 27/81 -
+
 ### § 2 — Persönliche Steuerpflicht
 
 (1) Die Steuerpflicht tritt ein
 
-1. in den Fällen des § 1 Abs. 1 Nr. 1 bis 3, wenn der Erblasser zur Zeit seines Todes, der Schenker zur Zeit der Ausführung der Schenkung oder der Erwerber zur Zeit der Entstehung der Steuer (§ 9) ein Inländer ist, für den gesamten Vermögensanfall (unbeschränkte Steuerpflicht). Als Inländer geltena)natürliche Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,b)deutsche Staatsangehörige, die sich nicht länger als fünf Jahre dauernd im Ausland aufgehalten haben, ohne im Inland einen Wohnsitz zu haben,c)unabhängig von der Fünfjahresfrist nach Buchstabe b deutsche Staatsangehörige, dieaa)im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt haben undbb)zu einer inländischen juristischen Person des öffentlichen Rechts in einem Dienstverhältnis stehen und dafür Arbeitslohn aus einer inländischen öffentlichen Kasse beziehen,sowie zu ihrem Haushalt gehörende Angehörige, die die deutsche Staatsangehörigkeit besitzen. Dies gilt nur für Personen, deren Nachlaß oder Erwerb in dem Staat, in dem sie ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt haben, lediglich in einem der Steuerpflicht nach Nummer 3 ähnlichen Umfang zu einer Nachlaß- oder Erbanfallsteuer herangezogen wird,d)Körperschaften, Personenvereinigungen und Vermögensmassen, die ihre Geschäftsleitung oder ihren Sitz im Inland haben; natürliche Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben, deutsche Staatsangehörige, die sich nicht länger als fünf Jahre dauernd im Ausland aufgehalten haben, ohne im Inland einen Wohnsitz zu haben, unabhängig von der Fünfjahresfrist nach Buchstabe b deutsche Staatsangehörige, dieaa)im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt haben undbb)zu einer inländischen juristischen Person des öffentlichen Rechts in einem Dienstverhältnis stehen und dafür Arbeitslohn aus einer inländischen öffentlichen Kasse beziehen, im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt haben und zu einer inländischen juristischen Person des öffentlichen Rechts in einem Dienstverhältnis stehen und dafür Arbeitslohn aus einer inländischen öffentlichen Kasse beziehen, sowie zu ihrem Haushalt gehörende Angehörige, die die deutsche Staatsangehörigkeit besitzen. Dies gilt nur für Personen, deren Nachlaß oder Erwerb in dem Staat, in dem sie ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt haben, lediglich in einem der Steuerpflicht nach Nummer 3 ähnlichen Umfang zu einer Nachlaß- oder Erbanfallsteuer herangezogen wird, Körperschaften, Personenvereinigungen und Vermögensmassen, die ihre Geschäftsleitung oder ihren Sitz im Inland haben;
+1. in den Fällen des § 1 Abs. 1 Nr. 1 bis 3, wenn der Erblasser zur Zeit seines Todes, der Schenker zur Zeit der Ausführung der Schenkung oder der Erwerber zur Zeit der Entstehung der Steuer (§ 9) ein Inländer ist, für den gesamten Vermögensanfall (unbeschränkte Steuerpflicht). Als Inländer gelten
+
+a) natürliche Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
+
+b) deutsche Staatsangehörige, die sich nicht länger als fünf Jahre dauernd im Ausland aufgehalten haben, ohne im Inland einen Wohnsitz zu haben,
+
+c) unabhängig von der Fünfjahresfrist nach Buchstabe b deutsche Staatsangehörige, die
+
+aa) im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt haben und
+
+bb) zu einer inländischen juristischen Person des öffentlichen Rechts in einem Dienstverhältnis stehen und dafür Arbeitslohn aus einer inländischen öffentlichen Kasse beziehen,
+
+sowie zu ihrem Haushalt gehörende Angehörige, die die deutsche Staatsangehörigkeit besitzen. Dies gilt nur für Personen, deren Nachlaß oder Erwerb in dem Staat, in dem sie ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt haben, lediglich in einem der Steuerpflicht nach Nummer 3 ähnlichen Umfang zu einer Nachlaß- oder Erbanfallsteuer herangezogen wird,
+
+d) Körperschaften, Personenvereinigungen und Vermögensmassen, die ihre Geschäftsleitung oder ihren Sitz im Inland haben;
 
 2. in den Fällen des § 1 Abs. 1 Nr. 4, wenn die Stiftung oder der Verein die Geschäftsleitung oder den Sitz im Inland hat;
 
@@ -72,6 +89,8 @@ Rechtsfähige Personengesellschaften (§ 14a Absatz 2 Nummer 2 der Abgabenordnun
 
 7. was der Vertragserbe oder der Schlusserbe eines gemeinschaftlichen Testaments oder der Vermächtnisnehmer wegen beeinträchtigender Schenkungen des Erblassers (§§ 2287, 2288 Abs. 2 des Bürgerlichen Gesetzbuchs) von dem Beschenkten nach den Vorschriften über die ungerechtfertigte Bereicherung erlangt.
 
+> (+++ § 3: Zur Anwendung vgl. § 37 +++) (+++ § 3: Zur Anwendung vgl. Art. 97 § 37 Abs. 14 EGAO +++)
+
 ### § 4 — Fortgesetzte Gütergemeinschaft
 
 (1) Wird die Gütergemeinschaft beim Tod eines Ehegatten oder beim Tod eines Lebenspartners fortgesetzt (§§ 1483 ff. des Bürgerlichen Gesetzbuchs), wird dessen Anteil am Gesamtgut so behandelt, als wäre er ausschließlich den anteilsberechtigten Abkömmlingen angefallen.
@@ -85,6 +104,8 @@ Rechtsfähige Personengesellschaften (§ 14a Absatz 2 Nummer 2 der Abgabenordnun
 (2) Wird der Güterstand der Zugewinngemeinschaft in anderer Weise als durch den Tod eines Ehegatten oder eines Lebenspartners beendet oder wird der Zugewinn nach § 1371 Abs. 2 des Bürgerlichen Gesetzbuchs ausgeglichen, gehört die Ausgleichsforderung (§ 1378 des Bürgerlichen Gesetzbuchs) nicht zum Erwerb im Sinne der §§ 3 und 7.
 
 (3) Wird der Güterstand der Wahl-Zugewinngemeinschaft (§ 1519 des Bürgerlichen Gesetzbuchs) beendet und der Zugewinn ausgeglichen, so gehört die Ausgleichsforderung (Artikel 12 Absatz 1 des Abkommens vom 4. Februar 2010 zwischen der Bundesrepublik Deutschland und der Französischen Republik über den Güterstand der Wahl-Zugewinngemeinschaft) nicht zum Erwerb im Sinne der §§ 3 und 7.
+
+> (+++ § 5: Zur Anwendung vgl. § 37 +++) (+++ § 5 Abs. 1 F. 1993-12-21: Zur erstmaligen Anwendung vgl. § 37 Abs. 10 F. ab 1993-12-21 +++)
 
 ### § 6 — Vor- und Nacherbschaft
 
@@ -146,7 +167,27 @@ Zweckzuwendungen sind Zuwendungen von Todes wegen oder freigebige Zuwendungen un
 
 (1) Die Steuer entsteht
 
-1. bei Erwerben von Todes wegen mit dem Tode des Erblassers, jedocha)für den Erwerb des unter einer aufschiebenden Bedingung, unter einer Betagung oder Befristung Bedachten sowie für zu einem Erwerb gehörende aufschiebend bedingte, betagte oder befristete Ansprüche mit dem Zeitpunkt des Eintritts der Bedingung oder des Ereignisses,b)für den Erwerb eines geltend gemachten Pflichtteilsanspruchs mit dem Zeitpunkt der Geltendmachung,c)im Fall des § 3 Abs. 2 Nr. 1 Satz 1 mit dem Zeitpunkt der Anerkennung der Stiftung als rechtsfähig und im Fall des § 3 Abs. 2 Nr. 1 Satz 2 mit dem Zeitpunkt der Bildung oder Ausstattung der Vermögensmasse,d)in den Fällen des § 3 Abs. 2 Nr. 2 mit dem Zeitpunkt der Vollziehung der Auflage oder der Erfüllung der Bedingung,e)in den Fällen des § 3 Abs. 2 Nr. 3 mit dem Zeitpunkt der Genehmigung,f)in den Fällen des § 3 Absatz 2 Nummer 4 mit dem Zeitpunkt des Verzichts, der Ausschlagung, der Zurückweisung oder der Erklärung über das Nichtgeltendmachen,g)im Fall des § 3 Abs. 2 Nr. 5 mit dem Zeitpunkt der Vereinbarung über die Abfindung,h)für den Erwerb des Nacherben mit dem Zeitpunkt des Eintritts der Nacherbfolge,i)im Fall des § 3 Abs. 2 Nr. 6 mit dem Zeitpunkt der Übertragung der Anwartschaft,j)im Fall des § 3 Abs. 2 Nr. 7 mit dem Zeitpunkt der Geltendmachung des Anspruchs; für den Erwerb des unter einer aufschiebenden Bedingung, unter einer Betagung oder Befristung Bedachten sowie für zu einem Erwerb gehörende aufschiebend bedingte, betagte oder befristete Ansprüche mit dem Zeitpunkt des Eintritts der Bedingung oder des Ereignisses, für den Erwerb eines geltend gemachten Pflichtteilsanspruchs mit dem Zeitpunkt der Geltendmachung, im Fall des § 3 Abs. 2 Nr. 1 Satz 1 mit dem Zeitpunkt der Anerkennung der Stiftung als rechtsfähig und im Fall des § 3 Abs. 2 Nr. 1 Satz 2 mit dem Zeitpunkt der Bildung oder Ausstattung der Vermögensmasse, in den Fällen des § 3 Abs. 2 Nr. 2 mit dem Zeitpunkt der Vollziehung der Auflage oder der Erfüllung der Bedingung, in den Fällen des § 3 Abs. 2 Nr. 3 mit dem Zeitpunkt der Genehmigung, in den Fällen des § 3 Absatz 2 Nummer 4 mit dem Zeitpunkt des Verzichts, der Ausschlagung, der Zurückweisung oder der Erklärung über das Nichtgeltendmachen, im Fall des § 3 Abs. 2 Nr. 5 mit dem Zeitpunkt der Vereinbarung über die Abfindung, für den Erwerb des Nacherben mit dem Zeitpunkt des Eintritts der Nacherbfolge, im Fall des § 3 Abs. 2 Nr. 6 mit dem Zeitpunkt der Übertragung der Anwartschaft, im Fall des § 3 Abs. 2 Nr. 7 mit dem Zeitpunkt der Geltendmachung des Anspruchs;
+1. bei Erwerben von Todes wegen mit dem Tode des Erblassers, jedoch
+
+a) für den Erwerb des unter einer aufschiebenden Bedingung, unter einer Betagung oder Befristung Bedachten sowie für zu einem Erwerb gehörende aufschiebend bedingte, betagte oder befristete Ansprüche mit dem Zeitpunkt des Eintritts der Bedingung oder des Ereignisses,
+
+b) für den Erwerb eines geltend gemachten Pflichtteilsanspruchs mit dem Zeitpunkt der Geltendmachung,
+
+c) im Fall des § 3 Abs. 2 Nr. 1 Satz 1 mit dem Zeitpunkt der Anerkennung der Stiftung als rechtsfähig und im Fall des § 3 Abs. 2 Nr. 1 Satz 2 mit dem Zeitpunkt der Bildung oder Ausstattung der Vermögensmasse,
+
+d) in den Fällen des § 3 Abs. 2 Nr. 2 mit dem Zeitpunkt der Vollziehung der Auflage oder der Erfüllung der Bedingung,
+
+e) in den Fällen des § 3 Abs. 2 Nr. 3 mit dem Zeitpunkt der Genehmigung,
+
+f) in den Fällen des § 3 Absatz 2 Nummer 4 mit dem Zeitpunkt des Verzichts, der Ausschlagung, der Zurückweisung oder der Erklärung über das Nichtgeltendmachen,
+
+g) im Fall des § 3 Abs. 2 Nr. 5 mit dem Zeitpunkt der Vereinbarung über die Abfindung,
+
+h) für den Erwerb des Nacherben mit dem Zeitpunkt des Eintritts der Nacherbfolge,
+
+i) im Fall des § 3 Abs. 2 Nr. 6 mit dem Zeitpunkt der Übertragung der Anwartschaft,
+
+j) im Fall des § 3 Abs. 2 Nr. 7 mit dem Zeitpunkt der Geltendmachung des Anspruchs;
 
 2. bei Schenkungen unter Lebenden mit dem Zeitpunkt der Ausführung der Zuwendung;
 
@@ -155,6 +196,8 @@ Zweckzuwendungen sind Zuwendungen von Todes wegen oder freigebige Zuwendungen un
 4. in den Fällen des § 1 Abs. 1 Nr. 4 in Zeitabständen von je 30 Jahren seit dem Zeitpunkt des ersten Übergangs von Vermögen auf die Stiftung oder auf den Verein. Fällt bei Stiftungen oder Vereinen der Zeitpunkt des ersten Übergangs von Vermögen auf den 1. Januar 1954 oder auf einen früheren Zeitpunkt, entsteht die Steuer erstmals am 1. Januar 1984. Bei Stiftungen und Vereinen, bei denen die Steuer erstmals am 1. Januar 1984 entsteht, richtet sich der Zeitraum von 30 Jahren nach diesem Zeitpunkt.
 
 (2) In den Fällen der Aussetzung der Versteuerung nach § 25 Abs. 1 Buchstabe a gilt die Steuer für den Erwerb des belasteten Vermögens als mit dem Zeitpunkt des Erlöschens der Belastung entstanden.
+
+> (+++ § 9: Zur Anwendung vgl. Art. 97 § 37 Abs. 14 EGAO +++) § 9 Abs. 1 Nr. 4 Satz 2: Mit GG vereinbar, soweit Stiftungen im Sinne von § 1 Abs. 1 Nr. 4 ErbStG betroffen sind, BVerfGE v. 8.3.1983 I 525 - 2 BvL 27/81 -
 
 ## Abschnitt 2: Wertermittlung
 
@@ -216,9 +259,25 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 (1) Steuerfrei bleiben
 
-1. a)Hausrat einschließlich Wäsche und Kleidungsstücke beim Erwerb durch Personen der Steuerklasse I, soweit der Wert insgesamt 41 000 Euro nicht übersteigt,b)andere bewegliche körperliche Gegenstände, die nicht nach Nummer 2 befreit sind, beim Erwerb durch Personen der Steuerklasse I, soweit der Wert insgesamt 12 000 Euro nicht übersteigt,c)Hausrat einschließlich Wäsche und Kleidungsstücke und andere bewegliche körperliche Gegenstände, die nicht nach Nummer 2 befreit sind, beim Erwerb durch Personen der Steuerklassen II und III, soweit der Wert insgesamt 12 000 Euro nicht übersteigt. Hausrat einschließlich Wäsche und Kleidungsstücke beim Erwerb durch Personen der Steuerklasse I, soweit der Wert insgesamt 41 000 Euro nicht übersteigt, andere bewegliche körperliche Gegenstände, die nicht nach Nummer 2 befreit sind, beim Erwerb durch Personen der Steuerklasse I, soweit der Wert insgesamt 12 000 Euro nicht übersteigt, Hausrat einschließlich Wäsche und Kleidungsstücke und andere bewegliche körperliche Gegenstände, die nicht nach Nummer 2 befreit sind, beim Erwerb durch Personen der Steuerklassen II und III, soweit der Wert insgesamt 12 000 Euro nicht übersteigt. Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlichen Vermögen, zum Grundvermögen oder zum Betriebsvermögen gehören, für Zahlungsmittel, Wertpapiere, Münzen, Edelmetalle, Edelsteine und Perlen;
+1. a) Hausrat einschließlich Wäsche und Kleidungsstücke beim Erwerb durch Personen der Steuerklasse I, soweit der Wert insgesamt 41 000 Euro nicht übersteigt,
 
-2. Grundbesitz oder Teile von Grundbesitz, Kunstgegenstände, Kunstsammlungen, wissenschaftliche Sammlungen, Bibliotheken und Archivea)mit 60 Prozent ihres Werts, jedoch Grundbesitz und Teile von Grundbesitz mit 85 Prozent ihres Werts, wenn die Erhaltung dieser Gegenstände wegen ihrer Bedeutung für Kunst, Geschichte oder Wissenschaft im öffentlichen Interesse liegt, die jährlichen Kosten in der Regel die erzielten Einnahmen übersteigen und die Gegenstände in einem den Verhältnissen entsprechenden Umfang den Zwecken der Forschung oder der Volksbildung nutzbar gemacht sind oder werden,b)in vollem Umfang, wenn die Voraussetzungen des Buchstabens a erfüllt sind und ferneraa)der Steuerpflichtige bereit ist, die Gegenstände den geltenden Bestimmungen der Denkmalspflege zu unterstellen,bb)die Gegenstände sich seit mindestens 20 Jahren im Besitz der Familie befinden oder in ein Verzeichnis national wertvollen Kulturgutes nach § 7 Absatz 1 des Kulturgutschutzgesetzes vom 31. Juli 2016 (BGBl. I S. 1914) in der jeweils geltenden Fassung eingetragen sind. mit 60 Prozent ihres Werts, jedoch Grundbesitz und Teile von Grundbesitz mit 85 Prozent ihres Werts, wenn die Erhaltung dieser Gegenstände wegen ihrer Bedeutung für Kunst, Geschichte oder Wissenschaft im öffentlichen Interesse liegt, die jährlichen Kosten in der Regel die erzielten Einnahmen übersteigen und die Gegenstände in einem den Verhältnissen entsprechenden Umfang den Zwecken der Forschung oder der Volksbildung nutzbar gemacht sind oder werden, in vollem Umfang, wenn die Voraussetzungen des Buchstabens a erfüllt sind und ferneraa)der Steuerpflichtige bereit ist, die Gegenstände den geltenden Bestimmungen der Denkmalspflege zu unterstellen,bb)die Gegenstände sich seit mindestens 20 Jahren im Besitz der Familie befinden oder in ein Verzeichnis national wertvollen Kulturgutes nach § 7 Absatz 1 des Kulturgutschutzgesetzes vom 31. Juli 2016 (BGBl. I S. 1914) in der jeweils geltenden Fassung eingetragen sind. der Steuerpflichtige bereit ist, die Gegenstände den geltenden Bestimmungen der Denkmalspflege zu unterstellen, die Gegenstände sich seit mindestens 20 Jahren im Besitz der Familie befinden oder in ein Verzeichnis national wertvollen Kulturgutes nach § 7 Absatz 1 des Kulturgutschutzgesetzes vom 31. Juli 2016 (BGBl. I S. 1914) in der jeweils geltenden Fassung eingetragen sind. Die Steuerbefreiung fällt mit Wirkung für die Vergangenheit weg, wenn die Gegenstände innerhalb von zehn Jahren nach dem Erwerb veräußert werden oder die Voraussetzungen für die Steuerbefreiung innerhalb dieses Zeitraums entfallen;
+b) andere bewegliche körperliche Gegenstände, die nicht nach Nummer 2 befreit sind, beim Erwerb durch Personen der Steuerklasse I, soweit der Wert insgesamt 12 000 Euro nicht übersteigt,
+
+c) Hausrat einschließlich Wäsche und Kleidungsstücke und andere bewegliche körperliche Gegenstände, die nicht nach Nummer 2 befreit sind, beim Erwerb durch Personen der Steuerklassen II und III, soweit der Wert insgesamt 12 000 Euro nicht übersteigt.
+
+Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlichen Vermögen, zum Grundvermögen oder zum Betriebsvermögen gehören, für Zahlungsmittel, Wertpapiere, Münzen, Edelmetalle, Edelsteine und Perlen;
+
+2. Grundbesitz oder Teile von Grundbesitz, Kunstgegenstände, Kunstsammlungen, wissenschaftliche Sammlungen, Bibliotheken und Archive
+
+a) mit 60 Prozent ihres Werts, jedoch Grundbesitz und Teile von Grundbesitz mit 85 Prozent ihres Werts, wenn die Erhaltung dieser Gegenstände wegen ihrer Bedeutung für Kunst, Geschichte oder Wissenschaft im öffentlichen Interesse liegt, die jährlichen Kosten in der Regel die erzielten Einnahmen übersteigen und die Gegenstände in einem den Verhältnissen entsprechenden Umfang den Zwecken der Forschung oder der Volksbildung nutzbar gemacht sind oder werden,
+
+b) in vollem Umfang, wenn die Voraussetzungen des Buchstabens a erfüllt sind und ferner
+
+aa) der Steuerpflichtige bereit ist, die Gegenstände den geltenden Bestimmungen der Denkmalspflege zu unterstellen,
+
+bb) die Gegenstände sich seit mindestens 20 Jahren im Besitz der Familie befinden oder in ein Verzeichnis national wertvollen Kulturgutes nach § 7 Absatz 1 des Kulturgutschutzgesetzes vom 31. Juli 2016 (BGBl. I S. 1914) in der jeweils geltenden Fassung eingetragen sind.
+
+Die Steuerbefreiung fällt mit Wirkung für die Vergangenheit weg, wenn die Gegenstände innerhalb von zehn Jahren nach dem Erwerb veräußert werden oder die Voraussetzungen für die Steuerbefreiung innerhalb dieses Zeitraums entfallen;
 
 3. Grundbesitz oder Teile von Grundbesitz, der für Zwecke der Volkswohlfahrt der Allgemeinheit ohne gesetzliche Verpflichtung zur Benutzung zugänglich gemacht ist und dessen Erhaltung im öffentlichen Interesse liegt, wenn die jährlichen Kosten in der Regel die erzielten Einnahmen übersteigen. Die Steuerbefreiung fällt mit Wirkung für die Vergangenheit weg, wenn der Grundbesitz oder Teile des Grundbesitzes innerhalb von zehn Jahren nach dem Erwerb veräußert werden oder die Voraussetzungen für die Steuerbefreiung innerhalb dieses Zeitraums entfallen;
 
@@ -234,9 +293,29 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 6. ein Erwerb, der Eltern, Adoptiveltern, Stiefeltern oder Großeltern des Erblassers anfällt, sofern der Erwerb zusammen mit dem übrigen Vermögen des Erwerbers 41 000 Euro nicht übersteigt und der Erwerber infolge körperlicher oder geistiger Gebrechen und unter Berücksichtigung seiner bisherigen Lebensstellung als erwerbsunfähig anzusehen ist oder durch die Führung eines gemeinsamen Hausstands mit erwerbsunfähigen oder in der Ausbildung befindlichen Abkömmlingen an der Ausübung einer Erwerbstätigkeit gehindert ist. Übersteigt der Wert des Erwerbs zusammen mit dem übrigen Vermögen des Erwerbers den Betrag von 41 000 Euro, wird die Steuer nur insoweit erhoben, als sie aus der Hälfte des die Wertgrenze übersteigenden Betrags gedeckt werden kann;
 
-7. Ansprüche nach den folgenden Gesetzen in der jeweils geltenden Fassung: a)Lastenausgleichsgesetz,b)Flüchtlingshilfegesetz in der Fassung der Bekanntmachung vom 15. Mai 1971 (BGBl. I S. 681), zuletzt geändert durch Artikel 6a des Gesetzes vom 21. Juli 2004 (BGBl. I S. 1742),c)Allgemeines Kriegsfolgengesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 653-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 127 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407),d)Gesetz zur Regelung der Verbindlichkeiten nationalsozialistischer Einrichtungen und der Rechtsverhältnisse an deren Vermögen vom 17. März 1965 (BGBl. I S. 79), zuletzt geändert durch Artikel 2 Abs. 17 des Gesetzes vom 12. August 2005 (BGBl. I S. 2354),e)Häftlingshilfegesetz, Strafrechtliches Rehabilitierungsgesetz sowie Bundesvertriebenengesetz,f)Vertriebenenzuwendungsgesetz vom 27. September 1994 (BGBl. I S. 2624, 2635), zuletzt geändert durch Artikel 4 Abs. 43 des Gesetzes vom 22. September 2005 (BGBl. I S. 2809),g)Verwaltungsrechtliches Rehabilitierungsgesetz in der Fassung der Bekanntmachung vom 1. Juli 1997 (BGBl. I S. 1620), zuletzt geändert durch Artikel 2 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118), undh)Berufliches Rehabilitierungsgesetz in der Fassung der Bekanntmachung vom 1. Juli 1997 (BGBl. I S. 1625), zuletzt geändert durch Artikel 3 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118); Lastenausgleichsgesetz, Flüchtlingshilfegesetz in der Fassung der Bekanntmachung vom 15. Mai 1971 (BGBl. I S. 681), zuletzt geändert durch Artikel 6a des Gesetzes vom 21. Juli 2004 (BGBl. I S. 1742), Allgemeines Kriegsfolgengesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 653-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 127 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407), Gesetz zur Regelung der Verbindlichkeiten nationalsozialistischer Einrichtungen und der Rechtsverhältnisse an deren Vermögen vom 17. März 1965 (BGBl. I S. 79), zuletzt geändert durch Artikel 2 Abs. 17 des Gesetzes vom 12. August 2005 (BGBl. I S. 2354), Häftlingshilfegesetz, Strafrechtliches Rehabilitierungsgesetz sowie Bundesvertriebenengesetz, Vertriebenenzuwendungsgesetz vom 27. September 1994 (BGBl. I S. 2624, 2635), zuletzt geändert durch Artikel 4 Abs. 43 des Gesetzes vom 22. September 2005 (BGBl. I S. 2809), Verwaltungsrechtliches Rehabilitierungsgesetz in der Fassung der Bekanntmachung vom 1. Juli 1997 (BGBl. I S. 1620), zuletzt geändert durch Artikel 2 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118), und Berufliches Rehabilitierungsgesetz in der Fassung der Bekanntmachung vom 1. Juli 1997 (BGBl. I S. 1625), zuletzt geändert durch Artikel 3 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118);
+7. Ansprüche nach den folgenden Gesetzen in der jeweils geltenden Fassung:
 
-8. Ansprüche auf Entschädigungsleistungen nach den folgenden Gesetzen in der jeweils geltenden Fassung: a)Bundesentschädigungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 251-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 7 Abs. 4 des Gesetzes vom 26. März 2007 (BGBl. I S. 358), sowieb)Gesetz über Entschädigungen für Opfer des Nationalsozialismus im Beitrittsgebiet vom 22. April 1992 (BGBl. I S. 906); Bundesentschädigungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 251-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 7 Abs. 4 des Gesetzes vom 26. März 2007 (BGBl. I S. 358), sowie Gesetz über Entschädigungen für Opfer des Nationalsozialismus im Beitrittsgebiet vom 22. April 1992 (BGBl. I S. 906);
+a) Lastenausgleichsgesetz,
+
+b) Flüchtlingshilfegesetz in der Fassung der Bekanntmachung vom 15. Mai 1971 (BGBl. I S. 681), zuletzt geändert durch Artikel 6a des Gesetzes vom 21. Juli 2004 (BGBl. I S. 1742),
+
+c) Allgemeines Kriegsfolgengesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 653-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 127 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407),
+
+d) Gesetz zur Regelung der Verbindlichkeiten nationalsozialistischer Einrichtungen und der Rechtsverhältnisse an deren Vermögen vom 17. März 1965 (BGBl. I S. 79), zuletzt geändert durch Artikel 2 Abs. 17 des Gesetzes vom 12. August 2005 (BGBl. I S. 2354),
+
+e) Häftlingshilfegesetz, Strafrechtliches Rehabilitierungsgesetz sowie Bundesvertriebenengesetz,
+
+f) Vertriebenenzuwendungsgesetz vom 27. September 1994 (BGBl. I S. 2624, 2635), zuletzt geändert durch Artikel 4 Abs. 43 des Gesetzes vom 22. September 2005 (BGBl. I S. 2809),
+
+g) Verwaltungsrechtliches Rehabilitierungsgesetz in der Fassung der Bekanntmachung vom 1. Juli 1997 (BGBl. I S. 1620), zuletzt geändert durch Artikel 2 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118), und
+
+h) Berufliches Rehabilitierungsgesetz in der Fassung der Bekanntmachung vom 1. Juli 1997 (BGBl. I S. 1625), zuletzt geändert durch Artikel 3 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118);
+
+8. Ansprüche auf Entschädigungsleistungen nach den folgenden Gesetzen in der jeweils geltenden Fassung:
+
+a) Bundesentschädigungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 251-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 7 Abs. 4 des Gesetzes vom 26. März 2007 (BGBl. I S. 358), sowie
+
+b) Gesetz über Entschädigungen für Opfer des Nationalsozialismus im Beitrittsgebiet vom 22. April 1992 (BGBl. I S. 906);
 
 9. ein steuerpflichtiger Erwerb bis zu 20 000 Euro, der Personen anfällt, die dem Erblasser unentgeltlich oder gegen unzureichendes Entgelt Pflege oder Unterhalt gewährt haben, soweit das Zugewendete als angemessenes Entgelt anzusehen ist;
 
@@ -254,17 +333,41 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 15. Anfälle an den Bund, ein Land oder eine inländische Gemeinde (Gemeindeverband) sowie solche Anfälle, die ausschließlich Zwecken des Bundes, eines Landes oder einer inländischen Gemeinde (Gemeindeverband) dienen;
 
-16. Zuwendungena)an inländische Religionsgesellschaften des öffentlichen Rechts oder an inländische jüdische Kultusgemeinden,b)an inländische Körperschaften, Personenvereinigungen und Vermögensmassen, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken im Sinne der §§ 52 bis 54 der Abgabenordnung dienen. Die Befreiung fällt mit Wirkung für die Vergangenheit weg, wenn die Voraussetzungen für die Anerkennung der Körperschaft, Personenvereinigung oder Vermögensmasse als kirchliche, gemeinnützige oder mildtätige Institution innerhalb von zehn Jahren nach der Zuwendung entfallen und das Vermögen nicht begünstigten Zwecken zugeführt wird,c)an ausländische Religionsgesellschaften, Körperschaften, Personenvereinigungen und Vermögensmassen der in den Buchstaben a und b bezeichneten Art, die nach § 5 Absatz 1 Nummer 9 in Verbindung mit Absatz 2 Nummer 2 zweiter Halbsatz des Körperschaftsteuergesetzes steuerbefreit wären, wenn sie inländische Einkünfte erzielen würden, und wenn die Staaten, in den die Zuwendungsempfänger belegen sind, auf Grund völkervertraglicher Abkommen oder Übereinkommen verpflichtet sind, der Bundesrepublik Deutschland aa)entsprechend dem OECD-Standard für Transparenz und effektiven Informationsaustausch auf Ersuchen im Sinne des § 4 Absatz 2 Nummer 2 in Verbindung mit Absatz 4 Satz 1 des Steueroasen-Abwehrgesetzes in Bezug auf die Erbschaftsteuer Amtshilfe zu leisten sowiebb)Amtshilfe bei der Beitreibung gemäß einem dem Artikel 27 des OECD-Musterabkommens 2017 zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen entsprechenden Artikel in einem Abkommen zur Vermeidung der Doppelbesteuerung in Bezug auf die Erbschaftsteuer zu leisten.Das Bundesministerium der Finanzen veröffentlicht im Bundessteuerblatt Teil I eine Liste der Drittstaaten, die die Voraussetzungen nach Satz 1 zweiter Halbsatz erfüllen. Werden die steuerbegünstigten Zwecke des Zuwendungsempfängers im Sinne des Satzes 1 nur im Ausland verwirklicht, ist für die Steuerbefreiung Voraussetzung, dass natürliche Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes haben, gefördert werden oder dass die Tätigkeit dieses Zuwendungsempfängers neben der Verwirklichung der steuerbegünstigten Zwecke auch zum Ansehen der Bundesrepublik Deutschland beitragen kann. Buchstabe b Satz 2 gilt entsprechend; an inländische Religionsgesellschaften des öffentlichen Rechts oder an inländische jüdische Kultusgemeinden, an inländische Körperschaften, Personenvereinigungen und Vermögensmassen, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken im Sinne der §§ 52 bis 54 der Abgabenordnung dienen. Die Befreiung fällt mit Wirkung für die Vergangenheit weg, wenn die Voraussetzungen für die Anerkennung der Körperschaft, Personenvereinigung oder Vermögensmasse als kirchliche, gemeinnützige oder mildtätige Institution innerhalb von zehn Jahren nach der Zuwendung entfallen und das Vermögen nicht begünstigten Zwecken zugeführt wird, an ausländische Religionsgesellschaften, Körperschaften, Personenvereinigungen und Vermögensmassen der in den Buchstaben a und b bezeichneten Art, die nach § 5 Absatz 1 Nummer 9 in Verbindung mit Absatz 2 Nummer 2 zweiter Halbsatz des Körperschaftsteuergesetzes steuerbefreit wären, wenn sie inländische Einkünfte erzielen würden, und wenn die Staaten, in den die Zuwendungsempfänger belegen sind, auf Grund völkervertraglicher Abkommen oder Übereinkommen verpflichtet sind, der Bundesrepublik Deutschland aa)entsprechend dem OECD-Standard für Transparenz und effektiven Informationsaustausch auf Ersuchen im Sinne des § 4 Absatz 2 Nummer 2 in Verbindung mit Absatz 4 Satz 1 des Steueroasen-Abwehrgesetzes in Bezug auf die Erbschaftsteuer Amtshilfe zu leisten sowiebb)Amtshilfe bei der Beitreibung gemäß einem dem Artikel 27 des OECD-Musterabkommens 2017 zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen entsprechenden Artikel in einem Abkommen zur Vermeidung der Doppelbesteuerung in Bezug auf die Erbschaftsteuer zu leisten.Das Bundesministerium der Finanzen veröffentlicht im Bundessteuerblatt Teil I eine Liste der Drittstaaten, die die Voraussetzungen nach Satz 1 zweiter Halbsatz erfüllen. Werden die steuerbegünstigten Zwecke des Zuwendungsempfängers im Sinne des Satzes 1 nur im Ausland verwirklicht, ist für die Steuerbefreiung Voraussetzung, dass natürliche Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes haben, gefördert werden oder dass die Tätigkeit dieses Zuwendungsempfängers neben der Verwirklichung der steuerbegünstigten Zwecke auch zum Ansehen der Bundesrepublik Deutschland beitragen kann. Buchstabe b Satz 2 gilt entsprechend; entsprechend dem OECD-Standard für Transparenz und effektiven Informationsaustausch auf Ersuchen im Sinne des § 4 Absatz 2 Nummer 2 in Verbindung mit Absatz 4 Satz 1 des Steueroasen-Abwehrgesetzes in Bezug auf die Erbschaftsteuer Amtshilfe zu leisten sowie Amtshilfe bei der Beitreibung gemäß einem dem Artikel 27 des OECD-Musterabkommens 2017 zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen entsprechenden Artikel in einem Abkommen zur Vermeidung der Doppelbesteuerung in Bezug auf die Erbschaftsteuer zu leisten.
+16. Zuwendungen
+
+a) an inländische Religionsgesellschaften des öffentlichen Rechts oder an inländische jüdische Kultusgemeinden,
+
+b) an inländische Körperschaften, Personenvereinigungen und Vermögensmassen, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken im Sinne der §§ 52 bis 54 der Abgabenordnung dienen. Die Befreiung fällt mit Wirkung für die Vergangenheit weg, wenn die Voraussetzungen für die Anerkennung der Körperschaft, Personenvereinigung oder Vermögensmasse als kirchliche, gemeinnützige oder mildtätige Institution innerhalb von zehn Jahren nach der Zuwendung entfallen und das Vermögen nicht begünstigten Zwecken zugeführt wird,
+
+c) an ausländische Religionsgesellschaften, Körperschaften, Personenvereinigungen und Vermögensmassen der in den Buchstaben a und b bezeichneten Art, die nach § 5 Absatz 1 Nummer 9 in Verbindung mit Absatz 2 Nummer 2 zweiter Halbsatz des Körperschaftsteuergesetzes steuerbefreit wären, wenn sie inländische Einkünfte erzielen würden, und wenn die Staaten, in den die Zuwendungsempfänger belegen sind, auf Grund völkervertraglicher Abkommen oder Übereinkommen verpflichtet sind, der Bundesrepublik Deutschland
+
+aa) entsprechend dem OECD-Standard für Transparenz und effektiven Informationsaustausch auf Ersuchen im Sinne des § 4 Absatz 2 Nummer 2 in Verbindung mit Absatz 4 Satz 1 des Steueroasen-Abwehrgesetzes in Bezug auf die Erbschaftsteuer Amtshilfe zu leisten sowie
+
+bb) Amtshilfe bei der Beitreibung gemäß einem dem Artikel 27 des OECD-Musterabkommens 2017 zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen entsprechenden Artikel in einem Abkommen zur Vermeidung der Doppelbesteuerung in Bezug auf die Erbschaftsteuer zu leisten.
+
+Das Bundesministerium der Finanzen veröffentlicht im Bundessteuerblatt Teil I eine Liste der Drittstaaten, die die Voraussetzungen nach Satz 1 zweiter Halbsatz erfüllen. Werden die steuerbegünstigten Zwecke des Zuwendungsempfängers im Sinne des Satzes 1 nur im Ausland verwirklicht, ist für die Steuerbefreiung Voraussetzung, dass natürliche Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes haben, gefördert werden oder dass die Tätigkeit dieses Zuwendungsempfängers neben der Verwirklichung der steuerbegünstigten Zwecke auch zum Ansehen der Bundesrepublik Deutschland beitragen kann. Buchstabe b Satz 2 gilt entsprechend;
 
 17. Zuwendungen, die ausschließlich kirchlichen, gemeinnützigen oder mildtätigen Zwecken gewidmet sind, sofern die Verwendung zu dem bestimmten Zweck gesichert ist;
 
-18. Zuwendungen an a)politische Parteien im Sinne des § 2 des Parteiengesetzes, sofern die jeweilige Partei nicht gemäß § 18 Absatz 7 des Parteiengesetzes von der staatlichen Teilfinanzierung ausgeschlossen ist,b)Vereine ohne Parteicharakter, wenn aa)der Zweck des Vereins ausschließlich darauf gerichtet ist, durch Teilnahme mit eigenen Wahlvorschlägen an Wahlen auf Bundes-, Landes- oder Kommunalebene bei der politischen Willensbildung mitzuwirken, undbb)der Verein auf Bundes-, Landes- oder Kommunalebene bei der jeweils letzten Wahl wenigstens ein Mandat errungen oder der zuständigen Wahlbehörde oder dem zuständigen Wahlorgan angezeigt hat, dass er mit eigenen Wahlvorschlägen auf Bundes-, Landes- oder Kommunalebene an der jeweils nächsten Wahl teilnehmen will.Die Steuerbefreiung fällt mit Wirkung für die Vergangenheit weg, wenn der Verein an der jeweils nächsten Wahl nach der Zuwendung nicht teilnimmt, es sei denn, dass der Verein sich ernsthaft um eine Teilnahme bemüht hat; politische Parteien im Sinne des § 2 des Parteiengesetzes, sofern die jeweilige Partei nicht gemäß § 18 Absatz 7 des Parteiengesetzes von der staatlichen Teilfinanzierung ausgeschlossen ist, Vereine ohne Parteicharakter, wenn aa)der Zweck des Vereins ausschließlich darauf gerichtet ist, durch Teilnahme mit eigenen Wahlvorschlägen an Wahlen auf Bundes-, Landes- oder Kommunalebene bei der politischen Willensbildung mitzuwirken, undbb)der Verein auf Bundes-, Landes- oder Kommunalebene bei der jeweils letzten Wahl wenigstens ein Mandat errungen oder der zuständigen Wahlbehörde oder dem zuständigen Wahlorgan angezeigt hat, dass er mit eigenen Wahlvorschlägen auf Bundes-, Landes- oder Kommunalebene an der jeweils nächsten Wahl teilnehmen will.Die Steuerbefreiung fällt mit Wirkung für die Vergangenheit weg, wenn der Verein an der jeweils nächsten Wahl nach der Zuwendung nicht teilnimmt, es sei denn, dass der Verein sich ernsthaft um eine Teilnahme bemüht hat; der Zweck des Vereins ausschließlich darauf gerichtet ist, durch Teilnahme mit eigenen Wahlvorschlägen an Wahlen auf Bundes-, Landes- oder Kommunalebene bei der politischen Willensbildung mitzuwirken, und der Verein auf Bundes-, Landes- oder Kommunalebene bei der jeweils letzten Wahl wenigstens ein Mandat errungen oder der zuständigen Wahlbehörde oder dem zuständigen Wahlorgan angezeigt hat, dass er mit eigenen Wahlvorschlägen auf Bundes-, Landes- oder Kommunalebene an der jeweils nächsten Wahl teilnehmen will.
+18. Zuwendungen an
+
+a) politische Parteien im Sinne des § 2 des Parteiengesetzes, sofern die jeweilige Partei nicht gemäß § 18 Absatz 7 des Parteiengesetzes von der staatlichen Teilfinanzierung ausgeschlossen ist,
+
+b) Vereine ohne Parteicharakter, wenn
+
+aa) der Zweck des Vereins ausschließlich darauf gerichtet ist, durch Teilnahme mit eigenen Wahlvorschlägen an Wahlen auf Bundes-, Landes- oder Kommunalebene bei der politischen Willensbildung mitzuwirken, und
+
+bb) der Verein auf Bundes-, Landes- oder Kommunalebene bei der jeweils letzten Wahl wenigstens ein Mandat errungen oder der zuständigen Wahlbehörde oder dem zuständigen Wahlorgan angezeigt hat, dass er mit eigenen Wahlvorschlägen auf Bundes-, Landes- oder Kommunalebene an der jeweils nächsten Wahl teilnehmen will.
+
+Die Steuerbefreiung fällt mit Wirkung für die Vergangenheit weg, wenn der Verein an der jeweils nächsten Wahl nach der Zuwendung nicht teilnimmt, es sei denn, dass der Verein sich ernsthaft um eine Teilnahme bemüht hat;
 
 19. Leistungen von Religionsgemeinschaften, juristischen Personen des öffentlichen Rechts, Körperschaften, Personenvereinigungen oder Vermögensmassen an Personen in Ansehung der Beeinträchtigung ihrer körperlichen oder seelischen Unversehrtheit, insbesondere aufgrund sexuellen Missbrauchs, durch Handlungen von Personen, die für die Religionsgemeinschaft, juristische Person des öffentlichen Rechts, Körperschaft, Personenvereinigung oder Vermögensmasse oder für eine ihr über-, neben- oder nachgeordnete Einrichtung tätig sind oder waren, wenn die Leistungen in einem geordneten Verfahren gewährt werden, das allen betroffenen Personen offensteht. § 30 Absatz 1 und 2 sind mit der Maßgabe anzuwenden, dass eine Anzeigepflicht ausschließlich für den Leistenden besteht. Die Anzeige ist mit einer Bestätigung des Leistenden über das Vorliegen der Voraussetzungen nach Satz 1 zu verbinden.
 
 (2) Angemessen im Sinne des Absatzes 1 Nr. 5 und 12 ist eine Zuwendung, die den Vermögensverhältnissen und der Lebensstellung des Bedachten entspricht. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 
 (3) Jede Befreiungsvorschrift ist für sich anzuwenden. In den Fällen des Absatzes 1 Nr. 2 und 3 kann der Erwerber der Finanzbehörde bis zur Unanfechtbarkeit der Steuerfestsetzung erklären, daß er auf die Steuerbefreiung verzichtet.
+
+Amtlicher Hinweis: Dieses Dokument ist im Internet abrufbar unter www.bzst.de/DE/Behoerden/InternationaleAmtshilfe/AmtshilfeBeitreibungZustellung/amtshilfe_beitreibung_zustellung_node.html
 
 > (+++ § 13: Zur Anwendung vgl. § 37 +++)
 
@@ -279,6 +382,26 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 1. die Ausgangslohnsumme 0 Euro beträgt oder
 
 2. der Betrieb unter Einbeziehung der in den Sätzen 11 bis 13 genannten Beteiligungen und Gesellschaften sowie der nach Maßgabe dieser Bestimmung anteilig einzubeziehenden Beschäftigten nicht mehr als fünf Beschäftigte hat.
+
+An die Stelle der Mindestlohnsumme von 400 Prozent tritt bei
+
+1. mehr als fünf, aber nicht mehr als zehn Beschäftigten eine Mindestlohnsumme von 250 Prozent,
+
+2. mehr als zehn, aber nicht mehr als 15 Beschäftigten eine Mindestlohnsumme von 300 Prozent.
+
+Unterschreitet die Summe der maßgebenden jährlichen Lohnsummen die Mindestlohnsumme, vermindert sich der nach Absatz 1 zu gewährende Verschonungsabschlag mit Wirkung für die Vergangenheit in demselben prozentualen Umfang, wie die Mindestlohnsumme unterschritten wird. Die Lohnsumme umfasst alle Vergütungen (Löhne und Gehälter und andere Bezüge und Vorteile), die im maßgebenden Wirtschaftsjahr an die auf den Lohn- und Gehaltslisten erfassten Beschäftigten gezahlt werden. Außer Ansatz bleiben Vergütungen an solche Beschäftigte,
+
+1. die sich im Mutterschutz im Sinne des Mutterschutzgesetzes in der Fassung der Bekanntmachung vom 20. Juni 2002 (BGBl. I S. 2318), das zuletzt durch Artikel 6 des Gesetzes vom 23. Oktober 2012 (BGBl. I S. 2246) geändert worden ist, befinden oder
+
+2. die sich in einem Ausbildungsverhältnis befinden oder
+
+3. die Krankengeld im Sinne des § 44 des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 3 des Gesetzes vom 30. Mai 2016 (BGBl. I S. 1254) geändert worden ist, beziehen oder
+
+4. die Elterngeld im Sinne des Bundeselterngeld- und Elternzeitgesetzes in der Fassung der Bekanntmachung vom 27. Januar 2015 (BGBl. I S. 33) beziehen oder
+
+5. die nicht ausschließlich oder überwiegend in dem Betrieb tätig sind (Saisonarbeiter);
+
+diese im Zeitpunkt der Entstehung der Steuer (§ 9) einem Betrieb zuzurechnenden Beschäftigten bleiben bei der Anzahl der Beschäftigten des Betriebs im Sinne der Sätze 3 und 4 unberücksichtigt. Zu den Vergütungen zählen alle Geld- oder Sachleistungen für die von den Beschäftigten erbrachte Arbeit, unabhängig davon, wie diese Leistungen bezeichnet werden und ob es sich um regelmäßige oder unregelmäßige Zahlungen handelt. Zu den Löhnen und Gehältern gehören alle von den Beschäftigten zu entrichtenden Sozialbeiträge, Einkommensteuern und Zuschlagsteuern auch dann, wenn sie vom Arbeitgeber einbehalten und von ihm im Namen des Beschäftigten direkt an den Sozialversicherungsträger und die Steuerbehörde abgeführt werden. Zu den Löhnen und Gehältern zählen alle von den Beschäftigten empfangenen Sondervergütungen, Prämien, Gratifikationen, Abfindungen, Zuschüsse zu Lebenshaltungskosten, Familienzulagen, Provisionen, Teilnehmergebühren und vergleichbare Vergütungen. Gehören zum Betriebsvermögen des Betriebs, bei Beteiligungen an einer Personengesellschaft und Anteilen an einer Kapitalgesellschaft des Betriebs der jeweiligen Gesellschaft, unmittelbar oder mittelbar Beteiligungen an Personengesellschaften, die ihren Sitz oder ihre Geschäftsleitung im Inland, in einem Mitgliedstaat der Europäischen Union oder in einem Staat des Europäischen Wirtschaftsraums haben, sind die Lohnsummen und die Anzahl der Beschäftigten dieser Gesellschaften einzubeziehen zu dem Anteil, zu dem die unmittelbare oder mittelbare Beteiligung besteht. Satz 11 gilt für Anteile an Kapitalgesellschaften entsprechend, wenn die unmittelbare oder mittelbare Beteiligung mehr als 25 Prozent beträgt. Im Fall einer Betriebsaufspaltung sind die Lohnsummen und die Anzahl der Beschäftigten der Besitzgesellschaft und der Betriebsgesellschaft zusammenzuzählen.
 
 (4) Das für die Bewertung der wirtschaftlichen Einheit örtlich zuständige Finanzamt im Sinne des § 152 Nummer 1 bis 3 des Bewertungsgesetzes stellt die Ausgangslohnsumme, die Anzahl der Beschäftigten und die Summe der maßgebenden jährlichen Lohnsummen gesondert fest, wenn diese Angaben für die Erbschaftsteuer oder eine andere Feststellung im Sinne dieser Vorschrift von Bedeutung sind. Bei Anteilen an Kapitalgesellschaften, die nach § 11 Absatz 1 des Bewertungsgesetzes zu bewerten sind, trifft die Feststellungen des Satzes 1 das örtlich zuständige Finanzamt entsprechend § 152 Nummer 3 des Bewertungsgesetzes. Die Entscheidung über die Bedeutung trifft das Finanzamt, das für die Festsetzung der Erbschaftsteuer oder die Feststellung nach § 151 Absatz 1 Satz 1 Nummer 1 bis 3 des Bewertungsgesetzes zuständig ist. § 151 Absatz 3 und die §§ 152 bis 156 des Bewertungsgesetzes sind auf die Sätze 1 bis 3 entsprechend anzuwenden.
 
@@ -296,6 +419,8 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 5. im Fall des § 13b Absatz 1 Nummer 3 Satz 2 die Verfügungsbeschränkung oder die Stimmrechtsbündelung aufgehoben wird.
 
+Der rückwirkende Wegfall des Verschonungsabschlags beschränkt sich in den Fällen des Satzes 1 Nummer 1, 2, 4 und 5 auf den Teil, der dem Verhältnis der im Zeitpunkt der schädlichen Verfügung verbleibenden Behaltensfrist einschließlich des Jahres, in dem die Verfügung erfolgt, zur gesamten Behaltensfrist entspricht. In den Fällen des Satzes 1 Nummer 1, 2 und 4 ist von einer rückwirkenden Besteuerung abzusehen, wenn der Veräußerungserlös innerhalb der jeweils nach § 13b Absatz 1 begünstigungsfähigen Vermögensart verbleibt. Hiervon ist auszugehen, wenn der Veräußerungserlös innerhalb von sechs Monaten in entsprechendes Vermögen investiert wird, das zum begünstigten Vermögen im Sinne des § 13b Absatz 2 gehört.
+
 (7) Der Erwerber ist verpflichtet, dem für die Erbschaftsteuer zuständigen Finanzamt innerhalb einer Frist von sechs Monaten nach Ablauf der Lohnsummenfrist das Unterschreiten der Mindestlohnsumme (Absatz 3 Satz 1) anzuzeigen. In den Fällen des Absatzes 6 ist der Erwerber verpflichtet, dem für die Erbschaftsteuer zuständigen Finanzamt den entsprechenden Sachverhalt innerhalb einer Frist von einem Monat, nachdem der jeweilige Tatbestand verwirklicht wurde, anzuzeigen. Die Festsetzungsfrist für die Steuer endet nicht vor dem Ablauf des vierten Jahres, nachdem das für die Erbschaftsteuer zuständige Finanzamt von dem Unterschreiten der Mindestlohnsumme (Absatz 3 Satz 1) oder dem Verstoß gegen die Behaltensregelungen (Absatz 6) Kenntnis erlangt. Die Anzeige ist eine Steuererklärung im Sinne der Abgabenordnung. Sie ist schriftlich abzugeben. Die Anzeige hat auch dann zu erfolgen, wenn der Vorgang zu keiner Besteuerung führt.
 
 (8) Soweit nicht inländisches Vermögen zum begünstigten Vermögen im Sinne des § 13b Absatz 2 gehört, hat der Steuerpflichtige nachzuweisen, dass die Voraussetzungen für eine Steuerbefreiung im Zeitpunkt der Entstehung der Steuer (§ 9) und während der gesamten in den Absätzen 3 und 6 genannten Zeiträume bestehen.
@@ -307,6 +432,12 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 2. die Verfügung über die Beteiligung an der Personengesellschaft oder den Anteil an der Kapitalgesellschaft auf Mitgesellschafter, auf Angehörige im Sinne des § 15 der Abgabenordnung oder auf eine Familienstiftung (§ 1 Absatz 1 Nummer 4) beschränken und
 
 3. für den Fall des Ausscheidens aus der Gesellschaft eine Abfindung vorsehen, die unter dem gemeinen Wert der Beteiligung an der Personengesellschaft oder des Anteils an der Kapitalgesellschaft liegt,
+
+und die Bestimmungen den tatsächlichen Verhältnissen entsprechen. Gelten die in Satz 1 genannten Bestimmungen nur für einen Teil des begünstigten Vermögens im Sinne des § 13b Absatz 2, ist der Abschlag nur für diesen Teil des begünstigten Vermögens zu gewähren. Die Höhe des Abschlags entspricht der im Gesellschaftsvertrag oder in der Satzung vorgesehenen prozentualen Minderung der Abfindung gegenüber dem gemeinen Wert (Satz 1 Nummer 3) und darf 30 Prozent nicht übersteigen. Die Voraussetzungen des Satzes 1 müssen zwei Jahre vor dem Zeitpunkt der Entstehung der Steuer (§ 9) vorliegen. Die Steuerbefreiung entfällt mit Wirkung für die Vergangenheit, wenn die Voraussetzungen des Satzes 1 nicht über einen Zeitraum von 20 Jahren nach dem Zeitpunkt der Entstehung der Steuer (§ 9) eingehalten werden; die §§ 13c und 28a bleiben unberührt. In den Fällen des Satzes 1
+
+1. ist der Erwerber verpflichtet, dem für die Erbschaftsteuer zuständigen Finanzamt die Änderungen der genannten Bestimmungen oder der tatsächlichen Verhältnisse innerhalb einer Frist von einem Monat anzuzeigen,
+
+2. endet die Festsetzungsfrist für die Steuer nicht vor dem Ablauf des vierten Jahres, nachdem das für die Erbschaftsteuer zuständige Finanzamt von der Änderung einer der in Satz 1 genannten Bestimmungen oder der tatsächlichen Verhältnisse Kenntnis erlangt.
 
 (9a) Das für die Bewertung der wirtschaftlichen Einheit örtlich zuständige Finanzamt im Sinne des § 152 Nummer 2 und 3 des Bewertungsgesetzes stellt das Vorliegen der Voraussetzungen für den Abschlag nach Absatz 9 und dessen Höhe auf den Zeitpunkt der Entstehung der Steuer (§ 9) gesondert fest, wenn diese Angaben für die Erbschaftsteuer von Bedeutung sind. Die Entscheidung über die Bedeutung trifft das Finanzamt, das für die Festsetzung der Erbschaftsteuer zuständig ist. § 151 Absatz 3 und die §§ 152 bis 156 des Bewertungsgesetzes sind auf die Sätze 1 und 2 entsprechend anzuwenden.
 
@@ -323,6 +454,8 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 5. in Absatz 3 Satz 4 Nummer 2 tritt an die Stelle der Mindestlohnsumme von 300 Prozent eine Mindestlohnsumme von 565 Prozent;
 
 6. in Absatz 6 tritt an die Stelle der Behaltensfrist von fünf Jahren eine Behaltensfrist von sieben Jahren.
+
+Voraussetzung für die Gewährung der Steuerbefreiung nach Satz 1 ist, dass das begünstigungsfähige Vermögen nach § 13b Absatz 1 nicht zu mehr als 20 Prozent aus Verwaltungsvermögen nach § 13b Absatz 3 und 4 besteht. Der Anteil des Verwaltungsvermögens am gemeinen Wert des Betriebs bestimmt sich nach dem Verhältnis der Summe der gemeinen Werte der Einzelwirtschaftsgüter des Verwaltungsvermögens nach § 13b Absatz 3 und 4 zum gemeinen Wert des Betriebs.
 
 (11) Die Absätze 1 bis 10 gelten in den Fällen des § 1 Absatz 1 Nummer 4 entsprechend.
 
@@ -344,7 +477,25 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 (4) Zum Verwaltungsvermögen gehören
 
-1. Dritten zur Nutzung überlassene Grundstücke, Grundstücksteile, grundstücksgleiche Rechte und Bauten. Eine Nutzungsüberlassung an Dritte ist nicht anzunehmen, wenn a)der Erblasser oder Schenker sowohl im überlassenden Betrieb als auch im nutzenden Betrieb allein oder zusammen mit anderen Gesellschaftern einen einheitlichen geschäftlichen Betätigungswillen durchsetzen konnte oder als Gesellschafter einer Gesellschaft im Sinne des § 15 Absatz 1 Satz 1 Nummer 2 und Absatz 3 oder § 18 Absatz 4 des Einkommensteuergesetzes den Vermögensgegenstand der Gesellschaft zur Nutzung überlassen hatte, und diese Rechtsstellung auf den Erwerber übergegangen ist, soweit keine Nutzungsüberlassung an einen weiteren Dritten erfolgt;b)die Nutzungsüberlassung im Rahmen der Verpachtung eines ganzen Betriebs erfolgt, welche beim Verpächter zu Einkünften nach § 2 Absatz 1 Satz 1 Nummer 2 und 3 des Einkommensteuergesetzes führt und aa)der Verpächter des Betriebs im Zusammenhang mit einer unbefristeten Verpachtung den Pächter durch eine letztwillige Verfügung oder eine rechtsgeschäftliche Verfügung als Erben eingesetzt hat oderbb)die Verpachtung an einen Dritten erfolgt, weil der Beschenkte im Zeitpunkt der Entstehung der Steuer (§ 9) den Betrieb noch nicht führen kann, und die Verpachtung auf höchstens zehn Jahre befristet ist; hat der Beschenkte das 18. Lebensjahr noch nicht vollendet, beginnt die Frist mit der Vollendung des 18. Lebensjahres.Dies gilt nicht für verpachtete Betriebe, soweit sie vor ihrer Verpachtung die Voraussetzungen als begünstigtes Vermögen nach Absatz 2 nicht erfüllt haben und für verpachtete Betriebe, deren Hauptzweck in der Überlassung von Grundstücken, Grundstücksteilen, grundstücksgleichen Rechten und Bauten an Dritte zur Nutzung besteht, die nicht unter Buchstabe d fallen;c)sowohl der überlassende Betrieb als auch der nutzende Betrieb zu einem Konzern im Sinne des § 4h des Einkommensteuergesetzes gehören, soweit keine Nutzungsüberlassung an einen weiteren Dritten erfolgt;d)die überlassenen Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten zum Betriebsvermögen, zum Betriebsvermögen im Sinne des § 97 Absatz 1a Nummer 1 des Bewertungsgesetzes einer Personengesellschaft oder zum Vermögen einer Kapitalgesellschaft gehören und der Hauptzweck des Betriebs in der Vermietung von Wohnungen im Sinne des § 181 Absatz 9 des Bewertungsgesetzes besteht, dessen Erfüllung einen wirtschaftlichen Geschäftsbetrieb (§ 14 der Abgabenordnung) erfordert;e)die Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten vorrangig überlassen werden, um im Rahmen von Lieferungsverträgen dem Absatz von eigenen Erzeugnissen und Produkten zu dienen;f)die Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten an Dritte zur land- und forstwirtschaftlichen Nutzung überlassen werden; der Erblasser oder Schenker sowohl im überlassenden Betrieb als auch im nutzenden Betrieb allein oder zusammen mit anderen Gesellschaftern einen einheitlichen geschäftlichen Betätigungswillen durchsetzen konnte oder als Gesellschafter einer Gesellschaft im Sinne des § 15 Absatz 1 Satz 1 Nummer 2 und Absatz 3 oder § 18 Absatz 4 des Einkommensteuergesetzes den Vermögensgegenstand der Gesellschaft zur Nutzung überlassen hatte, und diese Rechtsstellung auf den Erwerber übergegangen ist, soweit keine Nutzungsüberlassung an einen weiteren Dritten erfolgt; die Nutzungsüberlassung im Rahmen der Verpachtung eines ganzen Betriebs erfolgt, welche beim Verpächter zu Einkünften nach § 2 Absatz 1 Satz 1 Nummer 2 und 3 des Einkommensteuergesetzes führt und aa)der Verpächter des Betriebs im Zusammenhang mit einer unbefristeten Verpachtung den Pächter durch eine letztwillige Verfügung oder eine rechtsgeschäftliche Verfügung als Erben eingesetzt hat oderbb)die Verpachtung an einen Dritten erfolgt, weil der Beschenkte im Zeitpunkt der Entstehung der Steuer (§ 9) den Betrieb noch nicht führen kann, und die Verpachtung auf höchstens zehn Jahre befristet ist; hat der Beschenkte das 18. Lebensjahr noch nicht vollendet, beginnt die Frist mit der Vollendung des 18. Lebensjahres.Dies gilt nicht für verpachtete Betriebe, soweit sie vor ihrer Verpachtung die Voraussetzungen als begünstigtes Vermögen nach Absatz 2 nicht erfüllt haben und für verpachtete Betriebe, deren Hauptzweck in der Überlassung von Grundstücken, Grundstücksteilen, grundstücksgleichen Rechten und Bauten an Dritte zur Nutzung besteht, die nicht unter Buchstabe d fallen; der Verpächter des Betriebs im Zusammenhang mit einer unbefristeten Verpachtung den Pächter durch eine letztwillige Verfügung oder eine rechtsgeschäftliche Verfügung als Erben eingesetzt hat oder die Verpachtung an einen Dritten erfolgt, weil der Beschenkte im Zeitpunkt der Entstehung der Steuer (§ 9) den Betrieb noch nicht führen kann, und die Verpachtung auf höchstens zehn Jahre befristet ist; hat der Beschenkte das 18. Lebensjahr noch nicht vollendet, beginnt die Frist mit der Vollendung des 18. Lebensjahres. sowohl der überlassende Betrieb als auch der nutzende Betrieb zu einem Konzern im Sinne des § 4h des Einkommensteuergesetzes gehören, soweit keine Nutzungsüberlassung an einen weiteren Dritten erfolgt; die überlassenen Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten zum Betriebsvermögen, zum Betriebsvermögen im Sinne des § 97 Absatz 1a Nummer 1 des Bewertungsgesetzes einer Personengesellschaft oder zum Vermögen einer Kapitalgesellschaft gehören und der Hauptzweck des Betriebs in der Vermietung von Wohnungen im Sinne des § 181 Absatz 9 des Bewertungsgesetzes besteht, dessen Erfüllung einen wirtschaftlichen Geschäftsbetrieb (§ 14 der Abgabenordnung) erfordert; die Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten vorrangig überlassen werden, um im Rahmen von Lieferungsverträgen dem Absatz von eigenen Erzeugnissen und Produkten zu dienen; die Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten an Dritte zur land- und forstwirtschaftlichen Nutzung überlassen werden;
+1. Dritten zur Nutzung überlassene Grundstücke, Grundstücksteile, grundstücksgleiche Rechte und Bauten. Eine Nutzungsüberlassung an Dritte ist nicht anzunehmen, wenn
+
+a) der Erblasser oder Schenker sowohl im überlassenden Betrieb als auch im nutzenden Betrieb allein oder zusammen mit anderen Gesellschaftern einen einheitlichen geschäftlichen Betätigungswillen durchsetzen konnte oder als Gesellschafter einer Gesellschaft im Sinne des § 15 Absatz 1 Satz 1 Nummer 2 und Absatz 3 oder § 18 Absatz 4 des Einkommensteuergesetzes den Vermögensgegenstand der Gesellschaft zur Nutzung überlassen hatte, und diese Rechtsstellung auf den Erwerber übergegangen ist, soweit keine Nutzungsüberlassung an einen weiteren Dritten erfolgt;
+
+b) die Nutzungsüberlassung im Rahmen der Verpachtung eines ganzen Betriebs erfolgt, welche beim Verpächter zu Einkünften nach § 2 Absatz 1 Satz 1 Nummer 2 und 3 des Einkommensteuergesetzes führt und
+
+aa) der Verpächter des Betriebs im Zusammenhang mit einer unbefristeten Verpachtung den Pächter durch eine letztwillige Verfügung oder eine rechtsgeschäftliche Verfügung als Erben eingesetzt hat oder
+
+bb) die Verpachtung an einen Dritten erfolgt, weil der Beschenkte im Zeitpunkt der Entstehung der Steuer (§ 9) den Betrieb noch nicht führen kann, und die Verpachtung auf höchstens zehn Jahre befristet ist; hat der Beschenkte das 18. Lebensjahr noch nicht vollendet, beginnt die Frist mit der Vollendung des 18. Lebensjahres.
+
+Dies gilt nicht für verpachtete Betriebe, soweit sie vor ihrer Verpachtung die Voraussetzungen als begünstigtes Vermögen nach Absatz 2 nicht erfüllt haben und für verpachtete Betriebe, deren Hauptzweck in der Überlassung von Grundstücken, Grundstücksteilen, grundstücksgleichen Rechten und Bauten an Dritte zur Nutzung besteht, die nicht unter Buchstabe d fallen;
+
+c) sowohl der überlassende Betrieb als auch der nutzende Betrieb zu einem Konzern im Sinne des § 4h des Einkommensteuergesetzes gehören, soweit keine Nutzungsüberlassung an einen weiteren Dritten erfolgt;
+
+d) die überlassenen Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten zum Betriebsvermögen, zum Betriebsvermögen im Sinne des § 97 Absatz 1a Nummer 1 des Bewertungsgesetzes einer Personengesellschaft oder zum Vermögen einer Kapitalgesellschaft gehören und der Hauptzweck des Betriebs in der Vermietung von Wohnungen im Sinne des § 181 Absatz 9 des Bewertungsgesetzes besteht, dessen Erfüllung einen wirtschaftlichen Geschäftsbetrieb (§ 14 der Abgabenordnung) erfordert;
+
+e) die Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten vorrangig überlassen werden, um im Rahmen von Lieferungsverträgen dem Absatz von eigenen Erzeugnissen und Produkten zu dienen;
+
+f) die Grundstücke, Grundstücksteile, grundstücksgleichen Rechte und Bauten an Dritte zur land- und forstwirtschaftlichen Nutzung überlassen werden;
 
 2. Anteile an Kapitalgesellschaften, wenn die unmittelbare Beteiligung am Nennkapital dieser Gesellschaften 25 Prozent oder weniger beträgt und sie nicht dem Hauptzweck des Gewerbebetriebs eines Kreditinstitutes oder eines Finanzdienstleistungsinstitutes im Sinne des § 1 Absatz 1 und 1a des Kreditwesengesetzes in der Fassung der Bekanntmachung vom 9. September 1998 (BGBl. I S. 2776), das zuletzt durch Artikel 14 des Gesetzes vom 10. Mai 2016 (BGBl. I S. 1142) geändert worden ist, eines Wertpapierinstituts im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes oder eines Versicherungsunternehmens, das der Aufsicht nach § 1 Absatz 1 Nummer 1 des Versicherungsaufsichtsgesetzes in der Fassung der Bekanntmachung vom 1. April 2015 (BGBl. I S. 434), das zuletzt durch Artikel 13 des Gesetzes vom 10. Mai 2016 (BGBl. I S. 1142) geändert worden ist, unterliegt, zuzurechnen sind. Ob diese Grenze unterschritten wird, ist nach der Summe der dem Betrieb unmittelbar zuzurechnenden Anteile und der Anteile weiterer Gesellschafter zu bestimmen, wenn die Gesellschafter untereinander verpflichtet sind, über die Anteile nur einheitlich zu verfügen oder sie ausschließlich auf andere derselben Verpflichtung unterliegende Anteilseigner zu übertragen und das Stimmrecht gegenüber nichtgebundenen Gesellschaftern nur einheitlich auszuüben;
 
@@ -410,7 +561,7 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 ### § 15 — Steuerklassen
 
-(1) Nach dem persönlichen Verhältnis des Erwerbers zum Erblasser oder Schenker werden die folgenden drei Steuerklassen unterschieden:
+(1) Nach dem persönlichen Verhältnis des Erwerbers zum Erblasser oder Schenker werden die folgenden drei Steuerklassen unterschieden: Steuerklasse I:
 
 1. der Ehegatte und der Lebenspartner,
 
@@ -419,6 +570,24 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 3. die Abkömmlinge der in Nummer 2 genannten Kinder und Stiefkinder,
 
 4. die Eltern und Voreltern bei Erwerben von Todes wegen;
+
+Steuerklasse II
+
+1. die Eltern und Voreltern, soweit sie nicht zur Steuerklasse I gehören,
+
+2. die Geschwister,
+
+3. die Abkömmlinge ersten Grades von Geschwistern,
+
+4. die Stiefeltern,
+
+5. die Schwiegerkinder,
+
+6. die Schwiegereltern,
+
+7. der geschiedene Ehegatte und der Lebenspartner einer aufgehobenen Lebenspartnerschaft;
+
+Steuerklasse III: alle übrigen Erwerber und die Zweckzuwendungen.
 
 (1a) Die Steuerklassen I und II Nr. 1 bis 3 gelten auch dann, wenn die Verwandtschaft durch Annahme als Kind bürgerlich-rechtlich erloschen ist.
 
@@ -468,6 +637,8 @@ Für die Wertermittlung ist, soweit in diesem Gesetz nichts anderes bestimmt ist
 
 5. bei einem Alter von mehr als 20 Jahren bis zur Vollendung des 27. Lebensjahres in Höhe von 10 300 Euro.
 
+Stehen dem Kind aus Anlaß des Todes des Erblassers nicht der Erbschaftsteuer unterliegende Versorgungsbezüge zu, wird der Freibetrag um den nach § 13 Abs. 1 des Bewertungsgesetzes zu ermittelnden Kapitalwert dieser Versorgungsbezüge gekürzt. Bei der Berechnung des Kapitalwerts ist von der nach den Verhältnissen am Stichtag (§ 11) voraussichtlichen Dauer der Bezüge auszugehen.
+
 (3) In den Fällen der beschränkten Steuerpflicht (§ 2 Absatz 1 Nummer 3) wird der besondere Versorgungsfreibetrag nach Absatz 1 oder 2 gewährt, wenn die Staaten, in denen der Erblasser ansässig war oder der Erwerber ansässig ist, auf Grund völkervertraglicher Abkommen oder Übereinkommen verpflichtet sind, der Bundesrepublik Deutschland entsprechend dem OECD-Standard für Transparenz und effektiven Informationsaustausch auf Ersuchen im Sinne des § 4 Absatz 2 Nummer 2 in Verbindung mit Absatz 4 Satz 1 des Steueroasen-Abwehrgesetzes in Bezug auf die Erbschaftsteuer Amtshilfe zu leisten. Das Bundesministerium der Finanzen veröffentlicht im Bundessteuerblatt Teil I eine Liste der Drittstaaten, die die Voraussetzungen nach Satz 1 erfüllen.
 
 > (+++ § 17: Zur Anwendung vgl. § 37 Abs. 4, 13 +++)
@@ -478,6 +649,21 @@ Beiträge an Personenvereinigungen und rechtsfähige Vereine, die nicht lediglic
 
 ### § 19 — Steuersätze
 
+(1) Die Erbschaftsteuer wird nach folgenden Prozentsätzen erhoben:
+
+| Wert des steuerpflichtigen Erwerbs (§ 10) bis einschließlich … Euro | Prozentsatz in der Steuerklasse |  |  |
+| --- | --- | --- | --- |
+| I | II | III |  |
+| 75 000 | 7 | 15 | 30 |
+| 300 000 | 11 | 20 | 30 |
+| 600 000 | 15 | 25 | 30 |
+| 6 000 000 | 19 | 30 | 30 |
+| 13 000 000 | 23 | 35 | 50 |
+| 26 000 000 | 27 | 40 | 50 |
+| über 26 000 000 | 30 | 43 | 50 |
+
+.
+
 (2) Ist im Falle des § 2 Absatz 1 Nummer 1 ein Teil des Vermögens der inländischen Besteuerung auf Grund eines Abkommens zur Vermeidung der Doppelbesteuerung entzogen, ist die Steuer nach dem Steuersatz zu erheben, der für den ganzen Erwerb gelten würde.
 
 (3) Der Unterschied zwischen der Steuer, die sich bei Anwendung des Absatzes 1 ergibt, und der Steuer, die sich berechnen würde, wenn der Erwerb die letztvorhergehende Wertgrenze nicht überstiegen hätte, wird nur insoweit erhoben, als er
@@ -485,6 +671,8 @@ Beiträge an Personenvereinigungen und rechtsfähige Vereine, die nicht lediglic
 a) bei einem Steuersatz bis zu 30 Prozent aus der Hälfte,
 
 b) bei einem Steuersatz über 30 Prozent aus drei Vierteln,
+
+des die Wertgrenze übersteigenden Betrags gedeckt werden kann.
 
 > (+++ § 19: Zur Anwendung vgl. § 37 Abs. 7 +++)
 
@@ -499,6 +687,8 @@ b) bei einem Steuersatz über 30 Prozent aus drei Vierteln,
 (4) Zur Ermittlung des Entlastungsbetrags ist für den steuerpflichtigen Erwerb zunächst die Steuer nach der tatsächlichen Steuerklasse des Erwerbers zu berechnen und nach Maßgabe des Absatzes 3 aufzuteilen. Für den steuerpflichtigen Erwerb ist dann die Steuer nach Steuerklasse I zu berechnen und nach Maßgabe des Absatzes 3 aufzuteilen. Der Entlastungsbetrag ergibt sich als Unterschiedsbetrag zwischen der auf Vermögen im Sinne des Absatzes 2 entfallenden Steuer nach den Sätzen 1 und 2.
 
 (5) Der Entlastungsbetrag fällt mit Wirkung für die Vergangenheit weg, soweit der Erwerber innerhalb von fünf Jahren gegen die Behaltensregelungen des § 13a verstößt. In den Fällen des § 13a Absatz 10 und des § 28a Absatz 1 tritt an die Stelle der Frist nach Satz 1 eine Frist von sieben Jahren. Die Festsetzungsfrist für die Steuer endet nicht vor dem Ablauf des vierten Jahres, nachdem die Finanzbehörde von dem Verstoß gegen die Behaltensregelungen Kenntnis erlangt. § 13a Absatz 7 Satz 4 bis 6 gilt entsprechend.
+
+> (+++ § 19a: Zur Anwendung vgl. § 37 Abs. 12, 16 +++) (+++ § 19a Abs. 5: Zur Anwendung vgl. § 37 Abs. 3 Satz 1 +++)
 
 ## Abschnitt 4: Steuerfestsetzung und Erhebung
 
@@ -560,6 +750,19 @@ b) mit 25 Prozent, wenn seit der Entstehung der anrechenbaren Steuer mehr als zw
 
 ### § 27 — Mehrfacher Erwerb desselben Vermögens
 
+(1) Fällt Personen der Steuerklasse I von Todes wegen Vermögen an, das in den letzten zehn Jahren vor dem Erwerb bereits von Personen dieser Steuerklasse erworben worden ist und für das nach diesem Gesetz eine Steuer zu erheben war, ermäßigt sich der auf dieses Vermögen entfallende Steuerbetrag vorbehaltlich des Absatzes 3 wie folgt:
+
+| um . . . Prozent | wenn zwischen den beiden Zeitpunkten der Entstehung der Steuer liegen |
+| --- | --- |
+| 50 | nicht mehr als 1 Jahr |
+| 45 | mehr als 1 Jahr, aber nicht mehr als 2 Jahre |
+| 40 | mehr als 2 Jahre, aber nicht mehr als 3 Jahre |
+| 35 | mehr als 3 Jahre, aber nicht mehr als 4 Jahre |
+| 30 | mehr als 4 Jahre, aber nicht mehr als 5 Jahre |
+| 25 | mehr als 5 Jahre, aber nicht mehr als 6 Jahre |
+| 20 | mehr als 6 Jahre, aber nicht mehr als 8 Jahre |
+| 10 | mehr als 8 Jahre, aber nicht mehr als 10 Jahre |
+
 (2) Zur Ermittlung des Steuerbetrags, der auf das begünstigte Vermögen entfällt, ist die Steuer für den Gesamterwerb in dem Verhältnis aufzuteilen, in dem der Wert des begünstigten Vermögens zu dem Wert des steuerpflichtigen Gesamterwerbs ohne Abzug des dem Erwerber zustehenden Freibetrags steht.
 
 (3) Die Ermäßigung nach Absatz 1 darf den Betrag nicht überschreiten, der sich bei Anwendung der in Absatz 1 genannten Prozentsätze auf die Steuer ergibt, die der Vorerwerber für den Erwerb desselben Vermögens entrichtet hat.
@@ -575,6 +778,10 @@ b) mit 25 Prozent, wenn seit der Entstehung der anrechenbaren Steuer mehr als zw
 1. entsprechend dem OECD-Standard für Transparenz und effektiven Informationsaustausch auf Ersuchen im Sinne des § 4 Absatz 2 Nummer 2 in Verbindung mit Absatz 4 Satz 1 des Steueroasen-Abwehrgesetzes in Bezug auf die Erbschaftsteuer Amtshilfe zu leisten,
 
 2. Amtshilfe bei der Beitreibung gemäß einem dem Artikel 27 des OECD-Musterabkommens 2017 zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen entsprechenden Artikel in einem Abkommen zur Vermeidung der Doppelbesteuerung in Bezug auf die Erbschaftsteuer zu leisten.
+
+Das Bundesministerium der Finanzen veröffentlicht im Bundessteuerblatt Teil I eine Liste der Drittstaaten, die die Voraussetzungen nach Satz 5 erfüllen.
+
+Amtlicher Hinweis: Dieses Dokument ist im Internet abrufbar unter www.bzst.de/DE/Behoerden/InternationaleAmtshilfe/AmtshilfeBeitreibungZustellung/amtshilfe_beitreibung_zustellung_node.html
 
 > (+++ § 28: Zur Anwendung vgl. § 37 Abs. 12, 16 +++)
 
@@ -604,6 +811,8 @@ b) mit 25 Prozent, wenn seit der Entstehung der anrechenbaren Steuer mehr als zw
 
 6. der Erlass gemäß Absatz 1 Satz 2 oder 3 ganz oder teilweise nicht mehr in Anspruch genommen werden kann. Der Erwerber kann erneut einen Antrag nach Absatz 1 stellen.
 
+Der Verwaltungsakt nach Absatz 1 Satz 1 steht unter dem Vorbehalt des Widerrufs (§ 120 Absatz 2 Nummer 3 der Abgabenordnung). Der Verwaltungsakt über den Erlass nach Absatz 1 Satz 1 ist bei Eintritt der auflösenden Bedingung nach Satz 1 mit Wirkung für die Vergangenheit ganz oder teilweise zu widerrufen; § 131 Absatz 4 der Abgabenordnung gilt entsprechend.
+
 (5) Der Erwerber ist verpflichtet, dem für die Erbschaftsteuer zuständigen Finanzamt innerhalb einer Frist von sechs Monaten nach Ablauf der Lohnsummenfrist das Unterschreiten der Mindestlohnsumme (Absatz 4 Satz 1 Nummer 1) anzuzeigen. In den Fällen des Absatzes 4 Satz 1 Nummer 2 und 3 ist der Erwerber verpflichtet, dem für die Erbschaftsteuer zuständigen Finanzamt den entsprechenden Sachverhalt innerhalb einer Frist von einem Monat, nachdem der jeweilige Tatbestand verwirklicht wurde, anzuzeigen. Die Anzeige ist eine Steuererklärung im Sinne der Abgabenordnung. Sie ist schriftlich abzugeben. Die Anzeige hat auch dann zu erfolgen, wenn der Vorgang nur teilweise zum Widerruf des Verwaltungsaktes nach Absatz 4 führt.
 
 (6) Die Zahlungsverjährungsfrist für die nach Anwendung des Absatzes 1 Satz 1 verbleibende Steuer endet nicht vor dem Ablauf des fünften Jahres, nachdem das für die Erbschaftsteuer zuständige Finanzamt von dem Unterschreiten der Mindestlohnsumme (Absatz 4 Satz 1 Nummer 1) oder dem Verwirklichen eines Tatbestands nach Absatz 4 Satz 1 Nummer 2, 3 und 6 Kenntnis erlangt. In den Fällen des Absatzes 4 Satz 1 Nummer 4 und 5 endet die Zahlungsverjährungsfrist nicht vor dem Ablauf des zweiten Jahres nach Bekanntgabe des Feststellungsbescheids oder des Steuerbescheids.
@@ -627,6 +836,8 @@ b) mit 25 Prozent, wenn seit der Entstehung der anrechenbaren Steuer mehr als zw
 4. soweit Vermögensgegenstände, die von Todes wegen (§ 3) oder durch Schenkung unter Lebenden (§ 7) erworben worden sind, innerhalb von 24 Monaten nach dem Zeitpunkt der Entstehung der Steuer (§ 9) dem Bund, einem Land, einer inländischen Gemeinde (Gemeindeverband) oder einer inländischen Stiftung zugewendet werden, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar als gemeinnützig anzuerkennenden steuerbegünstigten Zwecken im Sinne der §§ 52 bis 54 der Abgabenordnung mit Ausnahme der Zwecke, die nach § 52 Abs. 2 Nr. 23 der Abgabenordnung gemeinnützig sind, dient. Dies gilt nicht, wenn die Stiftung Leistungen im Sinne des § 58 Nummer 6 der Abgabenordnung an den Erwerber oder seine nächsten Angehörigen zu erbringen hat oder soweit für die Zuwendung die Vergünstigung nach § 10b des Einkommensteuergesetzes, § 9 Abs. 1 Nr. 2 des Körperschaftsteuergesetzes oder § 9 Nr. 5 des Gewerbesteuergesetzes in Anspruch genommen wird. Für das Jahr der Zuwendung ist bei der Einkommensteuer oder Körperschaftsteuer und bei der Gewerbesteuer unwiderruflich zu erklären, in welcher Höhe die Zuwendung als Spende zu berücksichtigen ist. Die Erklärung ist für die Festsetzung der Erbschaftsteuer oder Schenkungsteuer bindend.
 
 (2) Der Erwerber ist für den Zeitraum, für den ihm die Nutzungen des zugewendeten Vermögens zugestanden haben, wie ein Nießbraucher zu behandeln.
+
+> (+++ § 29: Zur Anwendung vgl. § 37 +++) (+++ § 29 Abs. 1 Nr. 4 F. 1995-10-11: Zur Anwendung vgl. § 37 Abs. 10 F. ab 1995-10-11 +++)
 
 ### § 30 — Anzeige des Erwerbs
 
@@ -688,14 +899,17 @@ b) mit 25 Prozent, wenn seit der Entstehung der anrechenbaren Steuer mehr als zw
 
 (2) In den Fällen des § 31 Abs. 6 ist der Steuerbescheid dem Nachlaßpfleger bekanntzugeben. Absatz 1 Satz 2 und 3 ist entsprechend anzuwenden.
 
-### § 33 — Anzeigepflicht der Vermögensverwahrer,
-Vermögensverwalter und Versicherungsunternehmen
+### § 33 — Anzeigepflicht der Vermögensverwahrer, Vermögensverwalter und Versicherungsunternehmen
 
 (1) Wer sich geschäftsmäßig mit der Verwahrung oder Verwaltung fremden Vermögens befaßt, hat diejenigen in seinem Gewahrsam befindlichen Vermögensgegenstände und diejenigen gegen ihn gerichteten Forderungen, die beim Tod eines Erblassers zu dessen Vermögen gehörten oder über die dem Erblasser zur Zeit seines Todes die Verfügungsmacht zustand, dem für die Verwaltung der Erbschaftsteuer zuständigen Finanzamt schriftlich anzuzeigen. Die Anzeige ist zu erstatten:
 
-1. in der Regel: innerhalb eines Monats, seitdem der Todesfall dem Verwahrer oder Verwalter bekanntgeworden ist;
+1. in der Regel:
 
-2. wenn der Erblasser zur Zeit seines Todes Angehöriger eines ausländischen Staats war und nach einer Vereinbarung mit diesem Staat der Nachlaß einem konsularischen Vertreter auszuhändigen ist: spätestens bei der Aushändigung des Nachlasses.
+innerhalb eines Monats, seitdem der Todesfall dem Verwahrer oder Verwalter bekanntgeworden ist;
+
+2. wenn der Erblasser zur Zeit seines Todes Angehöriger eines ausländischen Staats war und nach einer Vereinbarung mit diesem Staat der Nachlaß einem konsularischen Vertreter auszuhändigen ist:
+
+spätestens bei der Aushändigung des Nachlasses.
 
 (2) Wer auf den Namen lautende Aktien oder Schuldverschreibungen ausgegeben hat, hat dem Finanzamt schriftlich von dem Antrag, solche Wertpapiere eines Verstorbenen auf den Namen anderer umzuschreiben, vor der Umschreibung Anzeige zu erstatten.
 
@@ -709,11 +923,17 @@ Vermögensverwalter und Versicherungsunternehmen
 
 (2) Insbesondere haben anzuzeigen:
 
-1. die Standesämter: die Sterbefälle;
+1. die Standesämter:
 
-2. die Gerichte und die Notare: die Erteilung von Erbscheinen, Europäischen Nachlasszeugnissen, Testamentsvollstreckerzeugnissen und Zeugnissen über die Fortsetzung der Gütergemeinschaft, die Beschlüsse über Todeserklärungen sowie die Anordnung von Nachlaßpflegschaften und Nachlaßverwaltungen;
+die Sterbefälle;
 
-3. die Gerichte, die Notare und die deutschen Konsuln: die eröffneten Verfügungen von Todes wegen, die abgewickelten Erbauseinandersetzungen, die beurkundeten Vereinbarungen der Gütergemeinschaft und die beurkundeten Schenkungen und Zweckzuwendungen.
+2. die Gerichte und die Notare:
+
+die Erteilung von Erbscheinen, Europäischen Nachlasszeugnissen, Testamentsvollstreckerzeugnissen und Zeugnissen über die Fortsetzung der Gütergemeinschaft, die Beschlüsse über Todeserklärungen sowie die Anordnung von Nachlaßpflegschaften und Nachlaßverwaltungen;
+
+3. die Gerichte, die Notare und die deutschen Konsuln:
+
+die eröffneten Verfügungen von Todes wegen, die abgewickelten Erbauseinandersetzungen, die beurkundeten Vereinbarungen der Gütergemeinschaft und die beurkundeten Schenkungen und Zweckzuwendungen.
 
 > (+++ § 34 Abs. 2 Nr. 2: Zur Anwendung vgl. § 37 Abs. 9 +++)
 
@@ -741,7 +961,17 @@ Vermögensverwalter und Versicherungsunternehmen
 
 (1) Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates
 
-1. zur Durchführung dieses Gesetzes Rechtsverordnungen zu erlassen, soweit dies zur Wahrung der Gleichmäßigkeit bei der Besteuerung, zur Beseitigung von Unbilligkeiten in Härtefällen oder zur Vereinfachung des Besteuerungsverfahrens erforderlich ist, und zwar übera)die Abgrenzung der Steuerpflicht, b)die Feststellung und die Bewertung des Erwerbs von Todes wegen, der Schenkungen unter Lebenden und der Zweckzuwendungen, auch soweit es sich um den Inhalt von Schließfächern handelt, c)die Steuerfestsetzung, die Anwendung der Tarifvorschriften und die Steuerentrichtung, d)die Anzeige- und Erklärungspflicht der Steuerpflichtigen, e)die Anzeige-, Mitteilungs- und Übersendungspflichten der Gerichte, Behörden, Beamten und Notare, der Versicherungsunternehmen, der Vereine und Berufsverbände, die mit einem Versicherungsunternehmen die Zahlung einer Versicherungssumme für den Fall des Todes ihrer Mitglieder vereinbart haben, der geschäftsmäßigen Verwahrer und Verwalter fremden Vermögens, auch soweit es sich um in ihrem Gewahrsam befindliche Vermögensgegenstände des Erblassers handelt, sowie derjenigen, die auf den Namen lautende Aktien oder Schuldverschreibungen ausgegeben haben; die Abgrenzung der Steuerpflicht, die Feststellung und die Bewertung des Erwerbs von Todes wegen, der Schenkungen unter Lebenden und der Zweckzuwendungen, auch soweit es sich um den Inhalt von Schließfächern handelt, die Steuerfestsetzung, die Anwendung der Tarifvorschriften und die Steuerentrichtung, die Anzeige- und Erklärungspflicht der Steuerpflichtigen, die Anzeige-, Mitteilungs- und Übersendungspflichten der Gerichte, Behörden, Beamten und Notare, der Versicherungsunternehmen, der Vereine und Berufsverbände, die mit einem Versicherungsunternehmen die Zahlung einer Versicherungssumme für den Fall des Todes ihrer Mitglieder vereinbart haben, der geschäftsmäßigen Verwahrer und Verwalter fremden Vermögens, auch soweit es sich um in ihrem Gewahrsam befindliche Vermögensgegenstände des Erblassers handelt, sowie derjenigen, die auf den Namen lautende Aktien oder Schuldverschreibungen ausgegeben haben;
+1. zur Durchführung dieses Gesetzes Rechtsverordnungen zu erlassen, soweit dies zur Wahrung der Gleichmäßigkeit bei der Besteuerung, zur Beseitigung von Unbilligkeiten in Härtefällen oder zur Vereinfachung des Besteuerungsverfahrens erforderlich ist, und zwar über
+
+a) die Abgrenzung der Steuerpflicht,
+
+b) die Feststellung und die Bewertung des Erwerbs von Todes wegen, der Schenkungen unter Lebenden und der Zweckzuwendungen, auch soweit es sich um den Inhalt von Schließfächern handelt,
+
+c) die Steuerfestsetzung, die Anwendung der Tarifvorschriften und die Steuerentrichtung,
+
+d) die Anzeige- und Erklärungspflicht der Steuerpflichtigen,
+
+e) die Anzeige-, Mitteilungs- und Übersendungspflichten der Gerichte, Behörden, Beamten und Notare, der Versicherungsunternehmen, der Vereine und Berufsverbände, die mit einem Versicherungsunternehmen die Zahlung einer Versicherungssumme für den Fall des Todes ihrer Mitglieder vereinbart haben, der geschäftsmäßigen Verwahrer und Verwalter fremden Vermögens, auch soweit es sich um in ihrem Gewahrsam befindliche Vermögensgegenstände des Erblassers handelt, sowie derjenigen, die auf den Namen lautende Aktien oder Schuldverschreibungen ausgegeben haben;
 
 2. Vorschriften durch Rechtsverordnung zu erlassen über die sich aus der Aufhebung oder Änderung von Vorschriften dieses Gesetzes ergebenden Rechtsfolgen, soweit dies zur Wahrung der Gleichmäßigkeit der Besteuerung oder zur Beseitigung von Unbilligkeiten in Härtefällen erforderlich ist.
 

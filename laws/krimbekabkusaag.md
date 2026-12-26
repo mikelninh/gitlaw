@@ -38,6 +38,16 @@ DNA-Identifizierungsmuster dürfen über die Vorschriften des Bundeskriminalamtg
 
 3. über den Zweck der Speicherung.
 
+Die Unterrichtung über den Inhalt der Auskunft unterbleibt, soweit
+
+1. die Unterrichtung die ordnungsgemäße Erfüllung der in der Zuständigkeit des Bundeskriminalamtes liegenden Aufgaben gefährden würde,
+
+2. die Unterrichtung die öffentliche Sicherheit oder Ordnung gefährden oder sonst dem Wohle des Bundes oder eines Landes Nachteile bereiten würde oder
+
+3. die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheim gehalten werden müssen
+
+und deswegen das Interesse des Betroffenen an der Auskunftserteilung zurücktreten muss.
+
 (3) Die Ablehnung der Unterrichtung nach Absatz 2 Satz 2 bedarf einer Begründung nicht, soweit durch die Mitteilung der tatsächlichen und rechtlichen Gründe, auf die die Entscheidung gestützt wird, der mit der Verweigerung der Unterrichtung verfolgte Zweck gefährdet würde. In diesem Fall ist der Betroffene darauf hinzuweisen, dass er sich an den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit wenden kann.
 
 (4) Unterbleibt die Unterrichtung des Betroffenen nach Absatz 2, so ist auf Verlangen des Betroffenen der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit zu unterrichten, soweit nicht die jeweils zuständige oberste Bundesbehörde im Einzelfall feststellt, dass dadurch die Sicherheit des Bundes oder eines Landes gefährdet würde. Die Mitteilung des Bundesbeauftragten an den Betroffenen darf keine Rückschlüsse auf den Erkenntnisstand der verantwortlichen Stelle zulassen, sofern diese nicht einer weitergehenden Auskunft zustimmt.

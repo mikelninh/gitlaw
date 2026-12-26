@@ -1,5 +1,4 @@
-# Zweite Verordnung zur Änderung der Ersten, Zweiten und Dritten Verordnung
-zur Durchführung des Bundesentschädigungsgesetzes
+# Zweite Verordnung zur Änderung der Ersten, Zweiten und Dritten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGDV1/2/3ÄndV 2
 **Ausfertigungsdatum:** 1960-02-25

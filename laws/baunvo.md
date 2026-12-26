@@ -2,7 +2,8 @@
 
 **Abkürzung:** BauNVO
 **Ausfertigungsdatum:** 1962-06-26
-**Stand:** Neugefasst durch Bek. v. 21.11.2017 I 3786;
+**Stand:** zuletzt geändert durch Art. 2 G v. 3.7.2023 I Nr. 176
+**Hinweis:** Neugefasst durch Bek. v. 21.11.2017 I 3786;
 
 ---
 
@@ -12,6 +13,30 @@
 
 ### § 1 — Allgemeine Vorschriften für Bauflächen und Baugebiete
 
+(1) Im Flächennutzungsplan können die für die Bebauung vorgesehenen Flächen nach der allgemeinen Art ihrer baulichen Nutzung (Bauflächen) dargestellt werden als
+
+| 1. | Wohnbauflächen | (W) |
+| --- | --- | --- |
+| 2. | gemischte Bauflächen | (M) |
+| 3. | gewerbliche Bauflächen | (G) |
+| 4. | Sonderbauflächen | (S). |
+
+(2) Die für die Bebauung vorgesehenen Flächen können nach der besonderen Art ihrer baulichen Nutzung (Baugebiete) dargestellt werden als
+
+| 1. | Kleinsiedlungsgebiete | (WS) |
+| --- | --- | --- |
+| 2. | reine Wohngebiete | (WR) |
+| 3. | allgemeine Wohngebiete | (WA) |
+| 4. | besondere Wohngebiete | (WB) |
+| 5. | Dorfgebiete | (MD) |
+| 6. | dörfliche Wohngebiete | (MDW) |
+| 7. | Mischgebiete | (MI) |
+| 8. | urbane Gebiete | (MU) |
+| 9. | Kerngebiete | (MK) |
+| 10. | Gewerbegebiete | (GE) |
+| 11. | Industriegebiete | (GI) |
+| 12. | Sondergebiete | (SO). |
+
 (3) Im Bebauungsplan können die in Absatz 2 bezeichneten Baugebiete festgesetzt werden. Durch die Festsetzung werden die Vorschriften der §§ 2 bis 14 Bestandteil des Bebauungsplans, soweit nicht auf Grund der Absätze 4 bis 10 etwas anderes bestimmt wird. Bei Festsetzung von Sondergebieten finden die Vorschriften über besondere Festsetzungen nach den Absätzen 4 bis 10 keine Anwendung; besondere Festsetzungen über die Art der Nutzung können nach den §§ 10 und 11 getroffen werden.
 
 (4) Für die in den §§ 4 bis 9 bezeichneten Baugebiete können im Bebauungsplan für das jeweilige Baugebiet Festsetzungen getroffen werden, die das Baugebiet
@@ -19,6 +44,8 @@
 1. nach der Art der zulässigen Nutzung,
 
 2. nach der Art der Betriebe und Anlagen und deren besonderen Bedürfnissen und Eigenschaften
+
+gliedern. Die Festsetzungen nach Satz 1 können auch für mehrere Gewerbegebiete einer Gemeinde im Verhältnis zueinander getroffen werden; dies gilt auch für Industriegebiete. Absatz 5 bleibt unberührt.
 
 (5) Im Bebauungsplan kann festgesetzt werden, dass bestimmte Arten von Nutzungen, die nach den §§ 2 bis 9 sowie 13 und 13a allgemein zulässig sind, nicht zulässig sind oder nur ausnahmsweise zugelassen werden können, sofern die allgemeine Zweckbestimmung des Baugebiets gewahrt bleibt.
 
@@ -278,6 +305,8 @@
 
 2. in Gebäuden ein im Bebauungsplan bestimmter Anteil der zulässigen Geschossfläche oder eine bestimmte Größe der Geschossfläche für Wohnungen zu verwenden ist.
 
+Dies gilt auch, wenn durch solche Festsetzungen dieser Teil des Kerngebiets nicht vorwiegend der Unterbringung von Handelsbetrieben sowie der zentralen Einrichtungen der Wirtschaft, der Verwaltung und der Kultur dient.
+
 ### § 8 — Gewerbegebiete
 
 (1) Gewerbegebiete dienen vorwiegend der Unterbringung von nicht erheblich belästigenden Gewerbebetrieben.
@@ -318,6 +347,8 @@
 
 ### § 10 — Sondergebiete, die der Erholung dienen
 
+(1) Als Sondergebiete, die der Erholung dienen, kommen insbesondere in Betracht Wochenendhausgebiete, Ferienhausgebiete, Campingplatzgebiete.
+
 (2) Für Sondergebiete, die der Erholung dienen, sind die Zweckbestimmung und die Art der Nutzung darzustellen und festzusetzen. Im Bebauungsplan kann festgesetzt werden, dass bestimmte, der Eigenart des Gebiets entsprechende Anlagen und Einrichtungen zur Versorgung des Gebiets und für sportliche Zwecke allgemein zulässig sind oder ausnahmsweise zugelassen werden können.
 
 (3) In Wochenendhausgebieten sind Wochenendhäuser als Einzelhäuser zulässig. Im Bebauungsplan kann festgesetzt werden, dass Wochenendhäuser nur als Hausgruppen zulässig sind oder ausnahmsweise als Hausgruppen zugelassen werden können. Die zulässige Grundfläche der Wochenendhäuser ist im Bebauungsplan, begrenzt nach der besonderen Eigenart des Gebiets, unter Berücksichtigung der landschaftlichen Gegebenheiten festzusetzen.
@@ -330,6 +361,8 @@
 
 (1) Als sonstige Sondergebiete sind solche Gebiete darzustellen und festzusetzen, die sich von den Baugebieten nach den §§ 2 bis 10 wesentlich unterscheiden.
 
+(2) Für sonstige Sondergebiete sind die Zweckbestimmung und die Art der Nutzung darzustellen und festzusetzen. Als sonstige Sondergebiete kommen insbesondere in Betracht Gebiete für den Fremdenverkehr, wie Kurgebiete und Gebiete für die Fremdenbeherbergung, auch mit einer Mischung von Fremdenbeherbergung oder Ferienwohnen einerseits sowie Dauerwohnen andererseits, Ladengebiete, Gebiete für Einkaufszentren und großflächige Handelsbetriebe, Gebiete für Messen, Ausstellungen und Kongresse, Hochschulgebiete, Klinikgebiete, Hafengebiete, Gebiete für Anlagen, die der Erforschung, Entwicklung oder Nutzung erneuerbarer Energien, wie Windenergie und solare Strahlungsenergie, dienen.
+
 (3)
 
 1. Einkaufszentren,
@@ -337,6 +370,8 @@
 2. großflächige Einzelhandelsbetriebe, die sich nach Art, Lage oder Umfang auf die Verwirklichung der Ziele der Raumordnung und Landesplanung oder auf die städtebauliche Entwicklung und Ordnung nicht nur unwesentlich auswirken können,
 
 3. sonstige großflächige Handelsbetriebe, die im Hinblick auf den Verkauf an letzte Verbraucher und auf die Auswirkungen den in Nummer 2 bezeichneten Einzelhandelsbetrieben vergleichbar sind,
+
+sind außer in Kerngebieten nur in für sie festgesetzten Sondergebieten zulässig. Auswirkungen im Sinne des Satzes 1 Nummer 2 und 3 sind insbesondere schädliche Umwelteinwirkungen im Sinne des § 3 des Bundes-Immissionsschutzgesetzes sowie Auswirkungen auf die infrastrukturelle Ausstattung, auf den Verkehr, auf die Versorgung der Bevölkerung im Einzugsbereich der in Satz 1 bezeichneten Betriebe, auf die Entwicklung zentraler Versorgungsbereiche in der Gemeinde oder in anderen Gemeinden, auf das Orts- und Landschaftsbild und auf den Naturhaushalt. Auswirkungen im Sinne des Satzes 2 sind bei Betrieben nach Satz 1 Nummer 2 und 3 in der Regel anzunehmen, wenn die Geschossfläche 1 200 m² überschreitet. Die Regel des Satzes 3 gilt nicht, wenn Anhaltspunkte dafür bestehen, dass Auswirkungen bereits bei weniger als 1 200 m² Geschossfläche vorliegen oder bei mehr als 1 200 m² Geschossfläche nicht vorliegen; dabei sind in Bezug auf die in Satz 2 bezeichneten Auswirkungen insbesondere die Gliederung und Größe der Gemeinde und ihrer Ortsteile, die Sicherung der verbrauchernahen Versorgung der Bevölkerung und das Warenangebot des Betriebs zu berücksichtigen.
 
 ### § 12 — Stellplätze und Garagen
 
@@ -416,6 +451,20 @@ Räume oder Gebäude, die einem ständig wechselnden Kreis von Gästen gegen Ent
 
 ### § 17 — Orientierungswerte für die Bestimmung des Maßes der baulichen Nutzung
 
+Bei der Bestimmung des Maßes der baulichen Nutzung nach § 16 bestehen, auch wenn eine Geschossflächenzahl oder eine Baumassenzahl nicht dargestellt oder festgesetzt wird, folgende Orientierungswerte für Obergrenzen:
+
+| 1 | 2 | 3 | 4 |  |
+| --- | --- | --- | --- | --- |
+| Baugebiet | Grund- flächenzahl (GRZ) | Geschoss- flächenzahl (GFZ) | Bau- massenzahl (BMZ) |  |
+| in | Kleinsiedlungsgebieten (WS) | 0,2 | 0,4 | – |
+| in | reinen Wohngebieten (WR) allgemeinen Wohngebieten (WA) Ferienhausgebieten | 0,4 | 1,2 | – |
+| in | besonderen Wohngebieten (WB) | 0,6 | 1,6 | – |
+| in | Dorfgebieten (MD) Mischgebieten (MI) dörflichen Wohngebieten (MDW) | 0,6 | 1,2 | – |
+| in | urbanen Gebieten (MU) | 0,8 | 3,0 | – |
+| in | Kerngebieten (MK) | 1,0 | 3,0 | – |
+| in | Gewerbegebieten (GE) Industriegebieten (GI) sonstigen Sondergebieten | 0,8 | 2,4 | 10,0 |
+| in | Wochenendhausgebieten | 0,2 | 0,2 | – |
+
 In Wochenendhausgebieten und Ferienhausgebieten dürfen die Orientierungswerte für Obergrenzen nach Satz 1 nicht überschritten werden.
 
 ### § 18 — Höhe baulicher Anlagen
@@ -439,6 +488,12 @@ In Wochenendhausgebieten und Ferienhausgebieten dürfen die Orientierungswerte f
 2. Nebenanlagen im Sinne des § 14,
 
 3. baulichen Anlagen unterhalb der Geländeoberfläche, durch die das Baugrundstück lediglich unterbaut wird,
+
+mitzurechnen. Die zulässige Grundfläche darf durch die Grundflächen der in Satz 1 bezeichneten Anlagen bis zu 50 vom Hundert überschritten werden, höchstens jedoch bis zu einer Grundflächenzahl von 0,8; weitere Überschreitungen in geringfügigem Ausmaß können zugelassen werden. Im Bebauungsplan können von Satz 2 abweichende Bestimmungen getroffen werden. Soweit der Bebauungsplan nichts anderes festsetzt, kann im Einzelfall von der Einhaltung der sich aus Satz 2 ergebenden Grenzen abgesehen werden
+
+1. bei Überschreitungen mit geringfügigen Auswirkungen auf die natürlichen Funktionen des Bodens oder
+
+2. wenn die Einhaltung der Grenzen zu einer wesentlichen Erschwerung der zweckentsprechenden Grundstücksnutzung führen würde.
 
 (5) Soweit der Bebauungsplan nichts anderes festsetzt, darf die zulässige Grundfläche in Gewerbe-, Industrie- und sonstigen Sondergebieten durch die Grundflächen von Anlagen zur Erzeugung von Strom und Wärme aus solarer Strahlungsenergie und Windenergie überschritten werden.
 
@@ -515,6 +570,8 @@ In Wochenendhausgebieten und Ferienhausgebieten dürfen die Orientierungswerte f
 ### § 25 — Fortführung eingeleiteter Verfahren
 
 Für Bauleitpläne, deren Aufstellung oder Änderung bereits eingeleitet ist, sind die dieser Verordnung entsprechenden bisherigen Vorschriften weiterhin anzuwenden, wenn die Pläne bei dem Inkrafttreten dieser Verordnung bereits ausgelegt sind.
+
+Diese Vorschrift betrifft die Fortführung eingeleiteter Verfahren bei Inkrafttreten der Baunutzungsverordnung (1. August 1962) in der ursprünglichen Fassung vom 26. Juni 1962 (BGBl. I S. 429). Für die Fortführung eingeleiteter Verfahren bei Inkrafttreten der Änderungsverordnung (1. Januar 1969) bestimmt Artikel 2 der Verordnung zur Änderung der Baunutzungsverordnung vom 26. November 1968 (BGBl. I S. 1233): „Für Bauleitpläne, deren Aufstellung oder Änderung bereits eingeleitet ist, gilt die Verordnung in der bisherigen Fassung, wenn die Pläne bei Inkrafttreten dieser Verordnung bereits nach § 2 Absatz 6 des Bundesbaugesetzes ausgelegt sind.“
 
 ### § 25a — Überleitungsvorschriften aus Anlaß der zweiten Änderungsverordnung
 

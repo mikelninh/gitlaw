@@ -1,5 +1,4 @@
-# Erste Verordnung zur Durchführung des Gesetzes über die Kontrolle von
-Kriegswaffen
+# Erste Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen
 
 **Abkürzung:** KrWaffKontrGDV 1
 **Ausfertigungsdatum:** 1961-06-01
@@ -8,6 +7,8 @@ Kriegswaffen
 ---
 
 ### Eingangsformel
+
+Auf Grund des § 11 Abs. 2 und 3 des Gesetzes über die Kontrolle von Kriegswaffen vom 20. April 1961 (Bundesgesetzbl. I S. 444) wird von der Bundesregierung und auf Grund des § 14 Abs. 8 dieses Gesetzes wird vom Bundesminister für Wirtschaft verordnet:
 
 ### § 1
 
@@ -20,6 +21,8 @@ Kriegswaffen
 3. für den Bereich der für die Aufrechterhaltung der öffentlichen Sicherheit zuständigen Behörden oder Dienststellen sowie der Behörden des Strafvollzugs auf das Bundesministerium des Innern, für Bau und Heimat,
 
 4. für alle übrigen Bereiche auf das Bundesministerium für Wirtschaft und Energie
+
+übertragen.
 
 (2) Die Befugnis zur Erteilung und zum Widerruf der Genehmigung in den Fällen des § 4 Abs. 1 des Gesetzes wird auf das Bundesministerium für Verkehr und digitale Infrastruktur übertragen. Es übt seine Befugnis im Einvernehmen mit dem Auswärtigen Amt aus.
 

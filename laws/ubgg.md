@@ -2,7 +2,8 @@
 
 **Abkürzung:** UBGG
 **Ausfertigungsdatum:** 1986-12-17
-**Stand:** Neugefasst durch Bek. v. 9.9.1998 I 2765;
+**Stand:** zuletzt geändert durch Art. 7 Abs. 31 G v. 12.5.2021 I 990
+**Hinweis:** Neugefasst durch Bek. v. 9.9.1998 I 2765;
 
 ---
 
@@ -34,8 +35,7 @@ Dieses Gesetz regelt die Tätigkeit und Beaufsichtigung von Unternehmensbeteilig
 
 (4) Das Grund- oder Stammkapital der Unternehmensbeteiligungsgesellschaft muß mindestens eine Million Euro betragen. Die Einlagen müssen voll geleistet sein.
 
-## Zweiter Abschnitt: Vorschriften über die
-Tätigkeit der Unternehmensbeteiligungsgesellschaften
+## Zweiter Abschnitt: Vorschriften über die Tätigkeit der Unternehmensbeteiligungsgesellschaften
 
 ### § 3 — Zulässige Geschäfte
 
@@ -103,22 +103,21 @@ Ein Verstoß gegen die §§ 3 bis 5 berührt die Wirksamkeit des Rechtsgeschäft
 
 ### (XXXX) §§ 12 und 13 — (weggefallen)
 
-## Dritter Abschnitt: Verfahren und Aufsicht,
-Bezeichnungsschutz
+## Dritter Abschnitt: Verfahren und Aufsicht, Bezeichnungsschutz
 
 ### § 14 — Zuständigkeit
 
 (1) Die Aufgaben der Behörde nach den Vorschriften dieses Gesetzes werden von den zuständigen obersten Landesbehörden wahrgenommen. Die zuständige oberste Landesbehörde bestimmt sich
 
-1.
+1. im Fall einer inländischen Unternehmensbeteiligungsgesellschaft nach dem Sitz der Unternehmensbeteiligungsgesellschaft;
 
-2.
+2. im Fall einer EU-Unternehmensbeteiligungsgesellschaft, die ihre Geschäftsleitung oder eine Betriebsstätte im Inland hat, nach dem Sitz der Geschäftsleitung oder der Betriebsstätte;
 
-3.
+3. im Fall einer EU-Unternehmensbeteiligungsgesellschaft, die keine Geschäftsleitung oder Betriebsstätte im Inland hat und die nach Maßgabe des § 2 Absatz 2 Beteiligungen an inländischen Unternehmen erwirbt, hält, verwaltet und veräußert, nach dem Land, in dem die EU-Unternehmensbeteiligungsgesellschaft schwerpunktmäßig investiert.
 
 (2) Die Behörde entscheidet über die Anerkennung als Unternehmensbeteiligungsgesellschaft und über die Rücknahme und den Widerruf der Anerkennung. Sie überwacht die Einhaltung der Pflichten der Unternehmensbeteiligungsgesellschaft, der Mitglieder ihrer Organe und ihrer Aktionäre oder Gesellschafter aus der Anerkennung und kann die zur Durchsetzung dieses Gesetzes geeigneten und erforderlichen Anordnungen treffen.
 
-(3) Es kann ein Zwangsgeld bis zu 250 000 Euro festgesetzt werden.
+(3) Es kann ein Zwangsgeld bis zu 250 000 Euro festgesetzt werden.
 
 ### § 15 — Anerkennung
 
@@ -126,17 +125,17 @@ Bezeichnungsschutz
 
 (2) Die Anerkennung als Unternehmensbeteiligungsgesellschaft ist schriftlich zu beantragen. Dem Antrag sind in Urschrift oder öffentlich beglaubigter Abschrift beizufügen:
 
-1.
+1. die Satzung oder der Gesellschaftsvertrag in der neuesten Fassung;
 
-2.
+2. die Urkunden über die Bestellung des Vorstands, der Geschäftsführer oder Komplementäre und die Urkunden über die Bestellung des Aufsichtsrats; bei einer Unternehmensbeteiligungsgesellschaft, die in der Rechtsform der Kommanditgesellschaft oder Kommanditgesellschaft auf Aktien betrieben werden soll und bei der ein Komplementär eine juristische Person ist, zusätzlich die Urkunde über die Bestellung der geschäftsführenden Organe der juristischen Person;
 
-3.
+3. ein Handelsregisterauszug nach neuestem Stand oder eine Bestätigung des Registergerichts, daß die Eintragung der Gesellschaft in das Handelsregister nur noch von der Anerkennung als Unternehmensbeteiligungsgesellschaft abhängt und
 
-4.
+4. sofern die die Unternehmensbeteiligungsgesellschaft verwaltende Verwaltungsgesellschaft nach dem Kapitalanlagegesetzbuch erlaubnis- oder registrierungspflichtig ist, ein Nachweis über
 
-a)
+a) die Erteilung der Erlaubnis nach § 20 Absatz 1 in Verbindung mit § 22 des Kapitalanlagegesetzbuchs oder
 
-b)
+b) die Registrierung nach § 44 Absatz 1 des Kapitalanlagegesetzbuchs.
 
 Eine EU-Unternehmensbeteiligungsgesellschaft hat dem Antrag anstelle der in Satz 2 Nummer 2 und 3 genannten Dokumente vergleichbare Dokumente nach dem geltenden Recht ihres Herkunftsmitgliedstaates beizufügen. Sofern die die EU-Unternehmensbeteiligungsgesellschaft verwaltende Verwaltungsgesellschaft nach den von ihrem Herkunftsmitgliedstaat zur Umsetzung der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 (ABl. L 174 vom 1.7.2011, S. 1) erlassenen Rechtsvorschriften erlaubnis- oder registrierungspflichtig ist, hat sie zusätzlich dem Antrag einen Nachweis beizufügen, dass die Verwaltungsgesellschaft bei der zuständigen Behörde ihres Herkunftsmitgliedstaates registriert ist oder sie eine Erlaubnis hat. Die EU-Unternehmensbeteiligungsgesellschaft hat die Dokumente in deutscher Sprache oder in einer in internationalen Finanzkreisen üblichen Sprache einzureichen.
 
@@ -148,15 +147,15 @@ Die zuständige oberste Landesbehörde übermittelt der Bundesanstalt für Finan
 
 (1) Eine Gesellschaft ist als Unternehmensbeteiligungsgesellschaft anzuerkennen, wenn
 
-1.
+1. sie die Voraussetzungen des § 2 erfüllt,
 
-2.
+2. ihre Geschäfte den Regeln des § 3 und den Anlagegrenzen des § 4 entsprechen,
 
-3.
+3. sie keine Unternehmensbeteiligungen an ihrem Mutterunternehmen oder einem Schwesterunternehmen hält,
 
-4.
+4. keine Beteiligungen als stiller Gesellschafter an der Gesellschaft bestehen und
 
-5.
+5. der Antrag nach § 15 Abs. 2 ordnungsgemäß und vollständig gestellt ist.
 
 (2) Für die Berechnung der in § 4 Abs. 3 Satz 3, Abs. 4 Satz 2 und Abs. 6 Satz 1 festgelegten Fristen ist für Unternehmensbeteiligungen, die im Zeitpunkt der Anerkennung als Unternehmensbeteiligungsgesellschaft von dieser gehalten werden, der Zeitpunkt dieser Anerkennung maßgeblich.
 
@@ -166,13 +165,13 @@ Die zuständige oberste Landesbehörde übermittelt der Bundesanstalt für Finan
 
 Die Behörde kann die Anerkennung außer nach den Vorschriften des Verwaltungsverfahrensgesetzes widerrufen, wenn
 
-1.
+1. die Unternehmensbeteiligungsgesellschaft gegen § 2 verstößt oder in schwerwiegender Weise Verpflichtungen verletzt, die ihr nach § 3 Abs. 1 bis 3, 5 und 6 und § 4 obliegen,
 
-2.
+2. die Unternehmensbeteiligungsgesellschaft entgegen § 5 Abs. 2 Beteiligungen als stiller Gesellschafter gewährt hat,
 
-3.
+3. entgegen § 5 Abs. 1 Unternehmensbeteiligungen hält oder
 
-4.
+4. die offene Unternehmensbeteiligungsgesellschaft gegen § 7 Abs. 1 verstößt.
 
 ### § 18 — Verzicht
 
@@ -194,11 +193,13 @@ Die Unternehmensbeteiligungsgesellschaft kann auf die Anerkennung nur verzichten
 
 ### § 21 — Anzeige-, Vorlage- und Duldungspflichten
 
-(1) Die Unternehmensbeteiligungsgesellschaft hat der Behörde unverzüglich Eine EU-Unternehmensbeteiligungsgesellschaft hat die Dokumente in deutscher Sprache oder in einer in internationalen Finanzkreisen üblichen Sprache einzureichen.
+(1) Die Unternehmensbeteiligungsgesellschaft hat der Behörde unverzüglich
 
-1.
+1. Änderungen der Satzung oder des Gesellschaftsvertrags anzuzeigen sowie
 
-2.
+2. den geprüften und festgestellten Jahresabschluß, den Lagebericht sowie den Bericht über die Prüfung des Jahresabschlusses und des Lageberichts einzureichen.
+
+Eine EU-Unternehmensbeteiligungsgesellschaft hat die Dokumente in deutscher Sprache oder in einer in internationalen Finanzkreisen üblichen Sprache einzureichen.
 
 (2) Während der üblichen Arbeitszeit ist den Bediensteten der Behörde, soweit dies zur Wahrnehmung ihrer Aufgaben nach diesem Gesetz erforderlich ist, das Betreten der Grundstücke und Geschäftsräume der Unternehmensbeteiligungsgesellschaft zu gestatten. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
 
@@ -206,13 +207,15 @@ Die Unternehmensbeteiligungsgesellschaft kann auf die Anerkennung nur verzichten
 
 (1) Die Behörde kann von der Unternehmensbeteiligungsgesellschaft und deren Aktionären oder Gesellschaftern Auskünfte und die Vorlage von Urkunden verlangen, soweit dies zur Überwachung der Einhaltung der in § 7 geregelten Pflichten erforderlich ist. Die Befugnisse nach Satz 1 bestehen auch gegenüber Personen und Unternehmen, deren Kapitalanteile nach § 7 Abs. 1 Satz 4 zuzurechnen sind.
 
-(2) Die bei der Behörde beschäftigten Personen dürfen die ihnen bei ihrer Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse eines nach diesem Gesetz Verpflichteten oder eines Dritten liegt, insbesondere Geschäfts- oder Betriebsgeheimnisse sowie personenbezogene Daten, nicht unbefugt offenbaren oder verwerten, auch wenn sie nicht mehr im Dienst sind oder ihre Tätigkeit beendet ist. Dies gilt auch für andere Personen, die durch dienstliche Berichterstattung Kenntnis von den in Satz 1 bezeichneten Tatsachen erhalten. Ein unbefugtes Offenbaren oder Verwerten im Sinne des Satzes 1 liegt insbesondere nicht vor, wenn Tatsachen weitergegeben werden an soweit diese Stellen die Informationen zur Erfüllung ihrer Aufgaben benötigen. Für die bei diesen Stellen beschäftigten Personen gilt die Verschwiegenheitspflicht nach Satz 1 entsprechend. Befindet sich die Stelle in einem anderen Staat, so dürfen die Tatsachen nur dann weitergegeben werden, wenn diese Stelle und die von ihr beauftragten Personen einer dem Satz 1 entsprechenden Verschwiegenheitspflicht unterliegen. Die in Satz 3 Nr. 3 genannten Stellen, die direkt oder indirekt Informationen von zuständigen Stellen anderer Staaten erhalten, dürfen diese nur mit ausdrücklicher Zustimmung der übermittelnden Stellen weiter übermitteln. Im übrigen sind die Vorschriften des § 9 Absatz 5 des Kreditwesengesetzes entsprechend anzuwenden.
+(2) Die bei der Behörde beschäftigten Personen dürfen die ihnen bei ihrer Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse eines nach diesem Gesetz Verpflichteten oder eines Dritten liegt, insbesondere Geschäfts- oder Betriebsgeheimnisse sowie personenbezogene Daten, nicht unbefugt offenbaren oder verwerten, auch wenn sie nicht mehr im Dienst sind oder ihre Tätigkeit beendet ist. Dies gilt auch für andere Personen, die durch dienstliche Berichterstattung Kenntnis von den in Satz 1 bezeichneten Tatsachen erhalten. Ein unbefugtes Offenbaren oder Verwerten im Sinne des Satzes 1 liegt insbesondere nicht vor, wenn Tatsachen weitergegeben werden an
 
-1.
+1. Strafverfolgungsbehörden oder für Straf- und Bußgeldsachen zuständige Gerichte,
 
-2.
+2. kraft Gesetzes oder im öffentlichen Auftrag mit der Überwachung von Unternehmensbeteiligungsgesellschaften, Börsen oder anderen Wertpapiermärkten, des Wertpapierhandels, von Kreditinstituten, Finanzdienstleistungsinstituten, Wertpapierinstituten, AIF-Kapitalverwaltungsgesellschaften oder Versicherungsunternehmen betraute Stellen sowie von diesen beauftragte Personen,
 
-3.
+3. mit der Liquidation oder der Insolvenz einer Unternehmensbeteiligungsgesellschaft befaßte Stellen,
+
+soweit diese Stellen die Informationen zur Erfüllung ihrer Aufgaben benötigen. Für die bei diesen Stellen beschäftigten Personen gilt die Verschwiegenheitspflicht nach Satz 1 entsprechend. Befindet sich die Stelle in einem anderen Staat, so dürfen die Tatsachen nur dann weitergegeben werden, wenn diese Stelle und die von ihr beauftragten Personen einer dem Satz 1 entsprechenden Verschwiegenheitspflicht unterliegen. Die in Satz 3 Nr. 3 genannten Stellen, die direkt oder indirekt Informationen von zuständigen Stellen anderer Staaten erhalten, dürfen diese nur mit ausdrücklicher Zustimmung der übermittelnden Stellen weiter übermitteln. Im übrigen sind die Vorschriften des § 9 Absatz 5 des Kreditwesengesetzes entsprechend anzuwenden.
 
 ### § 22 — Mitteilungen und Bekanntmachungen
 
@@ -220,11 +223,9 @@ Die Unternehmensbeteiligungsgesellschaft kann auf die Anerkennung nur verzichten
 
 (2) Die Behörde macht die Anerkennung, die unanfechtbar gewordene Rücknahme oder den unanfechtbar gewordenen Widerruf der Anerkennung und den Verzicht auf die Anerkennung auf Kosten der Unternehmensbeteiligungsgesellschaft im Bundesanzeiger bekannt.
 
-## Erster Unterabschnitt: Übergangs- und
-Bußgeldvorschriften
+## Erster Unterabschnitt: Übergangs- und Bußgeldvorschriften
 
-### § 23 — Mitteilungspflichten der Aktionäre und Gesellschafter bei
-Anerkennung als Unternehmensbeteiligungsgesellschaft
+### § 23 — Mitteilungspflichten der Aktionäre und Gesellschafter bei Anerkennung als Unternehmensbeteiligungsgesellschaft
 
 (1) Wer im Zeitpunkt der Anerkennung einer offenen Unternehmensbeteiligungsgesellschaft ein Mutterunternehmen dieser Unternehmensbeteiligungsgesellschaft ist oder eine maßgebliche Beteiligung an ihr hält, hat spätestens zwei Monate nach der Bekanntmachung der Anerkennung im Bundesanzeiger der Unternehmensbeteiligungsgesellschaft und der Behörde die Mitteilung nach § 7 Abs. 2 Satz 1 oder 3 zu machen. § 7 Abs. 3 und § 21a Abs. 1 gelten entsprechend.
 
@@ -234,8 +235,7 @@ Anerkennung als Unternehmensbeteiligungsgesellschaft
 
 Hat die Unternehmensbeteiligungsgesellschaft oder ein an ihr beteiligter Gesellschafter einem Unternehmen, an dem die Unternehmensbeteiligungsgesellschaft beteiligt ist, ein Darlehen gewährt oder eine andere einer Darlehensgewährung wirtschaftlich entsprechende Rechtshandlung vorgenommen, ist § 39 Abs. 1 Nr. 5 der Insolvenzordnung nicht anzuwenden.
 
-### § 25 — Übergangsvorschriften für am 1. April 1998 anerkannte
-Unternehmensbeteiligungsgesellschaften
+### § 25 — Übergangsvorschriften für am 1. April 1998 anerkannte Unternehmensbeteiligungsgesellschaften
 
 (1) Dieses Gesetz ist in der vor dem Inkrafttreten des Artikels 7 des Dritten Finanzmarktförderungsgesetzes geltenden Fassung bis zum 31. Dezember 2002 auf Gesellschaften anzuwenden, die bei Inkrafttreten des Artikels 7 des Dritten Finanzmarktförderungsgesetzes bereits als Unternehmensbeteiligungsgesellschaften anerkannt sind.
 
@@ -259,15 +259,15 @@ Eine Unternehmensbeteiligungsgesellschaft, die vor dem 22. Juli 2013 als Unterne
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 7 Abs. 2 oder § 23 Abs. 1 Satz 1 oder Abs. 2 eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
-2.
+2. einer vollziehbaren Anordnung nach § 14 Abs. 2 Satz 2 oder § 21a Abs. 1 zuwiderhandelt,
 
-3.
+3. entgegen § 21 Abs. 1 Satz 1 Nr. 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet oder
 
-4.
+4. entgegen § 21 Abs. 1 Satz 1 Nr. 2 eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht oder
 
-5.
+5. entgegen § 21 Abs. 2 Satz 2 eine Maßnahme nicht duldet.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1 und 2 mit einer Geldbuße bis zu hundertfünfzigtausend Euro, in den Fällen des Absatzes 1 Nr. 3 bis 5 mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
@@ -277,8 +277,7 @@ Eine Unternehmensbeteiligungsgesellschaft, die vor dem 22. Juli 2013 als Unterne
 
 (Änderungsvorschriften)
 
-## Dritter Unterabschnitt: Berlin-Klausel und
-Inkrafttreten
+## Dritter Unterabschnitt: Berlin-Klausel und Inkrafttreten
 
 ### § 32
 

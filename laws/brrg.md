@@ -2,11 +2,24 @@
 
 **Abkürzung:** BRRG
 **Ausfertigungsdatum:** 1957-07-01
-**Stand:** Neugefasst durch Bek. v. 31.3.1999 I 654;
+**Stand:** zuletzt geändert durch Art. 6 Abs. 1 G v. 23.5.2017 I 1228
+**Hinweis:** Neugefasst durch Bek. v. 31.3.1999 I 654;
 
 ---
 
 ### Inhaltsübersicht
+
+| Kapitel I | (weggefallen) |  |
+| --- | --- | --- |
+| Kapitel II |  |  |
+| Vorschriften, die einheitlich und unmittelbar gelten |  |  |
+| Abschnitt I: | Allgemeines | §§ 121 bis 125c |
+| Abschnitt II: | Rechtsweg | §§ 126 und 127 |
+| Abschnitt III: | Rechtsstellung der Beamten und Versorgungsempfänger bei der Umbildung von Körperschaften | §§ 128 bis 133 |
+| Abschnitt IV: | Sonderregelungen für den Spannungs- und Verteidigungsfall | §§ 133a bis 133e |
+| Abschnitt V: | Sonderregelungen für Verwendungen im Ausland | § 133f |
+| Kapitel III |  |  |
+|  | Allgemeine Schlußvorschriften | § 135 |
 
 ## Kapitel I: (weggefallen)
 
@@ -106,6 +119,8 @@ Der Beamte ist entlassen, wenn er zum Berufssoldaten oder zum Soldaten auf Zeit 
 
 3. die einen Rechtszug abschließende Entscheidung mit Begründung
 
+zu übermitteln; ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. Der Erlaß und der Vollzug eines Haftbefehls oder eines Unterbringungsbefehls sind mitzuteilen.
+
 (2) In Verfahren wegen fahrlässig begangener Straftaten werden die in Absatz 1 Satz 1 bestimmten Übermittlungen nur vorgenommen, wenn
 
 1. es sich um schwere Verstöße, namentlich Vergehen der Trunkenheit im Straßenverkehr oder der fahrlässigen Tötung, handelt oder
@@ -148,8 +163,7 @@ Für die Revision gegen das Urteil eines Oberverwaltungsgerichts über eine Klag
 
 2. Die Revision kann außer auf die Verletzung von Bundesrecht darauf gestützt werden, daß das angefochtene Urteil auf der Verletzung von Landesrecht beruht.
 
-## Abschnitt III: Rechtsstellung der Beamten und
-Versorgungsempfänger bei der Umbildung von Körperschaften
+## Abschnitt III: Rechtsstellung der Beamten und Versorgungsempfänger bei der Umbildung von Körperschaften
 
 ### § 128
 
@@ -193,8 +207,7 @@ Ist innerhalb absehbarer Zeit mit einer Umbildung im Sinne des § 128 zu rechnen
 
 Als Körperschaft im Sinne der Vorschriften dieses Abschnittes gelten alle juristischen Personen des öffentlichen Rechts mit Dienstherrnfähigkeit (§ 121).
 
-## Abschnitt IV: Sonderregelungen für den Spannungs- und
-Verteidigungsfall
+## Abschnitt IV: Sonderregelungen für den Spannungs- und Verteidigungsfall
 
 ### § 133a
 
@@ -239,6 +252,8 @@ Ein Ruhestandsbeamter, der das 65. Lebensjahr noch nicht vollendet hat, kann fü
 3. Dienstkleidung zu tragen,
 
 4. über die regelmäßige Arbeitszeit hinaus ohne besondere Vergütung Dienst zu tun.
+
+In den Fällen der Nummer 4 wird für die Mehrbeanspruchung ein Freizeitausgleich nur gewährt, soweit es die dienstlichen Erfordernisse gestatten.
 
 (3) Der Dienstherr hat darauf hinzuwirken, daß die erforderlichen Maßnahmen zum Schutz und zur Fürsorge für die gemäß Absatz 1 verwendeten Beamten getroffen werden.
 

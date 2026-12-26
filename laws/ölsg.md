@@ -34,7 +34,11 @@
 
 2. das Verfahren bei der Ausstellung und Einziehung der Bescheinigung.
 
+In einer Rechtsverordnung nach Satz 1 Nummer 2 können insbesondere die Mitteilungspflichten des Eigentümers eines Seeschiffes im Verfahren der Ausstellung der Bescheinigung, auch hinsichtlich nach Ausstellung eintretender Umstände, und im Verfahren der Einziehung der Bescheinigung geregelt werden.
+
 ### § 3 — Mitführen der Bescheinigungen; Festhalten des Schiffes
+
+(1) Der eingetragene Eigentümer eines Schiffes nach Artikel VII Absatz 1 des Haftungsübereinkommens von 1992, auch in Verbindung mit § 1 Absatz 2, hat sicherzustellen, dass die Öl-Pflichtversicherungsbescheinigung 1992 an Bord mitgeführt wird. Der eingetragene Eigentümer eines Schiffes nach Artikel 7 Absatz 1 des Bunkeröl-Übereinkommens, auch in Verbindung mit § 1 Absatz 2, hat sicherzustellen, dass die Bunkeröl-Pflichtversicherungsbescheinigung an Bord mitgeführt wird. Der Schiffsführer eines Schiffes ist verpflichtet, die Öl-Pflichtversicherungsbescheinigung 1992 und die Bunkeröl-Pflichtversicherungsbescheinigung an Bord mitzuführen und diese der zuständigen Behörde auf Verlangen vorzuweisen. Die Sätze 1 und 3 gelten auch für die Bescheinigung nach Artikel VII Absatz 12 des Haftungsübereinkommens von 1992. Die Sätze 2 und 3 gelten auch für die Bescheinigung nach Artikel 7 Absatz 14 des Bunkeröl-Übereinkommens.
 
 (2) Die zuständige Behörde kann in den Betriebs- und Geschäftsräumen des Schiffes Kontrollen nach Maßgabe von § 8 des Seeaufgabengesetzes durchführen, um die Einhaltung der Pflichten nach Absatz 1 zu überwachen.
 
@@ -74,11 +78,15 @@
 
 4. auf die dem Fonds nach dem Zusatzfondsübereinkommen von 2003 zustehenden Beiträge
 
+ist der Rechtsweg zu den ordentlichen Gerichten gegeben, soweit sich nicht aus Artikel 7 Abs. 3 Satz 1 des Fondsübereinkommens von 1992 oder aus Artikel 7 des Zusatzfondsübereinkommens von 2003 etwas anderes ergibt.
+
 (2) Für Streitigkeiten wegen der Ansprüche
 
 1. auf Schadenersatz oder Ersatz von Aufwendungen wegen Verschmutzungsschäden nach Artikel III, IV und VII Abs. 8 des Haftungsübereinkommens von 1992, nach Artikel 3, 4, 5 und 7 Abs. 10 des Bunkeröl-Übereinkommens oder nach § 1 Abs. 2 und
 
 2. auf Entschädigung nach Artikel 4 des Fondsübereinkommens von 1992 oder nach Artikel 4 des Zusatzfondsübereinkommens von 2003
+
+ist auch das Gericht zuständig, in dessen Bezirk das schädigende Ereignis oder der Verschmutzungsschaden eingetreten ist oder Schutzmaßnahmen im Sinne von Artikel I Nr. 7 des Haftungsübereinkommens von 1992 oder Artikel 1 Nr. 9 des Bunkeröl-Übereinkommens ergriffen oder angeordnet worden sind.
 
 (3) Ist der Verschmutzungsschaden in der ausschließlichen Wirtschaftszone der Bundesrepublik Deutschland verursacht worden oder sind dort Schutzmaßnahmen im Sinne von Artikel I Nummer 7 des Haftungsübereinkommens von 1992 oder Artikel 1 Nummer 7 des Bunkeröl-Übereinkommens ergriffen oder angeordnet worden und ist ein anderer Gerichtsstand nicht begründet, so ist das Gericht örtlich zuständig, in dessen Bezirk die Hamburg Port Authority ihren Sitz hat.
 

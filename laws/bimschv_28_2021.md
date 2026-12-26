@@ -2,7 +2,7 @@
 
 **Abkürzung:** BImSchV 28 2021
 **Ausfertigungsdatum:** 2021-07-21
-**Stand:** Ersetzt V 2129-8-28-1 v. 20.4.2004 I 614, 1423 (BImSchV 28 2004)
+**Hinweis:** Ersetzt V 2129-8-28-1 v. 20.4.2004 I 614, 1423 (BImSchV 28 2004)
 
 ---
 
@@ -98,7 +98,15 @@ Marktüberwachungsbehörden im Sinne des Artikels 3 Nummer 58 der Verordnung (EU
 
 12. entgegen Artikel 12 Absatz 1 Unterabsatz 2, Artikel 27 Absatz 1 Unterabsatz 1 oder Artikel 40 Absatz 1 Buchstabe a eine Unterrichtung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
 
-12a. entgegen Artikel 13 Absatz 2 a)Buchstabe a,b)Buchstabe b in Verbindung mit Artikel 11 Absatz 4 oderc)Buchstabe c in Verbindung mit Artikel 32 Absatz 1 in Verbindung mit Artikel 4 in Verbindung mit Anhang III Nummer 1.2 der Durchführungsverordnung (EU) 2017/656 Buchstabe a, Buchstabe b in Verbindung mit Artikel 11 Absatz 4 oder Buchstabe c in Verbindung mit Artikel 32 Absatz 1 in Verbindung mit Artikel 4 in Verbindung mit Anhang III Nummer 1.2 der Durchführungsverordnung (EU) 2017/656 eine dort genannte Überprüfung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
+12a. entgegen Artikel 13 Absatz 2
+
+a) Buchstabe a,
+
+b) Buchstabe b in Verbindung mit Artikel 11 Absatz 4 oder
+
+c) Buchstabe c in Verbindung mit Artikel 32 Absatz 1 in Verbindung mit Artikel 4 in Verbindung mit Anhang III Nummer 1.2 der Durchführungsverordnung (EU) 2017/656
+
+eine dort genannte Überprüfung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
 
 13. entgegen Artikel 14 Absatz 1 einen Motor auf dem Markt bereitstellt,
 

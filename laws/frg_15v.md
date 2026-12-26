@@ -1,5 +1,4 @@
-# Verordnung über die Anerkennung von Systemen und Einrichtungen der
-sozialen Sicherheit als gesetzliche Rentenversicherungen
+# Verordnung über die Anerkennung von Systemen und Einrichtungen der sozialen Sicherheit als gesetzliche Rentenversicherungen
 
 **Abkürzung:** FRG§15V
 **Ausfertigungsdatum:** 1960-11-11
@@ -15,7 +14,13 @@ Auf Grund des § 15 Abs. 3 des Fremdrentengesetzes in der Fassung des Fremdrente
 
 Als gesetzliche Rentenversicherungen werden anerkannt
 
-1. die in der Sowjetischen Besatzungszone Deutschlands und im Sowjetsektor von Berlin bestehenden Systeme der Sozialversicherung für den Fall der Invalidität und des Alters sowie zugunsten der Hinterbliebenen, soweit die Zugehörigkeit zu diesen Systemen beruht aufa)der Pflichtversicherung oder b)der freiwilligen Versicherung, mit der eine Pflichtversicherung oder eine bei der Sozialversicherung begonnene Selbstversicherung fortgesetzt wird, der Pflichtversicherung oder der freiwilligen Versicherung, mit der eine Pflichtversicherung oder eine bei der Sozialversicherung begonnene Selbstversicherung fortgesetzt wird, und Träger der Versicherung die Deutsche Versicherungsanstalt oder die Vereinigte Großberliner Versicherungsanstalt ist,
+1. die in der Sowjetischen Besatzungszone Deutschlands und im Sowjetsektor von Berlin bestehenden Systeme der Sozialversicherung für den Fall der Invalidität und des Alters sowie zugunsten der Hinterbliebenen, soweit die Zugehörigkeit zu diesen Systemen beruht auf
+
+a) der Pflichtversicherung oder
+
+b) der freiwilligen Versicherung, mit der eine Pflichtversicherung oder eine bei der Sozialversicherung begonnene Selbstversicherung fortgesetzt wird,
+
+und Träger der Versicherung die Deutsche Versicherungsanstalt oder die Vereinigte Großberliner Versicherungsanstalt ist,
 
 2. das System der ungarischen Rechtsanwaltsversicherung nach dem Gesetz über die Landes-Versorgungs- und Pensionsanstalt für Rechtsanwälte vom 1. August 1908 (Ungarische Reichsgesetzsammlung, Ausgabe in deutscher Sprache, 1908 S. 1700) und dem Gesetz über die Landes-Versorgungs- und Pensionsanstalt der Rechtsanwälte vom 29. Dezember 1934 (Ungarische Reichsgesetzsammlung, Ausgabe in deutscher Sprache, 1934 S. 289),
 
@@ -44,3 +49,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 Diese Verordnung tritt mit Wirkung vom 1. Januar 1959 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Justiz Der Bundesminister für Arbeit und Sozialordnung

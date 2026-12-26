@@ -17,11 +17,19 @@ Diese Anordnung gilt für alle Gebäude, Gebäudeteile und Grundstücke, die dem
 
 (1) Zutritt zu den Gebäuden, Gebäudeteilen und Grundstücken nach § 1 haben
 
-1. a)die Mitglieder des Bundesrates und die Bevollmächtigten der Länder sowie die Beauftragten der Landesregierungen, b)die Mitglieder des Deutschen Bundestages, c)die Mitglieder der Bundesregierung, die Mitglieder des Bundesrates und die Bevollmächtigten der Länder sowie die Beauftragten der Landesregierungen, die Mitglieder des Deutschen Bundestages, die Mitglieder der Bundesregierung,
+1. a) die Mitglieder des Bundesrates und die Bevollmächtigten der Länder sowie die Beauftragten der Landesregierungen,
 
-2. auf Grund ihres Dienstausweises die Beschäftigten des Sekretariats des Bundesrates und der Verwaltung des Deutschen Bundestages,
+b) die Mitglieder des Deutschen Bundestages,
 
-3. auf Grund ihres Hausausweises des Deutschen Bundestages die Beschäftigten der Fraktionen des Deutschen Bundestages,
+c) die Mitglieder der Bundesregierung,
+
+2. auf Grund ihres Dienstausweises
+
+die Beschäftigten des Sekretariats des Bundesrates und der Verwaltung des Deutschen Bundestages,
+
+3. auf Grund ihres Hausausweises des Deutschen Bundestages
+
+die Beschäftigten der Fraktionen des Deutschen Bundestages,
 
 4. Personen, die über einen Hausausweis des Bundesrates verfügen.
 
@@ -33,11 +41,15 @@ Diese Anordnung gilt für alle Gebäude, Gebäudeteile und Grundstücke, die dem
 
 3. einen Jahrespresseausweis des Deutschen Bundestages, eine Jahresakkreditierung des Presse- und Informationsamtes der Bundesregierung oder eine Tagesakkreditierung des Bundesrates
 
+verfügen.
+
 (3) Andere Einzelbesucher erhalten Zutritt auf Grund
 
 1. eines Besucherscheins, der zu einem einmaligen befristeten Zutritt berechtigt, an der Pforte ausgegeben wird und nach Beendigung des Besuches wieder dort abzugeben ist,
 
 2. einer Besucherkarte ("Einlasskarte") des Besucherdienstes, soweit nicht der Besucherdienst in anderer Weise den Zutritt gestattet hat.
+
+Diese Personen haben ihre Identität - soweit diese nicht zweifelsfrei bekannt ist - nachzuweisen. Befinden sie sich ständig in Begleitung von Zutrittsberechtigten nach Absatz 1 Nr. 1 Buchstabe a oder von Beschäftigten des Sekretariats des Bundesrates, so kann von der Ausgabe eines Besucherscheins oder einer Besucherkarte abgesehen werden.
 
 (4) Besuchergruppen erhalten Zutritt in Begleitung von mit ihrer Betreuung beauftragten Beschäftigten des Sekretariats des Bundesrates. Diese haben mit dem Pfortendienst und, sofern die Besuchergruppe geleitet wird, mit deren Leitung sicherzustellen, dass nur den Angehörigen der jeweiligen Besuchergruppe Zutritt gewährt wird.
 
@@ -89,9 +101,17 @@ Diese Anordnung gilt für alle Gebäude, Gebäudeteile und Grundstücke, die dem
 
 (1) Zum Ordnungspersonal des Bundesrates gehören
 
-1. a)die Beschäftigten des Pfortendienstes, b)die Beschäftigten des Besucherdienstes und die zu ihrer Unterstützung eingesetzten Beschäftigten des Servicebereichs der Verwaltung, c)die Sicherheitsbeauftragte oder der Sicherheitsbeauftragte, die Beschäftigten des Pfortendienstes, die Beschäftigten des Besucherdienstes und die zu ihrer Unterstützung eingesetzten Beschäftigten des Servicebereichs der Verwaltung, die Sicherheitsbeauftragte oder der Sicherheitsbeauftragte,
+1. a) die Beschäftigten des Pfortendienstes,
 
-2. an Sitzungstagen des Bundesrates oder seiner Ausschüsse auch die zum Sitzungsdienst eingeteiltena)Beschäftigten des Parlamentsdienstes oder der Ausschussbüros, b)Beschäftigten des Servicebereichs der Verwaltung. Beschäftigten des Parlamentsdienstes oder der Ausschussbüros, Beschäftigten des Servicebereichs der Verwaltung.
+b) die Beschäftigten des Besucherdienstes und die zu ihrer Unterstützung eingesetzten Beschäftigten des Servicebereichs der Verwaltung,
+
+c) die Sicherheitsbeauftragte oder der Sicherheitsbeauftragte,
+
+2. an Sitzungstagen des Bundesrates oder seiner Ausschüsse auch die zum Sitzungsdienst eingeteilten
+
+a) Beschäftigten des Parlamentsdienstes oder der Ausschussbüros,
+
+b) Beschäftigten des Servicebereichs der Verwaltung.
 
 (2) Bei Gefahr im Verzug sind alle Beschäftigten des Sekretariats des Bundesrates berechtigt, die Aufgaben des Ordnungspersonals wahrzunehmen.
 

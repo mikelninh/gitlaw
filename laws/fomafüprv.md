@@ -39,7 +39,15 @@ Auf Grund des § 53 Absatz 3 in Verbindung mit Absatz 1 und 2 des Berufsbildungs
 
 1. im Besitz einer gültigen Fahrerlaubnis der Klasse T oder einer vergleichbaren Fahrerlaubnis ist und
 
-2. über a)eine mit Erfolg abgelegte Abschlussprüfung im staatlich anerkannten Ausbildungsberuf „Forstwirt/Forstwirtin“ oderb)eine mit Erfolg abgelegte Abschlussprüfung in einem anderen staatlich anerkannten Ausbildungsberuf und danach eine mindestens zweijährige einschlägige Berufspraxis in Betrieben und Unternehmen der Forstwirtschaft oderc)eine mindestens fünfjährige einschlägige Berufspraxis in Betrieben und Unternehmen der Forstwirtschaftverfügt. eine mit Erfolg abgelegte Abschlussprüfung im staatlich anerkannten Ausbildungsberuf „Forstwirt/Forstwirtin“ oder eine mit Erfolg abgelegte Abschlussprüfung in einem anderen staatlich anerkannten Ausbildungsberuf und danach eine mindestens zweijährige einschlägige Berufspraxis in Betrieben und Unternehmen der Forstwirtschaft oder eine mindestens fünfjährige einschlägige Berufspraxis in Betrieben und Unternehmen der Forstwirtschaft
+2. über
+
+a) eine mit Erfolg abgelegte Abschlussprüfung im staatlich anerkannten Ausbildungsberuf „Forstwirt/Forstwirtin“ oder
+
+b) eine mit Erfolg abgelegte Abschlussprüfung in einem anderen staatlich anerkannten Ausbildungsberuf und danach eine mindestens zweijährige einschlägige Berufspraxis in Betrieben und Unternehmen der Forstwirtschaft oder
+
+c) eine mindestens fünfjährige einschlägige Berufspraxis in Betrieben und Unternehmen der Forstwirtschaft
+
+verfügt.
 
 (2) Abweichend von den in Absatz 1 Nummer 2 genannten Voraussetzungen kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben worden sind, die die Zulassung zur Prüfung rechtfertigen.
 
@@ -167,12 +175,71 @@ Auf Antrag kann die zuständige Stelle den Prüfling von der Prüfung einzelner 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 8 Absatz 4)
+### Anlage 1 — (zu § 8 Absatz 4) Muster
+
+(Fundstelle: BGBl. I 2009, 2168)
+
+...............................................................................
+
+(Bezeichnung der zuständigen Stelle)
+
+Zeugnis
+
+über die Prüfung zum anerkannten Abschluss Geprüfter Forstmaschinenführer/Geprüfte Forstmaschinenführerin
+
+| Herr/Frau ................................................................ |  |
+| --- | --- |
+| geboren am ............................................................................ | in ............................................................................ |
+| hat am ............................................................................ | die Prüfung zum anerkannten Abschluss |
+
+Geprüfter Forstmaschinenführer/ Geprüfte Forstmaschinenführerin
 
 nach der Verordnung über die Anforderungen in der Prüfung zum anerkannten Abschluss Geprüfter Forstmaschinenführer/Geprüfte Forstmaschinenführerin vom 23. Juli 2009 (BGBl. I S. 2165)
 
 bestanden.
 
-### Anlage 2 — (zu § 8 Absatz 4)
+Datum .................................................................... ............
+
+Unterschrift(en) ......................................................... .........
+
+(Siegel der zuständigen Stelle)
+
+### Anlage 2 — (zu § 8 Absatz 4) Muster
+
+(Fundstelle: BGBl. I 2009, 2169)
+
+...............................................................................
+
+(Bezeichnung der zuständigen Stelle)
+
+Zeugnis
+
+über die Prüfung zum anerkannten Abschluss Geprüfter Forstmaschinenführer/Geprüfte Forstmaschinenführerin
+
+| Herr/Frau ................................................................ |  |
+| --- | --- |
+| geboren am ............................................................................ | in ............................................................................ |
+| hat am ............................................................................ | die Prüfung zum anerkannten Abschluss |
+
+Geprüfter Forstmaschinenführer/ Geprüfte Forstmaschinenführerin
 
 nach der Verordnung über die Anforderungen in der Prüfung zum anerkannten Abschluss Geprüfter Forstmaschinenführer/Geprüfte Forstmaschinenführerin vom 23. Juli 2009 (BGBl. I S. 2165) mit folgenden Ergebnissen bestanden/nicht bestanden:
+
+| Gesamtleistung |  | Note |  |
+| --- | --- | --- | --- |
+| Prüfungsteile |  |  |  |
+| 1. | Umweltverträglicher Einsatz von Forsttechnik und Einsatzorganisation |  | Note |
+|  | a) Arbeitsprojekt | Note |  |
+|  | b) Schriftliche Prüfung | Note |  |
+| 2. | Fällen und Aufarbeiten bei der hochmechanisierten Holzernte |  | Note |
+| 3. | Bringung von Holz, sonstige hochmechanisierte Verfahren |  | Note |
+|  | a) Arbeitsaufgabe 1 | Note |  |
+|  | b) Arbeitsaufgabe 2 | Note |  |
+
+(Im Fall des § 7: „Herr/Frau … wurde nach § 7 der oben genannten Verordnung im Hinblick auf die am .................... in .................... vor .................... abgelegte Prüfung .................... in dem Prüfungsteil .................... freigestellt. “)
+
+Datum .................................................................... .............
+
+Unterschrift(en) ......................................................... .........
+
+(Siegel der zuständigen Stelle)

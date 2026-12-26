@@ -2,7 +2,7 @@
 
 **Abkürzung:** BImSchV 13 2021
 **Ausfertigungsdatum:** 2021-07-06
-**Stand:** Ersetzt V 2129-8-13-2 v. 2.5.2013 I 1021, 1023, 3754 (BImSchV 13 2013)
+**Hinweis:** Ersetzt V 2129-8-13-2 v. 2.5.2013 I 1021, 1023, 3754 (BImSchV 13 2013)
 
 ---
 
@@ -58,7 +58,19 @@
 
 1. die Produkte land- oder forstwirtschaftlichen Ursprungs aus pflanzlichem Material oder Teilen davon, soweit sie zur Nutzung ihres Energieinhalts verwendet werden, und
 
-2. nachstehende Abfälle, wenn die erzeugte Wärme genutzt wird: a)pflanzliche Abfälle aus der Land- und Forstwirtschaft,b)pflanzliche Abfälle aus der Nahrungsmittelindustrie,c)natürliche, nicht gefährliche Hölzer aus der Landschaftspflege, wenn sie aufgrund ihrer stofflichen Beschaffenheit mit den Hölzern aus der Forstwirtschaft vergleichbar sind,d)faserige pflanzliche Abfälle und Ablaugen aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden,e)Korkabfälle,f)Holzabfälle; hiervon ausgenommen sind Holzabfälle, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, insbesondere Holzabfälle aus Bau- und Abbruchabfällen. pflanzliche Abfälle aus der Land- und Forstwirtschaft, pflanzliche Abfälle aus der Nahrungsmittelindustrie, natürliche, nicht gefährliche Hölzer aus der Landschaftspflege, wenn sie aufgrund ihrer stofflichen Beschaffenheit mit den Hölzern aus der Forstwirtschaft vergleichbar sind, faserige pflanzliche Abfälle und Ablaugen aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden, Korkabfälle, Holzabfälle; hiervon ausgenommen sind Holzabfälle, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, insbesondere Holzabfälle aus Bau- und Abbruchabfällen.
+2. nachstehende Abfälle, wenn die erzeugte Wärme genutzt wird:
+
+a) pflanzliche Abfälle aus der Land- und Forstwirtschaft,
+
+b) pflanzliche Abfälle aus der Nahrungsmittelindustrie,
+
+c) natürliche, nicht gefährliche Hölzer aus der Landschaftspflege, wenn sie aufgrund ihrer stofflichen Beschaffenheit mit den Hölzern aus der Forstwirtschaft vergleichbar sind,
+
+d) faserige pflanzliche Abfälle und Ablaugen aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden,
+
+e) Korkabfälle,
+
+f) Holzabfälle; hiervon ausgenommen sind Holzabfälle, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, insbesondere Holzabfälle aus Bau- und Abbruchabfällen.
 
 (5) „Brennstoffbezogener Nettowirkungsgrad“ im Sinne dieser Verordnung ist das Verhältnis der Summe von elektrischer oder mechanischer Nettoleistung und von der nutzbaren Nettowärmeleistung zur Feuerungswärmeleistung.
 
@@ -142,6 +154,8 @@ Emissionsgrenzwerte beziehen sich auf einen Volumengehalt an Sauerstoff im Abgas
 
 2. als bestehende Anlage durch eine oder mehrere neue Feuerungsanlagen derart erweitert,
 
+dass ihre Abgase unter Berücksichtigung technischer und wirtschaftlicher Faktoren nach Beurteilung der zuständigen Behörde gemeinsam über einen Schornstein abgeleitet werden können, so gilt die von solchen Feuerungsanlagen gebildete Kombination als eine einzige Feuerungsanlage; die Feuerungswärmeleistung dieser Feuerungsanlage ergibt sich durch Addition der Feuerungswärmeleistungen der gesonderten Feuerungsanlagen. Die Behörde kann von der Addition nach Satz 1 im Einzelfall absehen, wenn der Betreiber plausible Gründe benennt, die der Addition entgegenstehen.
+
 (3) Für die Berechnung der Feuerungswärmeleistung einer in den Absätzen 1 und 2 genannten Kombination gesonderter Feuerungsanlagen werden einzelne Feuerungsanlagen mit einer Feuerungswärmeleistung von weniger als 15 MW nicht berücksichtigt. Die Grenzwerte dieser Verordnung sind bei diesen Anlagen nicht anzuwenden.
 
 (4) Leitet ein Teil einer Feuerungsanlage, die die Voraussetzungen von Absatz 1 oder 2 erfüllt, seine Abgase über einen oder mehrere gesonderte Schornsteinzüge oder Rauchgaskanäle im Schornstein ab und ist er im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb, kann dieser Teil der Feuerungsanlage für die Zwecke dieser Verordnung gesondert betrachtet werden. In Fällen dieser Art werden die durch jeden dieser Schornsteinzüge oder Rauchgaskanäle abgeleiteten Emissionen des Anlagenteils gesondert überwacht und die zugehörigen Betriebsstunden erfasst. Der Betreiber einer Feuerungsanlage nach Satz 1 hat jeweils bis zum 31. März eines Jahres einen Nachweis über die Einhaltung der Betriebszeit zu führen und der zuständigen Behörde auf Verlangen vorzulegen.
@@ -156,9 +170,15 @@ Emissionsgrenzwerte beziehen sich auf einen Volumengehalt an Sauerstoff im Abgas
 
 (3) Großfeuerungsanlagen, die nach dem 6. Januar 2014 in Betrieb gegangen sind oder gehen, sind bei Einsatz von festen oder flüssigen Brennstoffen oder bei Einsatz von Biobrennstoffen so zu errichten und zu betreiben, dass kein Jahresmittelwert die folgenden Emissionsgrenzwerte von Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, überschreitet:
 
-1. bei Anlagen mit einer Feuerungswärmeleistung von 50 MW bis 100 MW:250 mg/m³;
+1.
 
-2. bei Anlagen mit einer Feuerungswärmeleistung von mehr als 100 MW:100 mg/m³.
+| bei Anlagen mit einer Feuerungswärmeleistung von 50 MW bis 100 MW: | 250 mg/m³; |
+| --- | --- |
+
+2.
+
+| bei Anlagen mit einer Feuerungswärmeleistung von mehr als 100 MW: | 100 mg/m³. |
+| --- | --- |
 
 (4) Die Anforderungen der Absätze 2 und 3 gelten nicht für Großfeuerungsanlagen,
 
@@ -193,6 +213,8 @@ Wird eine Feuerungsanlage wesentlich geändert, sind die Anforderungen dieses Un
 1. die Anlagenteile und Verfahrensschritte, die geändert werden sollen, sowie
 
 2. die Anlagenteile und Verfahrensschritte, auf die sich die Änderung auswirken wird.
+
+Für die Bestimmung, welche Anforderungen anzuwenden sind, ist die Gesamtleistung der Feuerungsanlage nach erfolgter wesentlicher Änderung maßgeblich.
 
 ### § 9 — Anlagen zur Abscheidung und Kompression von Kohlendioxid
 
@@ -282,6 +304,8 @@ Der Betreiber hat vor der Inbetriebnahme einer Anlage für die Messungen zur Fes
 
 3. die zur Beurteilung des ordnungsgemäßen Betriebs erforderlichen Betriebsgrößen, insbesondere Leistung, Abgastemperatur, Abgasvolumenstrom, Feuchtegehalt, Wasserstoffgehalt und Druck.
 
+Der Betreiber hat hierzu die Anlagen vor der Inbetriebnahme mit geeigneten Mess- und Auswerteeinrichtungen auszurüsten.
+
 (2) Messeinrichtungen für den Feuchtegehalt sind nicht notwendig, soweit das Abgas vor der Ermittlung der Massenkonzentration der Emissionen getrocknet wird. Ergibt sich aufgrund der Bauart und Betriebsweise von Nass-Abgasentschwefelungsanlagen infolge des Sättigungszustandes des Abgases und der konstanten Abgastemperatur, dass der Feuchtegehalt im Abgas an der Messstelle einen konstanten Wert annimmt, soll die zuständige Behörde auf die kontinuierliche Messung des Feuchtegehalts verzichten und die Verwendung des in periodischen Messungen ermittelten Wertes zulassen. In diesem Fall hat der Betreiber Nachweise über das Vorliegen der vorgenannten Voraussetzungen bei der Kalibrierung zu führen und der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat die Nachweise nach der Kalibrierung fünf Jahre lang aufzubewahren.
 
 (3) Die Gesamtstaubemission ist ohne Beitrag des Schwefeltrioxids zum Messwert auszuweisen.
@@ -293,6 +317,8 @@ Der Betreiber hat vor der Inbetriebnahme einer Anlage für die Messungen zur Fes
 (6) Zur Feststellung des Schwefelabscheidegrades sind die Messwerte der Emissionen an Schwefeldioxid und Schwefeltrioxid im Abgas sowie der nach § 13 ermittelte Wert des Schwefelgehalts im eingesetzten Brennstoff heranzuziehen. Die zuständige Behörde bestimmt näher, wie nachgewiesen wird, dass die Schwefelabscheidegrade als Tagesmittelwert eingehalten werden.
 
 ### § 18 — Ausnahmen vom Erfordernis kontinuierlicher Messungen
+
+(1) Die zuständige Behörde kann bei Feuerungsanlagen mit einer Lebensdauer von weniger als 10 000 Betriebsstunden beschließen, von den kontinuierlichen Messungen gemäß § 17 Absatz 1 abzusehen.
 
 (2) Abweichend von § 17 Absatz 1 sind bei Feuerungsanlagen, die ausschließlich mit Erdgas, Wasserstoff oder Flüssiggas betrieben werden, kontinuierliche Messungen zur Feststellung der Emissionen an Gesamtstaub nicht erforderlich.
 
@@ -309,6 +335,8 @@ Der Betreiber hat vor der Inbetriebnahme einer Anlage für die Messungen zur Fes
 1. die Emissionen nach § 5 Absatz 2 und nach § 28 Absatz 1 Satz 2 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b oder nach § 29 Absatz 1 Satz 2 Nummer 2 Buchstabe b oder nach § 42 Absatz 1 Satz 2 Nummer 1 Buchstabe b für Quecksilber und seine Verbindungen weniger als 50 Prozent der Emissionsgrenzwerte betragen und
 
 2. sich aus den periodischen Messungen ergibt, dass die jeweils geltenden Emissionsgrenzwerte für den Jahresmittelwert und den Tagesmittelwert sicher eingehalten werden.
+
+In diesem Fall hat der Beteiber periodische Messungen nach § 20 Absatz 3 durchführen zu lassen sowie Nachweise über die Korrelation zwischen den Prüfungen und den Emissionsgrenzwerten zu führen und der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat die Nachweise nach dem Ende des Nachweiszeitraums jeweils fünf Jahre lang aufzubewahren. Bei Feuerungsanlagen für den alleinigen Einsatz von naturbelassenem Holz, das den Anforderungen der DIN EN 17225, Ausgabe September 2014, genügt, sind Quecksilbermessungen nicht erforderlich.
 
 (8) Für die Überwachung der im Jahresmittel einzuhaltenden Emissionsgrenzwerte nach § 28 Absatz 3 Nummer 2 Buchstabe a für Quecksilber und seine Verbindungen, angegeben als Quecksilber, kann auf Antrag des Betreibers alternativ zur kontinuierlichen Messung der Einsatz eines anderen geeigneten, validierten Verfahrens erfolgen. Die Überwachung der im Tagesmittel und der im Halbstundenmittel einzuhaltenden Emissionsgrenzwerte für Quecksilber und seine Verbindungen, angegeben als Quecksilber, durch kontinuierliche Messung nach § 17 Absatz 1 Satz 1 Nummer 1 bleibt unberührt.
 
@@ -342,6 +370,8 @@ Der Betreiber hat vor der Inbetriebnahme einer Anlage für die Messungen zur Fes
 
 (4) Der Betreiber hat die Messungen nach Absatz 1 durchführen zu lassen, wenn die Anlage mit der höchsten Leistung betrieben wird, für die sie bei den während der Messung verwendeten Einsatzstoffen für den Dauerbetrieb zugelassen ist. Ist ein Betrieb mit der höchsten Leistung in begründeten Einzelfällen während der Messung nicht mit verhältnismäßigem Aufwand möglich, erfolgt die Messung unter repräsentativen Betriebsbedingungen. Bei Verbrennungsmotoranlagen sind die Emissionen auch im Teillastbetrieb nach Maßgabe der zuständigen Behörde zu ermitteln. Bei Anlagen mit überwiegend zeitlich veränderlichen Betriebsbedingungen sind Messungen in ausreichender Zahl und unter Einschluss von Betriebsbedingungen, die erfahrungsgemäß zu den höchsten Emissionen führen können, durchzuführen. Näheres bestimmt die zuständige Behörde.
 
+(5) Zur Überwachung der Anforderungen nach § 28 Absatz 1 Satz 2 Nummer 4 Buchstabe c, § 29 Absatz 1 Satz 2 Nummer 4 Buchstabe b, § 30 Absatz 1 Satz 2 Nummer 4, § 32 Absatz 1 Satz 2 Nummer 4 Buchstabe d, § 42 Absatz 1 Satz 2 Nummer 3 und § 49 Absatz 1 Satz 2 Nummer 3 ist die Probenahmedauer in Abhängigkeit des Probenahmeverfahrens und des Probenahmegeräts festzulegen. Dabei ist die Dauer der Probenahme mindestens auf einen Wert festzusetzen, der garantiert, dass die jeweils maßgebliche Nachweisgrenze überschritten wird. Für die in Anlage 2 Nummer 4 und 5 und die in Anlage 3 genannten Stoffe soll die Bestimmungsgrenze des eingesetzten Analyseverfahrens nicht über 0,005 ng/m³ Abgas liegen.
+
 (6) Wiederholungsmessungen zur Überprüfung der Anforderungen nach § 28 Absatz 1 Satz 2 Nummer 4 Buchstabe c, § 29 Absatz 1 Satz 2 Nummer 4 Buchstabe b, § 30 Absatz 1 Satz 2 Nummer 4, § 42 Absatz 1 Satz 2 Nummer 3 und § 49 Absatz 1 Satz 2 Nummer 3 sind nicht erforderlich, wenn durch regelmäßige Kontrollen der Brennstoffe nach § 13 und des bestimmungsgemäßen Betriebs der Abgasreinigungseinrichtungen nach Absatz 7 zuverlässig nachgewiesen ist, dass die Emissionen weniger als 50 Prozent der Emissionsgrenzwerte betragen. § 13 Absatz 4 bleibt unberührt. Satz 1 gilt nicht bei einer wesentlichen Änderung der Abgasreinigungseinrichtung.
 
 (7) Wird zur Minderung der Emission eines Schadstoffs, dessen Emission durch periodische Messung überwacht wird, eine Abgasreinigungseinrichtung eingesetzt, hat der Betreiber Nachweise über ihren dauerhaften emissionsmindernden Betrieb zu führen und der zuständigen Behörde zusammen mit den Ergebnissen der Einzelmessung für den entsprechenden Schadstoff auf Verlangen vorzulegen.
@@ -357,6 +387,8 @@ Der Betreiber hat vor der Inbetriebnahme einer Anlage für die Messungen zur Fes
 3. das verwendete Messverfahren und
 
 4. die Betriebsbedingungen, die für die Beurteilung der Messergebnisse von Bedeutung sind
+
+und soll dem Anhang A der VDI 4220 Blatt 2 (Ausgabe November 2018) entsprechen.
 
 (2) Die Emissionsgrenzwerte gelten als eingehalten, wenn kein Ergebnis einer periodischen Messung den jeweils geltenden Emissionsgrenzwert überschreitet.
 
@@ -376,7 +408,23 @@ Der Betreiber hat vor der Inbetriebnahme einer Anlage für die Messungen zur Fes
 
 6. die jährlichen Betriebsstunden der Feuerungsanlage,
 
-7. den jährlichen Gesamtenergieeinsatz, in Terajoule pro Jahr, bezogen auf den unteren Heizwert, aufgeschlüsselt nach den folgenden Brennstoffkategorien: a)Steinkohle,b)Braunkohle,c)Biobrennstoffe,d)Torf,e)andere feste Brennstoffe mit genauer Angabe der Bezeichnung des festen Brennstoffs,f)flüssige Brennstoffe,g)Erdgas,h)sonstige Gase mit genauer Angabe der Bezeichnung des Gases, Steinkohle, Braunkohle, Biobrennstoffe, Torf, andere feste Brennstoffe mit genauer Angabe der Bezeichnung des festen Brennstoffs, flüssige Brennstoffe, Erdgas, sonstige Gase mit genauer Angabe der Bezeichnung des Gases,
+7. den jährlichen Gesamtenergieeinsatz, in Terajoule pro Jahr, bezogen auf den unteren Heizwert, aufgeschlüsselt nach den folgenden Brennstoffkategorien:
+
+a) Steinkohle,
+
+b) Braunkohle,
+
+c) Biobrennstoffe,
+
+d) Torf,
+
+e) andere feste Brennstoffe mit genauer Angabe der Bezeichnung des festen Brennstoffs,
+
+f) flüssige Brennstoffe,
+
+g) Erdgas,
+
+h) sonstige Gase mit genauer Angabe der Bezeichnung des Gases,
 
 8. für Feuerungsanlagen, die schwefelreiche einheimische feste Brennstoffe einsetzen, den Schwefelgehalt dieser Brennstoffe und den erzielten Schwefelabscheidegrad, gemittelt über jeden Monat; Feuerungsanlagen, auf die § 28 Absatz 5 oder 10 anzuwenden ist, berichten zusätzlich den Jahresbetriebswert des Entschwefelungsgrades der Rauchgasentschwefelungseinrichtung und im ersten Jahr der Anwendung des § 28 Absatz 5 oder 10 auch die technische Begründung dafür, warum die in § 28 genannten Regel-Emissionsgrenzwerte nicht eingehalten werden können,
 
@@ -446,21 +494,184 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (1) Großfeuerungsanlagen, die feste Brennstoffe mit Ausnahme von Biobrennstoffen einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 bis 5, des Absatzes 6 Satz 1, des Absatzes 7, des Absatzes 8 Satz 1 und 3, des Absatzes 9 Satz 1 und der Absätze 10 bis 15 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:5 mg/m³,b)Quecksilber und seine Verbindungen, angegeben als Quecksilber, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:0,002 mg/m³,bb)300 MW oder mehr:0,001 mg/m³,c)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:150 mg/m³,bb)100 MW bis weniger als 300 MW:100 mg/m³,cc)300 MW oder mehr:85 mg/m³,d)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:200 mg/m³,bb)100 MW bis weniger als 300 MW:150 mg/m³,cc)300 MW oder mehr:75 mg/m³; Gesamtstaub:5 mg/m³, Quecksilber und seine Verbindungen, angegeben als Quecksilber, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:0,002 mg/m³,bb)300 MW oder mehr:0,001 mg/m³, 50 MW bis weniger als 300 MW:0,002 mg/m³, 300 MW oder mehr:0,001 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:150 mg/m³,bb)100 MW bis weniger als 300 MW:100 mg/m³,cc)300 MW oder mehr:85 mg/m³, 50 MW bis weniger als 100 MW:150 mg/m³, 100 MW bis weniger als 300 MW:100 mg/m³, 300 MW oder mehr:85 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:200 mg/m³,bb)100 MW bis weniger als 300 MW:150 mg/m³,cc)300 MW oder mehr:75 mg/m³; 50 MW bis weniger als 100 MW:200 mg/m³, 100 MW bis weniger als 300 MW:150 mg/m³, 300 MW oder mehr:75 mg/m³;
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet und kein Tagesmittelwert die folgenden Schwefelabscheidegrade unterschreitet: a)Gesamtstaub:10 mg/m³,b)Quecksilber und seine Verbindun- gen, angegeben als Quecksilber:0,02 mg/m³,c)Kohlenmonoxid bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:150 mg/m³,bb)100 MW oder mehr:200 mg/m³,d)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 bis weniger als 100 MW:200 mg/m³,bb)100 MW bis weniger als 300 MW:130 mg/m³,cc)300 MW oder mehr:125 mg/m³,e)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:220 mg/m³,bb)100 MW bis weniger als 300 MW:200 mg/m³,cc)300 MW oder mehr:110 mg/m³,es darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt; Gesamtstaub:10 mg/m³, Quecksilber und seine Verbindun- gen, angegeben als Quecksilber:0,02 mg/m³, Kohlenmonoxid bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:150 mg/m³,bb)100 MW oder mehr:200 mg/m³, 50 MW bis weniger als 100 MW:150 mg/m³, 100 MW oder mehr:200 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 bis weniger als 100 MW:200 mg/m³,bb)100 MW bis weniger als 300 MW:130 mg/m³,cc)300 MW oder mehr:125 mg/m³, 50 bis weniger als 100 MW:200 mg/m³, 100 MW bis weniger als 300 MW:130 mg/m³, 300 MW oder mehr:125 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:220 mg/m³,bb)100 MW bis weniger als 300 MW:200 mg/m³,cc)300 MW oder mehr:110 mg/m³,es darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt; 50 MW bis weniger als 100 MW:220 mg/m³, 100 MW bis weniger als 300 MW:200 mg/m³, 300 MW oder mehr:110 mg/m³,
+a)
+
+| Gesamtstaub: | 5 mg/m³, |
+| --- | --- |
+
+b) Quecksilber und seine Verbindungen, angegeben als Quecksilber, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 300 MW: | 0,002 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 300 MW oder mehr: | 0,001 mg/m³, |
+| --- | --- |
+
+c) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 150 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW bis weniger als 300 MW: | 100 mg/m³, |
+| --- | --- |
+
+cc)
+
+| 300 MW oder mehr: | 85 mg/m³, |
+| --- | --- |
+
+d) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 200 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW bis weniger als 300 MW: | 150 mg/m³, |
+| --- | --- |
+
+cc)
+
+| 300 MW oder mehr: | 75 mg/m³; |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet und kein Tagesmittelwert die folgenden Schwefelabscheidegrade unterschreitet:
+
+a)
+
+| Gesamtstaub: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Quecksilber und seine Verbindun- gen, angegeben als Quecksilber: | 0,02 mg/m³, |
+| --- | --- |
+
+c) Kohlenmonoxid bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 150 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 200 mg/m³, |
+| --- | --- |
+
+d) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 bis weniger als 100 MW: | 200 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW bis weniger als 300 MW: | 130 mg/m³, |
+| --- | --- |
+
+cc)
+
+| 300 MW oder mehr: | 125 mg/m³, |
+| --- | --- |
+
+e) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 220 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW bis weniger als 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+cc)
+
+| 300 MW oder mehr: | 110 mg/m³, |
+| --- | --- |
+
+es darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt;
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet und
 
-4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die nachfolgenden Emissionsgrenzwerte überschreitet: a)anorganische gasförmige Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:6 mg/m³,bb)100 MW oder mehr:3 mg/m³,b)anorganische gasförmige Fluorverbindungen, angegeben als Fluorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:3 mg/m³,bb)100 MW oder mehr:2 mg/m³,c)die Emissionsgrenzwerte nach Anlage 2 Nummer 1 bis 4. anorganische gasförmige Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:6 mg/m³,bb)100 MW oder mehr:3 mg/m³, 50 MW bis weniger als 100 MW:6 mg/m³, 100 MW oder mehr:3 mg/m³, anorganische gasförmige Fluorverbindungen, angegeben als Fluorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:3 mg/m³,bb)100 MW oder mehr:2 mg/m³, 50 MW bis weniger als 100 MW:3 mg/m³, 100 MW oder mehr:2 mg/m³, die Emissionsgrenzwerte nach Anlage 2 Nummer 1 bis 4.
+4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die nachfolgenden Emissionsgrenzwerte überschreitet:
+
+a) anorganische gasförmige Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 6 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 3 mg/m³, |
+| --- | --- |
+
+b) anorganische gasförmige Fluorverbindungen, angegeben als Fluorwasserstoff, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 3 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 2 mg/m³, |
+| --- | --- |
+
+c) die Emissionsgrenzwerte nach Anlage 2 Nummer 1 bis 4.
 
 (2) Die Emissionsgrenzwerte dieser Vorschrift sind auch bei der Heizflächenreinigung einzuhalten.
 
 (3) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe b bestimmten Emissionsgrenzwerten für Quecksilber und seine Verbindungen, angegeben als Quecksilber, dürfen bei bestehenden Anlagen die folgenden Emissionsgrenzwerte für den Jahresmittelwert nicht überschritten werden:
 
-1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 300 MW bei Einsatz von a)Steinkohle:0,005 mg/m³,b)Braunkohle:0,010 mg/m³; Steinkohle:0,005 mg/m³, Braunkohle:0,010 mg/m³;
+1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 300 MW bei Einsatz von
 
-2. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr bei Einsatz von a)Steinkohle:0,004 mg/m³und ab dem 15. Juli 20250,003 mg/m³,b)Braunkohle:0,005 mg/m³und ab dem 15. Juli 20250,004 mg/m³. Steinkohle:0,004 mg/m³und ab dem 15. Juli 20250,003 mg/m³, Braunkohle:0,005 mg/m³und ab dem 15. Juli 20250,004 mg/m³.
+a)
+
+| Steinkohle: | 0,005 mg/m³, |
+| --- | --- |
+
+b)
+
+| Braunkohle: | 0,010 mg/m³; |
+| --- | --- |
+
+2. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr bei Einsatz von
+
+a)
+
+| Steinkohle: | 0,004 mg/m³ |
+| --- | --- |
+
+| und ab dem 15. Juli 2025 | 0,003 mg/m³, |
+| --- | --- |
+
+b)
+
+| Braunkohle: | 0,005 mg/m³ |
+| --- | --- |
+
+| und ab dem 15. Juli 2025 | 0,004 mg/m³. |
+| --- | --- |
+
+Abweichend von Satz 1 Nummer 2 Buchstabe a ist bei einer Anlage oder einer gesonderten Feuerungsanlage, die vor dem 15. Juli 2025 nach § 13b Absatz 5 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 2 des Gesetzes vom 25. Februar 2021 (BGBl. I S. 298) geändert worden ist, als systemrelevant ausgewiesen worden ist oder nach § 13e des Energiewirtschaftsgesetzes in der Kapazitätsreserve gebunden worden ist, der Emissionsgrenzwert für Quecksilber von 0,004 mg/m³ einzuhalten.
 
 (4) Abweichend von Absatz 3 Satz 1 Nummer 2 Buchstabe b darf bei Altanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 0,007 mg/m³ und ab dem 15. Juli 2025 von 0,006 mg/m³ für den Jahresmittelwert nicht überschritten werden, wenn
 
@@ -468,11 +679,13 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 2. die betreffende Anlage über einen Dampferzeuger mit einer Verweilzeit des Rauchgases von 4 Sekunden oder mehr im Dampferzeuger bis zum Ende der Brennkammer verfügt.
 
+Abweichend von Satz 1 darf bei Altanlagen mit einer auf die gesonderte Feuerungsanlage bezogene Feuerungswärmeleistung von weniger als 1 500 MW ein Emissionsgrenzwert von 0,007 mg/m³ für den Jahresmittelwert nicht überschritten werden, wenn der Quecksilbergehalt im eingesetzten Brennstoff 0,15 mg/kg oder mehr aufweist. Für die Zwecke nach Satz 1 Nummer 1 und Satz 2 hat der Betreiber den Nachweis zu führen, dass der Quecksilbergehalt im eingesetzten Brennstoff (wasser- und aschefrei) den Mindestwert im Jahresmittel erreicht oder überschritten hat. Der Betreiber hat der zuständigen Behörde auf Verlangen einmal jährlich geeignete Unterlagen vorzulegen, die den Quecksilbergehalt im eingesetzten Brennstoff belegen. Verfügt die Anlage über einen Dampferzeuger nach Satz 1 Nummer 2, hat der Anlagenbetreiber die Verweilzeit des Rauchgases in der Brennkammer gegenüber der zuständigen Behörde nachzuweisen. Der Nachweis der Verweilzeit erfolgt einmalig durch ein von der zuständigen Behörde anerkanntes Gutachten.
+
 (5) Abweichend von Absatz 1 Satz 2 Nummer 1 Buchstabe d, Nummer 2 Buchstabe e und Nummer 3 darf für die Emissionen an Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, soweit auf Grund des Schwefelgehalts der eingesetzten einheimischen Brennstoffe die in Absatz 1 bestimmten Emissionsgrenzwerte mit einem verhältnismäßigen Aufwand nicht eingehalten werden können, bei einer Feuerungswärmeleistung von
 
 1. 50 MW bis weniger als 100 MW alternativ ein Schwefelabscheidegrad von mindestens 93 Prozent als Tagesmittelwert nicht unterschritten werden,
 
-2. 100 MW bis weniger als 300 MW alternativ ein Emissionsgrenzwert von 300 mg/m³ für den Tagesmittelwert und 600 mg/m3 für den Halbstundenmittelwert nicht überschritten und zusätzlich ein Schwefelabscheidegrad von mindestens 93 Prozent als Tagesmittelwert nicht unterschritten werden,
+2. 100 MW bis weniger als 300 MW alternativ ein Emissionsgrenzwert von 300 mg/m³ für den Tagesmittelwert und 600 mg/m³ für den Halbstundenmittelwert nicht überschritten und zusätzlich ein Schwefelabscheidegrad von mindestens 93 Prozent als Tagesmittelwert nicht unterschritten werden,
 
 3. 300 MW oder mehr alternativ ein Emissionsgrenzwert von 200 mg/m³ für den Jahresmittelwert, 400 mg/m³ für den Tagesmittelwert und 800 mg/m³ für den Halbstundenmittelwert nicht überschritten werden und zusätzlich ein Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung von 99 Prozent als Jahresmittelwert und ein Schwefelabscheidegrad von 97 Prozent als Tagesmittelwert nicht unterschritten werden.
 
@@ -490,11 +703,15 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 6. bei Altanlagen mit einer Feuerungswärmeleistung von 1 000 MW oder mehr ein Emissionsgrenzwert von 8 mg/m³ für den Jahresmittelwert, 14 mg/m³ für den Tagesmittelwert und 28 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummern 1, 2, 3, 4, 5 oder 6 befreien.
+
+(7) Abweichend von den in Absatz 1 Satz 2 Nummer 2 Buchstabe c und Nummer 3 bestimmten Emissionsgrenzwerten für Kohlenmonoxid darf bei 2003-Altanlagen mit einer Feuerungswärmeleistung von 100 MW oder mehr ein Emissionsgrenzwert von 250 mg/m³ für den Tagesmittelwert und von 500 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
 (8) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe c, Nummer 2 Buchstabe d und Nummer 3 bestimmten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf
 
-1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW ein Emissionsgrenzwert von 250 mg/m³ für den Jahresmittelwert, 300 mg/m3 für den Tagesmittelwert und 600 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
+1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW ein Emissionsgrenzwert von 250 mg/m³ für den Jahresmittelwert, 300 mg/m³ für den Tagesmittelwert und 600 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
 
-2. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 100 MW oder mehr ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert, davon abweichend für andere als Braunkohlestaubfeuerungen bei einer Feuerungswärmeleistung von 300 MW oder mehr 150 mg/m3 für den Tagesmittelwert, und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
+2. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 100 MW oder mehr ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert, davon abweichend für andere als Braunkohlestaubfeuerungen bei einer Feuerungswärmeleistung von 300 MW oder mehr 150 mg/m³ für den Tagesmittelwert, und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
 
 3. bei Altanlagen mit einer Feuerungswärmeleistung von 100 MW bis weniger als 300 MW ein Emissionsgrenzwert von 180 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
 
@@ -503,6 +720,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 5. bei Altanlagen mit Wirbelschichtfeuerung mit einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 175 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
 
 6. bei Altanlagen mit braunkohlegefeuerter Staubfeuerung mit einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 175 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummer 1, 2, 3, 4, 5 oder 6 oder nach Absatz 1 Satz 2 Nummer 1 Buchstabe c befreien. 2003-Altanlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, sowie steinkohlegefeuerte Altanlagen mit einer Feuerungswärmeleistung von 100 MW bis weniger als 300 MW, die vor dem 1. Juli 1987 in Betrieb gegangen sind und die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, dürfen abweichend von Satz 1 Nummer 1, 2 und 3 einen Emissionsgrenzwert von 330 mg/m³ für den Tagesmittelwert und 660 mg/m³ für den Halbstundenmittelwert nicht überschreiten, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet.
 
 (9) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe d, Nummer 2 Buchstabe e und Nummer 3 bestimmten Emissionsgrenzwerten für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, darf
 
@@ -522,11 +741,15 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 8. bei 2003-Altanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, ein Emissionsgrenzwert von 220 mg/m³ für den Tagesmittelwert und von 440 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet und der Schwefelabscheidegrad einen Wert von 85 Prozent nicht unterschreiten darf.
 
+Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert in Satz 1 Nummer 1, 2, 3, 4, 5, 6 oder 7 befreien.
+
+(10) Abweichend von Absatz 1 Satz 2 Nummer 1 Buchstabe d, Nummer 2 Buchstabe e und Nummer 3 und Absatz 4 darf nach Validierung des Schwefelgehalts des eingesetzten einheimischen Brennstoffs und des erzielten Schwefelabscheidegrades, gemittelt über jeden Monat, bei bestehenden Anlagen für die Emissionen an Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, soweit auf Grund des Schwefelgehalts der eingesetzten einheimischen Brennstoffe die in Absatz 1 bestimmten Emissionsgrenzwerte mit einem verhältnismäßigen Aufwand nicht eingehalten werden können, bei einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 320 mg/m³ für den Jahresmittelwert, 400 mg/m³ für den Tagesmittelwert und 800 mg/m³ für den Halbstundenmittelwert nicht überschritten werden und zusätzlich ein Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung von 97 Prozent als Jahresmittelwert und ein Schwefelabscheidegrad von 97 Prozent als Tagesmittelwert nicht unterschritten werden.
+
 (11) Abweichend von Absatz 1 Satz 2 Nummer 1 Buchstabe d, Nummer 2 Buchstabe e und Nummer 3 und Absatz 4 darf nach Validierung des Schwefelgehalts des eingesetzten einheimischen Brennstoffs und des erzielten Schwefelabscheidegrades, gemittelt über jeden Monat, bei Altanlagen für die Emissionen an Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, soweit auf Grund des Schwefelgehalts der eingesetzten einheimischen Brennstoffe die in Absatz 1 bestimmten Emissionsgrenzwerte mit einem verhältnismäßigen Aufwand nicht eingehalten werden können, bei einer Feuerungswärmeleistung von
 
 1. 50 MW bis weniger als 100 MW alternativ ein Schwefelabscheidegrad von mindestens 92 Prozent als Tagesmittelwert nicht unterschritten werden,
 
-2. 100 MW bis weniger als 300 MW alternativ ein Emissionsgrenzwert von 300 mg/m3 für den Tagesmittelwert und 600 mg/m3 für den Halbstundenmittelwert nicht überschritten und zusätzlich ein Schwefelabscheidegrad von mindestens 92 Prozent als Tagesmittelwert nicht unterschritten werden,
+2. 100 MW bis weniger als 300 MW alternativ ein Emissionsgrenzwert von 300 mg/m³ für den Tagesmittelwert und 600 mg/m³ für den Halbstundenmittelwert nicht überschritten und zusätzlich ein Schwefelabscheidegrad von mindestens 92 Prozent als Tagesmittelwert nicht unterschritten werden,
 
 3. 300 MW oder mehr ein Emissionsgrenzwert von 320 mg/m³ für den Jahresmittelwert, 400 mg/m³ für den Tagesmittelwert und 800 mg/m³ für den Halbstundenmittelwert nicht überschritten werden und zusätzlich ein Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung von 97 Prozent als Jahresmittelwert und ein Schwefelabscheidegrad von 96 Prozent als Tagesmittelwert nicht unterschritten werden.
 
@@ -542,13 +765,160 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (1) Großfeuerungsanlagen, die Biobrennstoffe einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und des Absatzes 2, des Absatzes 3 Satz 1, des Absatzes 4 Satz 1, des Absatzes 5 Satz 1, des Absatzes 6 Satz 1 bis 3, des Absatzes 7, des Absatzes 8 Satz 1 und der Absätze 9 und 10 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:5 mg/m³,b)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW aaa)bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:200 mg/m³,bbb)bei Einsatz von sonstigen Biobrennstoffen:150 mg/m³,bb)100 MW oder mehr:100 mg/m³,c)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:70 mg/m³,bb)100 MW bis weniger als 300 MW:50 mg/m³,cc)300 MW oder mehr:35 mg/m³,d)anorganische gasförmige Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:7 mg/m³,bb)100 MW oder mehr:5 mg/m³, Gesamtstaub:5 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW aaa)bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:200 mg/m³,bbb)bei Einsatz von sonstigen Biobrennstoffen:150 mg/m³,bb)100 MW oder mehr:100 mg/m³, 50 MW bis weniger als 100 MW aaa)bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:200 mg/m³,bbb)bei Einsatz von sonstigen Biobrennstoffen:150 mg/m³, bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:200 mg/m³, bei Einsatz von sonstigen Biobrennstoffen:150 mg/m³, 100 MW oder mehr:100 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:70 mg/m³,bb)100 MW bis weniger als 300 MW:50 mg/m³,cc)300 MW oder mehr:35 mg/m³, 50 MW bis weniger als 100 MW:70 mg/m³, 100 MW bis weniger als 300 MW:50 mg/m³, 300 MW oder mehr:35 mg/m³, anorganische gasförmige Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:7 mg/m³,bb)100 MW oder mehr:5 mg/m³, 50 MW bis weniger als 100 MW:7 mg/m³, 100 MW oder mehr:5 mg/m³,
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:10 mg/m³,b)Quecksilber und seine Verbindun- gen, angegeben als Quecksilber:0,005 mg/m³,c)Kohlenmonoxid aa)bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW aaa)bei dem Einsatz von naturbelassenem Holz:150 mg/m³,bbb)bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³,bb)bei einer Feuerungswärmeleistung von 100 MW oder mehr aaa)bei dem Einsatz von naturbelassenem Holz:200 mg/m³,bbb)bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³,d)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, aa)bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW aaa)bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:250 mg/m³,bbb)bei Einsatz von sonstigen Biobrennstoffen:200 mg/m³,bb)bei einer Feuerungswärmeleis- tung von 100 MW bis weniger als 300 MW:200 mg/m³,cc)bei einer Feuerungswärmeleis- tung von 300 MW oder mehr:150 mg/m³,e)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:175 mg/m³,bb)100 MW bis weniger als 300 MW:85 mg/m³,cc)300 MW oder mehr:70 mg/m³,f)anorganische gasförmige Chlor- verbindungen, angegeben als Chlorwasserstoff:12 mg/m³,g)organische Stoffe, angegeben als Gesamtkohlenstoff:10 mg/m³, Gesamtstaub:10 mg/m³, Quecksilber und seine Verbindun- gen, angegeben als Quecksilber:0,005 mg/m³, Kohlenmonoxid aa)bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW aaa)bei dem Einsatz von naturbelassenem Holz:150 mg/m³,bbb)bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³,bb)bei einer Feuerungswärmeleistung von 100 MW oder mehr aaa)bei dem Einsatz von naturbelassenem Holz:200 mg/m³,bbb)bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³, bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW aaa)bei dem Einsatz von naturbelassenem Holz:150 mg/m³,bbb)bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³, bei dem Einsatz von naturbelassenem Holz:150 mg/m³, bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³, bei einer Feuerungswärmeleistung von 100 MW oder mehr aaa)bei dem Einsatz von naturbelassenem Holz:200 mg/m³,bbb)bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³, bei dem Einsatz von naturbelassenem Holz:200 mg/m³, bei dem Einsatz von sonstigen Biobrennstoffen:250 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, aa)bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW aaa)bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:250 mg/m³,bbb)bei Einsatz von sonstigen Biobrennstoffen:200 mg/m³,bb)bei einer Feuerungswärmeleis- tung von 100 MW bis weniger als 300 MW:200 mg/m³,cc)bei einer Feuerungswärmeleis- tung von 300 MW oder mehr:150 mg/m³, bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW aaa)bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:250 mg/m³,bbb)bei Einsatz von sonstigen Biobrennstoffen:200 mg/m³, bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr:250 mg/m³, bei Einsatz von sonstigen Biobrennstoffen:200 mg/m³, bei einer Feuerungswärmeleis- tung von 100 MW bis weniger als 300 MW:200 mg/m³, bei einer Feuerungswärmeleis- tung von 300 MW oder mehr:150 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:175 mg/m³,bb)100 MW bis weniger als 300 MW:85 mg/m³,cc)300 MW oder mehr:70 mg/m³, 50 MW bis weniger als 100 MW:175 mg/m³, 100 MW bis weniger als 300 MW:85 mg/m³, 300 MW oder mehr:70 mg/m³, anorganische gasförmige Chlor- verbindungen, angegeben als Chlorwasserstoff:12 mg/m³, organische Stoffe, angegeben als Gesamtkohlenstoff:10 mg/m³,
+a)
+
+| Gesamtstaub: | 5 mg/m³, |
+| --- | --- |
+
+b) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa) 50 MW bis weniger als 100 MW
+
+aaa)
+
+| bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr: | 200 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| bei Einsatz von sonstigen Biobrennstoffen: | 150 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 100 mg/m³, |
+| --- | --- |
+
+c) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 70 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW bis weniger als 300 MW: | 50 mg/m³, |
+| --- | --- |
+
+cc)
+
+| 300 MW oder mehr: | 35 mg/m³, |
+| --- | --- |
+
+d) anorganische gasförmige Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 7 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 5 mg/m³, |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Quecksilber und seine Verbindun- gen, angegeben als Quecksilber: | 0,005 mg/m³, |
+| --- | --- |
+
+c) Kohlenmonoxid
+
+aa) bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW
+
+aaa)
+
+| bei dem Einsatz von naturbelassenem Holz: | 150 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| bei dem Einsatz von sonstigen Biobrennstoffen: | 250 mg/m³, |
+| --- | --- |
+
+bb) bei einer Feuerungswärmeleistung von 100 MW oder mehr
+
+aaa)
+
+| bei dem Einsatz von naturbelassenem Holz: | 200 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| bei dem Einsatz von sonstigen Biobrennstoffen: | 250 mg/m³, |
+| --- | --- |
+
+d) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid,
+
+aa) bei einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW
+
+aaa)
+
+| bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr: | 250 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| bei Einsatz von sonstigen Biobrennstoffen: | 200 mg/m³, |
+| --- | --- |
+
+bb)
+
+| bei einer Feuerungswärmeleis- tung von 100 MW bis weniger als 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+cc)
+
+| bei einer Feuerungswärmeleis- tung von 300 MW oder mehr: | 150 mg/m³, |
+| --- | --- |
+
+e) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 175 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW bis weniger als 300 MW: | 85 mg/m³, |
+| --- | --- |
+
+cc)
+
+| 300 MW oder mehr: | 70 mg/m³, |
+| --- | --- |
+
+f)
+
+| anorganische gasförmige Chlor- verbindungen, angegeben als Chlorwasserstoff: | 12 mg/m³, |
+| --- | --- |
+
+g)
+
+| organische Stoffe, angegeben als Gesamtkohlenstoff: | 10 mg/m³, |
+| --- | --- |
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet und
 
-4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die nachfolgenden Emissionsgrenzwerte überschreitet: a)anorganische gasförmige Fluor- verbindungen, angegeben als Fluorwasserstoff:1 mg/m³,b)die Emissionsgrenzwerte nach Anlage 2 Nummer 1, 2, 3 und 4. anorganische gasförmige Fluor- verbindungen, angegeben als Fluorwasserstoff:1 mg/m³, die Emissionsgrenzwerte nach Anlage 2 Nummer 1, 2, 3 und 4.
+4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die nachfolgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| anorganische gasförmige Fluor- verbindungen, angegeben als Fluorwasserstoff: | 1 mg/m³, |
+| --- | --- |
+
+b) die Emissionsgrenzwerte nach Anlage 2 Nummer 1, 2, 3 und 4.
 
 (2) Die Emissionsgrenzwerte dieser Vorschrift sind auch bei der Heizflächenreinigung einzuhalten.
 
@@ -562,6 +932,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 4. bei Altanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 10 mg/m³ für den Jahresmittelwert, 16 mg/m³ für den Tagesmittelwert und 32 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummer 1, 2, 3 oder 4 befreien.
+
 (4) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe b, Nummer 2 Buchstabe d und Nummer 3 bestimmten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf
 
 1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW bei Einsatz von Brennstoffen mit einem Kaliumgehalt von 2 000 mg/kg trocken oder mehr oder von Brennstoffen mit einem Natriumgehalt von 300 mg/kg oder mehr ein Emissionsgrenzwert von 250 mg/m³ für den Jahres- und den Tagesmittelwert und 500 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
@@ -574,6 +946,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 5. bei Altanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 150 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummer 1, 2, 3, 4 oder 5 befreien.
+
 (5) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe c, Nummer 2 Buchstabe e und Nummer 3 bestimmten Emissionsgrenzwerten für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, darf
 
 1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
@@ -584,6 +958,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 4. bei Altanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr bei Einsatz von Brennstoffen mit einem Schwefelgehalt von 0,1 Gewichts-Prozent oder mehr ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummer 1, 2, 3 oder 4 befreien.
+
 (6) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe d, Nummer 2 Buchstabe f und Nummer 3 bestimmten Emissionsgrenzwerten für anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, darf
 
 1. bei Einsatz von Brennstoffen mit einem mittleren Chlorgehalt von 0,1 Gewichts-Prozent trocken oder mehr sowie in Anlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, ein Emissionsgrenzwert von 15 mg/m³ für den Jahresmittelwert, 35 mg/m³ für den Tagesmittelwert und 70 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
@@ -591,6 +967,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 2. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW ein Emissionsgrenzwert von 15 mg/m³ für den Jahresmittelwert, 35 mg/m³ für den Tagesmittelwert und 70 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
 
 3. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 100 MW bis weniger als 300 MW ein Emissionsgrenzwert von 9 mg/m³ für den Jahresmittelwert, 12 mg/m³ für den Tagesmittelwert und 24 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Abweichend von Satz 1 Nummer 2 und 3 darf bei bestehenden Anlagen bei Einsatz von Brennstoffen mit einem mittleren Chlorgehalt von 0,1 Gewichts-Prozent trocken oder mehr sowie bei bestehenden Anlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, ein Emissionsgrenzwert von 25 mg/m³ für den Jahresmittelwert, 50 mg/m³ für den Tagesmittelwert und 100 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 1 Nummer 1 dürfen bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr die in Satz 2 vorgeschriebenen Emissionsgrenzwerte nicht überschritten werden. Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummer 1, 2 oder 3 oder nach Satz 2 befreien.
 
 (7) Abweichend von dem in Absatz 1 Satz 2 Nummer 4 Buchstabe a bestimmten Emissionsgrenzwert für anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, darf bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW ein Emissionsgrenzwert von 1,5 mg/m³ nicht überschritten werden.
 
@@ -602,6 +980,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 3. ausschließlich aus naturbelassenem Holz hergestellten Brennstoffen, soweit dadurch keine anderen oder höheren Emissionen entstehen als bei Einsatz von naturbelassenem Holz.
 
+Die Emissionsgrenzwerte nach Absatz 1 Satz 2 Nummer 4 Buchstabe b gelten bezüglich der Anforderungen in Anlage 2 Nummer 1, 2 und 3 nicht für den Einsatz von Stoffen nach Satz 1, wenn die Ergebnisse der Brennstoffkontrollen nach § 13 zweifelsfrei die Einhaltung dieser Emissionsgrenzwerte belegen können.
+
 (9) Der Betreiber hat in den Fällen von Absatz 1 Satz 2 Nummer 2 Buchstabe d Doppelbuchstabe aa Dreifachbuchstabe aaa, Absatz 4 Satz 1 Nummer 1 oder 3, Absatz 5 Nummer 2, 3 oder 4, Absatz 6 Satz 1 Nummer 1, 2 und Absatz 8 Satz 1 Nummer 3 Nachweise über die Einhaltung der die abweichenden Regelungen begründenden brennstoffspezifischen Voraussetzungen, insbesondere durch regelmäßige Kontrollen der Brennstoffe auf der Grundlage der Brennstoffkontrollen nach § 13, jeweils bis zum Ablauf des 31. März eines Jahres für das vorhergehende Kalenderjahr zu führen und diese der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat die Nachweise nach dem Ende des Nachweiszeitraums nach Satz 1 jeweils fünf Jahre lang aufzubewahren.
 
 (10) Der Betreiber einer Anlage, die die Behörde nach Absatz 3 Satz 2, Absatz 4 Satz 2, Absatz 5 Satz 2 oder nach Absatz 6 Satz 4 von der Pflicht zur Einhaltung des Emissionsgrenzwertes für den Jahresmittelwert befreit hat, sowie der Betreiber einer Anlage nach Absatz 6 Satz 1 Nummer 1 oder Satz 2, soweit die Inanspruchnahme dieser abweichenden Regelungen auf die Begrenzung der jährlichen Betriebsstunden zurückgeht, hat jeweils bis zum Ablauf des 31. März eines Jahres für die vorhergehenden fünf Kalenderjahre einen Nachweis über die Einhaltung der Betriebszeit zu führen und der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat den Nachweis nach dem Ende des Nachweiszeitraums jeweils fünf Jahre lang aufzubewahren.
@@ -610,9 +990,67 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (1) Großfeuerungsanlagen, die flüssige Brennstoffe, ausgenommen flüssige Brennstoffe aus Produktionsrückständen der chemischen Industrie, einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 bis 4, des Absatzes 5 Satz 1, des Absatzes 6, des Absatzes 7 Satz 1 bis 6, des Absatzes 8 Satz 1 und 2 und des Absatzes 9 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:10 mg/m³,bb)300 MW oder mehr:5 mg/m³,b)Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:75 mg/m³,c)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:175 mg/m³,bb)300 MW oder mehr:50 mg/m³; Gesamtstaub bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:10 mg/m³,bb)300 MW oder mehr:5 mg/m³, 50 MW bis weniger als 300 MW:10 mg/m³, 300 MW oder mehr:5 mg/m³, Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:75 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:175 mg/m³,bb)300 MW oder mehr:50 mg/m³; 50 MW bis weniger als 300 MW:175 mg/m³, 300 MW oder mehr:50 mg/m³;
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet und kein Tagesmittelwert die folgenden Schwefelabscheidegrade unterschreitet: a)Gesamtstaub:10 mg/m³,b)Kohlenmonoxid:80 mg/m³,c)Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:100 mg/m³,d)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:200 mg/m³,bb)300 MW oder mehr:120 mg/m³,es darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt; Gesamtstaub:10 mg/m³, Kohlenmonoxid:80 mg/m³, Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:100 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW:200 mg/m³,bb)300 MW oder mehr:120 mg/m³,es darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt; 50 MW bis weniger als 300 MW:200 mg/m³, 300 MW oder mehr:120 mg/m³,
+a) Gesamtstaub bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 300 MW: | 10 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 300 MW oder mehr: | 5 mg/m³, |
+| --- | --- |
+
+b)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 75 mg/m³, |
+| --- | --- |
+
+c) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 300 MW: | 175 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 300 MW oder mehr: | 50 mg/m³; |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet und kein Tagesmittelwert die folgenden Schwefelabscheidegrade unterschreitet:
+
+a)
+
+| Gesamtstaub: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Kohlenmonoxid: | 80 mg/m³, |
+| --- | --- |
+
+c)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 100 mg/m³, |
+| --- | --- |
+
+d) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 300 MW oder mehr: | 120 mg/m³, |
+| --- | --- |
+
+es darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt;
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet und
 
@@ -628,7 +1066,9 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 1. 50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 20 mg/m³ für den Jahres- und den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
 
-2. 300 MW oder mehr ein Emissionsgrenzwert von 10 mg/m³ für den Jahresmittelwert, 15 mg/m3 für den Tagesmittelwert und 30 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+2. 300 MW oder mehr ein Emissionsgrenzwert von 10 mg/m³ für den Jahresmittelwert, 15 mg/m³ für den Tagesmittelwert und 30 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Die Behörde kann auf Antrag des Betreibers eine Altanlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 befreien.
 
 (6) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe b, Nummer 2 Buchstabe c und Nummer 3 bestimmten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, dürfen bei Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW, die ausschließlich mit leichtem Heizöl betrieben werden und die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, sowie bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger als 100 MW, die ausschließlich mit leichtem Heizöl betrieben werden, die folgenden Emissionsgrenzwerte nicht überschritten werden:
 
@@ -646,11 +1086,21 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 3. 300 MW oder mehr ein Emissionsgrenzwert von 100 mg/m³ für den Jahres- und den Tagesmittelwert und 200 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Abweichend von Satz 1 Nummer 1 darf bei Altanlagen ein Emissionsgrenzwert von 270 mg/m³ für den Jahresmittelwert, 330 mg/m³ für den Tagesmittelwert und 660 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 1 Nummer 1 darf bei 2003-Altanlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, ein Emissionsgrenzwert von 400 mg/m³ für den Tagesmittelwert und 800 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet. Abweichend von Satz 1 Nummer 2 darf bei 2003-Altanlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, bei Einsatz von anderen flüssigen Brennstoffen als leichtem Heizöl ein Emissionsgrenzwert von 365 mg/m³ für den Tagesmittelwert und 730 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet. Abweichend von Satz 1 Nummer 3 darf bei Altanlagen bei Einsatz von anderen flüssigen Brennstoffen als leichtem Heizöl ein Emissionsgrenzwert von 110 mg/m³ für den Jahresmittelwert, 145 mg/m³ für den Tagesmittelwert und 290 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von den in Absatz 1 Satz 2 Nummer 2 Buchstabe c und Nummer 3 bestimmten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf bei 2003-Altanlagen, die ausschließlich zur Abdeckung der Spitzenlast bei der Energieversorgung während bis zu 300 Stunden im Jahr dienen, bei Einsatz von leichtem Heizöl ein Emissionsgrenzwert von 300 mg/m³ für den Tagesmittelwert und 600 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet. Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1, Satz 2 oder Satz 5 befreien.
+
 (8) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe c, Nummer 2 Buchstabe d und Nummer 3 bestimmten Emissionsgrenzwerten darf für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid,
 
 1. bei bestehenden Anlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr ein Emissionsgrenzwert von 110 mg/m³ für den Jahresmittelwert, 150 mg/m³ für den Tagesmittelwert und von 300 mg/m³ für den Halbstundenmittelwert nicht überschritten werden;
 
-2. bei 2003-Altanlagen für den Einsatz von anderen flüssigen Brennstoffen als leichtem Heizöl, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, mit einer Feuerungswärmeleistung von a)50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 350 mg/m³ für den Tagesmittelwert und von 700 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,b)300 MW oder mehr ein Emissionsgrenzwert von 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,wobei die Emissionsgrenzwerte für den Jahresmittelwert keine Anwendung finden. 50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 350 mg/m³ für den Tagesmittelwert und von 700 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, 300 MW oder mehr ein Emissionsgrenzwert von 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+2. bei 2003-Altanlagen für den Einsatz von anderen flüssigen Brennstoffen als leichtem Heizöl, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, mit einer Feuerungswärmeleistung von
+
+a) 50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 350 mg/m³ für den Tagesmittelwert und von 700 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+b) 300 MW oder mehr ein Emissionsgrenzwert von 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+wobei die Emissionsgrenzwerte für den Jahresmittelwert keine Anwendung finden.
+
+Für 2003-Altanlagen nach Satz 1 Nummer 2 Buchstabe a darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 75 Prozent nicht unterschritten werden. Für alle nicht unter Satz 1 Nummer 2 Buchstabe a fallenden 2003-Altanlagen sowie für bestehende Anlagen und Altanlagen bleiben die Vorschriften des Absatzes 1 Satz 2 Nummer 2 Buchstabe d zum Schwefelabscheidegrad unberührt. Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Satz 1 Nummer 1 befreien.
 
 (9) Der Betreiber einer Anlage, die die Behörde nach Absatz 5 Satz 2, Absatz 7 Satz 7 oder Absatz 8 Satz 4 von der Pflicht zur Einhaltung des Emissionsgrenzwertes für den Jahresmittelwert befreit hat, der Betreiber einer Anlage, auf die die abweichenden Vorschriften des Absatzes 6 infolge der begrenzten Jahresbetriebsstunden Anwendung finden, der Betreiber einer Anlage nach Absatz 7 Satz 3, 4 oder 6 sowie der Betreiber einer Anlage nach Absatz 8 Satz 1 Nummer 2 hat jeweils bis zum Ablauf des 31. März eines Jahres für die vorhergehenden fünf Kalenderjahre einen Nachweis über die Einhaltung der Betriebszeit zu führen und diesen der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat den Nachweis nach dem Ende des Nachweiszeitraums jeweils fünf Jahre lang aufzubewahren.
 
@@ -662,9 +1112,85 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (1) Großfeuerungsanlagen, die gasförmige Brennstoffe, ausgenommen gasförmige Brennstoffe aus Produktionsrückständen der chemischen Industrie, einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und des Absatzes 2 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei Einsatz von Hochofengas oder Koksofengas:7 mg/m³,b)Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:60 mg/m³,c)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei Einsatz von Hochofengas oder Koksofengas:150 mg/m³, Gesamtstaub bei Einsatz von Hochofengas oder Koksofengas:7 mg/m³, Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:60 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei Einsatz von Hochofengas oder Koksofengas:150 mg/m³,
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei Einsatz von aa)Hochofengas oder Koksofengas:10 mg/m³,bb)sonstigen gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff:5 mg/m³,b)Kohlenmonoxid bei Einsatz von aa)Erdgas:50 mg/m³,bb)Hochofengas oder Koksofengas:100 mg/m³,cc)sonstigen gasförmigen Brennstoffen:80 mg/m³,c)Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:85 mg/m³,d)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei Einsatz von aa)Flüssiggas:5 mg/m³,bb)Erdgas:35 mg/m³,cc)Hochofengas und Koksofengas mit einem Koksofengasanteil von bis zu 50 Prozent:200 mg/m³,dd)Hochofengas und Koksofengas mit einem Koksofengasanteil von mehr als 50 Prozent:300 mg/m³,ee)sonstigen gasförmigen Brennstoffen:35 mg/m³, Gesamtstaub bei Einsatz von aa)Hochofengas oder Koksofengas:10 mg/m³,bb)sonstigen gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff:5 mg/m³, Hochofengas oder Koksofengas:10 mg/m³, sonstigen gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff:5 mg/m³, Kohlenmonoxid bei Einsatz von aa)Erdgas:50 mg/m³,bb)Hochofengas oder Koksofengas:100 mg/m³,cc)sonstigen gasförmigen Brennstoffen:80 mg/m³, Erdgas:50 mg/m³, Hochofengas oder Koksofengas:100 mg/m³, sonstigen gasförmigen Brennstoffen:80 mg/m³, Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid:85 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei Einsatz von aa)Flüssiggas:5 mg/m³,bb)Erdgas:35 mg/m³,cc)Hochofengas und Koksofengas mit einem Koksofengasanteil von bis zu 50 Prozent:200 mg/m³,dd)Hochofengas und Koksofengas mit einem Koksofengasanteil von mehr als 50 Prozent:300 mg/m³,ee)sonstigen gasförmigen Brennstoffen:35 mg/m³, Flüssiggas:5 mg/m³, Erdgas:35 mg/m³, Hochofengas und Koksofengas mit einem Koksofengasanteil von bis zu 50 Prozent:200 mg/m³, Hochofengas und Koksofengas mit einem Koksofengasanteil von mehr als 50 Prozent:300 mg/m³, sonstigen gasförmigen Brennstoffen:35 mg/m³,
+a)
+
+| Gesamtstaub bei Einsatz von Hochofengas oder Koksofengas: | 7 mg/m³, |
+| --- | --- |
+
+b)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 60 mg/m³, |
+| --- | --- |
+
+c)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei Einsatz von Hochofengas oder Koksofengas: | 150 mg/m³, |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a) Gesamtstaub bei Einsatz von
+
+aa)
+
+| Hochofengas oder Koksofengas: | 10 mg/m³, |
+| --- | --- |
+
+bb)
+
+| sonstigen gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff: | 5 mg/m³, |
+| --- | --- |
+
+b) Kohlenmonoxid bei Einsatz von
+
+aa)
+
+| Erdgas: | 50 mg/m³, |
+| --- | --- |
+
+bb)
+
+| Hochofengas oder Koksofengas: | 100 mg/m³, |
+| --- | --- |
+
+cc)
+
+| sonstigen gasförmigen Brennstoffen: | 80 mg/m³, |
+| --- | --- |
+
+c)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 85 mg/m³, |
+| --- | --- |
+
+d) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei Einsatz von
+
+aa)
+
+| Flüssiggas: | 5 mg/m³, |
+| --- | --- |
+
+bb)
+
+| Erdgas: | 35 mg/m³, |
+| --- | --- |
+
+cc)
+
+| Hochofengas und Koksofengas mit einem Koksofengasanteil von bis zu 50 Prozent: | 200 mg/m³, |
+| --- | --- |
+
+dd)
+
+| Hochofengas und Koksofengas mit einem Koksofengasanteil von mehr als 50 Prozent: | 300 mg/m³, |
+| --- | --- |
+
+ee)
+
+| sonstigen gasförmigen Brennstoffen: | 35 mg/m³, |
+| --- | --- |
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -674,17 +1200,126 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 2. bei Einsatz von Hochofengas und Koksofengas mit einem Koksofengasanteil von mehr als 50 Prozent ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Abweichend von Satz 1 darf bei 2003-Altanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr bei Einsatz von Hochofengas oder Koksofengas ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 135 mg/m³ für den Tagesmittelwert und 270 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 1 darf bei bestehenden Anlagen, die andere gasförmige Brennstoffe als Erdgas, Hochofengas oder Koksofengas einsetzen, bei einer Feuerungswärmeleistung
+
+1. bis weniger als 300 MW ein Emissionsgrenzwert von 150 mg/m³ für den Tagesmittelwert und 300 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+2. von 300 MW oder mehr ein Emissionsgrenzwert von 100 mg/m³ für den Tagesmittelwert und 200 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet.
+
 ### § 32 — Emissionsgrenzwerte für Großfeuerungsanlagen bei Einsatz von flüssigen und gasförmigen Produktionsrückständen aus der chemischen Industrie
 
 (1) Großfeuerungsanlagen, die flüssige oder gasförmige Produktionsrückstände aus der chemischen Industrie einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 bis 5, des Absatzes 6 Satz 2 und 3 und des Absatzes 7 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:5 mg/m³,b)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid: aa)bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen aus der chemischen Industrie:80 mg/m³,bb)in allen nicht in Doppelbuch- stabe aa genannten Fällen:85 mg/m³,c)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:100 mg/m³, Gesamtstaub:5 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid: aa)bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen aus der chemischen Industrie:80 mg/m³,bb)in allen nicht in Doppelbuch- stabe aa genannten Fällen:85 mg/m³, bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen aus der chemischen Industrie:80 mg/m³, in allen nicht in Doppelbuch- stabe aa genannten Fällen:85 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:100 mg/m³,
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:10 mg/m³,b)Kohlenmonoxid:80 mg/m³,c)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW: aaa)bei ausschließlichem Einsatz von gasförmigen Produktions- rückständen aus der chemischen Industrie:100 mg/m³,bbb)in allen nicht in Dreifach- buchstabe aaa genannten Fällen:110 mg/m³,bb)300 MW oder mehr:100 mg/m³,d)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: aa)bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen der chemischen Industrie:35 mg/m³,bb)in allen nicht in Doppelbuchstabe aa genannten Fällen: aaa)bei einer Feuerungswärme- leistung von 50 MW bis weniger als 300 MW:200 mg/m³,bbb)bei einer Feuerungswärme- leistung von 300 MW oder mehr:150 mg/m³, Gesamtstaub:10 mg/m³, Kohlenmonoxid:80 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 300 MW: aaa)bei ausschließlichem Einsatz von gasförmigen Produktions- rückständen aus der chemischen Industrie:100 mg/m³,bbb)in allen nicht in Dreifach- buchstabe aaa genannten Fällen:110 mg/m³,bb)300 MW oder mehr:100 mg/m³, 50 MW bis weniger als 300 MW: aaa)bei ausschließlichem Einsatz von gasförmigen Produktions- rückständen aus der chemischen Industrie:100 mg/m³,bbb)in allen nicht in Dreifach- buchstabe aaa genannten Fällen:110 mg/m³, bei ausschließlichem Einsatz von gasförmigen Produktions- rückständen aus der chemischen Industrie:100 mg/m³, in allen nicht in Dreifach- buchstabe aaa genannten Fällen:110 mg/m³, 300 MW oder mehr:100 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: aa)bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen der chemischen Industrie:35 mg/m³,bb)in allen nicht in Doppelbuchstabe aa genannten Fällen: aaa)bei einer Feuerungswärme- leistung von 50 MW bis weniger als 300 MW:200 mg/m³,bbb)bei einer Feuerungswärme- leistung von 300 MW oder mehr:150 mg/m³, bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen der chemischen Industrie:35 mg/m³, in allen nicht in Doppelbuchstabe aa genannten Fällen: aaa)bei einer Feuerungswärme- leistung von 50 MW bis weniger als 300 MW:200 mg/m³,bbb)bei einer Feuerungswärme- leistung von 300 MW oder mehr:150 mg/m³, bei einer Feuerungswärme- leistung von 50 MW bis weniger als 300 MW:200 mg/m³, bei einer Feuerungswärme- leistung von 300 MW oder mehr:150 mg/m³,
+a)
+
+| Gesamtstaub: | 5 mg/m³, |
+| --- | --- |
+
+b) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid:
+
+aa)
+
+| bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen aus der chemischen Industrie: | 80 mg/m³, |
+| --- | --- |
+
+bb)
+
+| in allen nicht in Doppelbuch- stabe aa genannten Fällen: | 85 mg/m³, |
+| --- | --- |
+
+c)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: | 100 mg/m³, |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Kohlenmonoxid: | 80 mg/m³, |
+| --- | --- |
+
+c) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa) 50 MW bis weniger als 300 MW:
+
+aaa)
+
+| bei ausschließlichem Einsatz von gasförmigen Produktions- rückständen aus der chemischen Industrie: | 100 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| in allen nicht in Dreifach- buchstabe aaa genannten Fällen: | 110 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 300 MW oder mehr: | 100 mg/m³, |
+| --- | --- |
+
+d) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:
+
+aa)
+
+| bei ausschließlichem Einsatz von gas- förmigen Produktionsrückständen der chemischen Industrie: | 35 mg/m³, |
+| --- | --- |
+
+bb) in allen nicht in Doppelbuchstabe aa genannten Fällen:
+
+aaa)
+
+| bei einer Feuerungswärme- leistung von 50 MW bis weniger als 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| bei einer Feuerungswärme- leistung von 300 MW oder mehr: | 150 mg/m³, |
+| --- | --- |
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet und
 
-4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die folgenden Emissionsgrenzwerte überschreitet: a)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:7 mg/m³,bb)100 MW oder mehr:5 mg/m³,b)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:3 mg/m³,bb)100 MW oder mehr:2 mg/m³,c)organische Stoffe, angegeben als Gesamtkohlenstoff:10 mg/m³,d)den Emissionsgrenzwert nach Anlage 2 Nummer 5. gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:7 mg/m³,bb)100 MW oder mehr:5 mg/m³, 50 MW bis weniger als 100 MW:7 mg/m³, 100 MW oder mehr:5 mg/m³, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, bei einer Feuerungswärmeleistung von aa)50 MW bis weniger als 100 MW:3 mg/m³,bb)100 MW oder mehr:2 mg/m³, 50 MW bis weniger als 100 MW:3 mg/m³, 100 MW oder mehr:2 mg/m³, organische Stoffe, angegeben als Gesamtkohlenstoff:10 mg/m³, den Emissionsgrenzwert nach Anlage 2 Nummer 5.
+4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die folgenden Emissionsgrenzwerte überschreitet:
+
+a) gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 7 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 5 mg/m³, |
+| --- | --- |
+
+b) gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis weniger als 100 MW: | 3 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 100 MW oder mehr: | 2 mg/m³, |
+| --- | --- |
+
+c)
+
+| organische Stoffe, angegeben als Gesamtkohlenstoff: | 10 mg/m³, |
+| --- | --- |
+
+d) den Emissionsgrenzwert nach Anlage 2 Nummer 5.
 
 (2) Die Emissionsgrenzwerte dieser Vorschrift sind auch bei der Heizflächenreinigung einzuhalten.
 
@@ -692,7 +1327,11 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 1. bestehenden Anlagen ein Emissionsgrenzwert von 10 mg/m³ für den Jahres- und den Tagesmittelwert und 20 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
 
-2. Altanlagen mit einer Feuerungswärmeleistung von a)50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 15 mg/m³ für den Jahresmittelwert, 20 mg/m³ für den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,b)300 MW oder mehr ein Emissionsgrenzwert von 10 mg/m³ für den Jahresmittelwert, 20 mg/m³ für den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. 50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 15 mg/m³ für den Jahresmittelwert, 20 mg/m³ für den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, 300 MW oder mehr ein Emissionsgrenzwert von 10 mg/m³ für den Jahresmittelwert, 20 mg/m³ für den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+2. Altanlagen mit einer Feuerungswärmeleistung von
+
+a) 50 MW bis weniger als 300 MW ein Emissionsgrenzwert von 15 mg/m³ für den Jahresmittelwert, 20 mg/m³ für den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+b) 300 MW oder mehr ein Emissionsgrenzwert von 10 mg/m³ für den Jahresmittelwert, 20 mg/m³ für den Tagesmittelwert und 40 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
 (4) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe b, Nummer 2 Buchstabe c Doppelbuchstabe aa und Nummer 3 bestimmten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf in bestehenden Anlagen mit einer Feuerungswärmeleistung von 50 MW bis weniger 300 MW, in denen gasförmige Produktionsrückstände der chemischen Industrie eingesetzt werden, ein Emissionsgrenzwert von 100 mg/m³ für den Jahresmittelwert, 110 mg/m³ für den Tagesmittelwert und 220 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 1 darf in Altanlagen ein Emissionsgrenzwert von 180 mg/m³ für den Jahresmittelwert, 200 mg/m³ für den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
@@ -704,6 +1343,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 3. 300 MW oder mehr ein Emissionsgrenzwert von 100 mg/m³ für den Jahres- und den Tagesmittelwert und 200 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Abweichend von Satz 1 Nummer 1 darf bei Altanlagen ein Emissionsgrenzwert von 290 mg/m³ für den Jahresmittelwert, 330 mg/m³ für den Tagesmittelwert und 660 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 2 darf bei 2003-Altanlagen, deren Brennstoff einen Stickstoffgehalt von 0,6 Gewichts-Prozent übersteigt, ein Emissionsgrenzwert von 380 mg/m³ für den Jahres- und den Tagesmittelwert und 760 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 1 Nummer 2 darf bei Altanlagen ein Emissionsgrenzwert von 200 mg/m³ für den Jahres- und den Tagesmittelwert und 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden. Abweichend von Satz 4 darf bei 2003-Altanlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind und deren Brennstoff einen Stickstoffgehalt von 0,6 Gewichts-Prozent übersteigt, ein Emissionsgrenzwert von 380 mg/m³ für den Tagesmittelwert und 760 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet. Abweichend von Satz 1 Nummer 3 darf bei Altanlagen ein Emissionsgrenzwert von 150 mg/m³ für den Jahres- und den Tagesmittelwert und 300 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
 (6) Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Absatz 1, 3, 4 oder 5 befreien. Hat die Behörde nach Satz 1 die Anlage von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert befreit oder betreibt der Betreiber eine Anlage nach Absatz 5 Satz 5, so hat der Betreiber bis zum Ablauf des 31. März eines Jahres für die vorhergehenden fünf Kalenderjahre einen Nachweis über die Einhaltung der Betriebszeit zu führen und diesen der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat den Nachweis nach dem Ende des Nachweiszeitraums fünf Jahre lang aufzubewahren.
 
 (7) Der Betreiber hat in den Fällen des Absatzes 5 Satz 3 oder 5 Nachweise über die Erfüllung der die abweichenden Regelungen begründenden brennstoffspezifischen Voraussetzungen, insbesondere durch regelmäßige Kontrollen der Brennstoffe auf der Grundlage der Brennstoffkontrollen nach § 13, jeweils bis zum Ablauf des 31. März eines Jahres für das vorhergehende Kalenderjahr zu führen und diese der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat die Nachweise nach dem Ende des Nachweiszeitraums nach Satz 1 jeweils fünf Jahre lang aufzubewahren.
@@ -712,13 +1353,68 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (1) Gasturbinenanlagen sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 bis 4, des Absatzes 5 Satz 1 Nummer 1, der Absätze 6 bis 10 und des Absatzes 13 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei Einsatz von flüssigen Brennstoffen:5 mg/m³,b)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz aa)von Erdgas aaa)in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):15 mg/m³,bbb)in sonstigen Gasturbinen- anlagen:30 mg/m³,bb)von Hochofengas oder Koksofengas:35 mg/m³; Gesamtstaub bei Einsatz von flüssigen Brennstoffen:5 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz aa)von Erdgas aaa)in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):15 mg/m³,bbb)in sonstigen Gasturbinen- anlagen:30 mg/m³,bb)von Hochofengas oder Koksofengas:35 mg/m³; von Erdgas aaa)in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):15 mg/m³,bbb)in sonstigen Gasturbinen- anlagen:30 mg/m³, in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):15 mg/m³, in sonstigen Gasturbinen- anlagen:30 mg/m³, von Hochofengas oder Koksofengas:35 mg/m³;
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei Einsatz von flüssigen Brennstoffen:10 mg/m³,b)Kohlenmonoxid:100 mg/m³,c)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz aa)von Erdgas aaa)in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):40 mg/m³,bbb)in sonstigen Gasturbinen- anlagen:50 mg/m³,bb)von anderen gasförmigen Brenn- stoffen, ausgenommen Wasserstoff und gasförmige Brennstoffe mit einem Wasserstoffanteil von 10 Volumen-Prozent oder mehr, und flüssigen Brennstoffen:50 mg/m³; Gesamtstaub bei Einsatz von flüssigen Brennstoffen:10 mg/m³, Kohlenmonoxid:100 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz aa)von Erdgas aaa)in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):40 mg/m³,bbb)in sonstigen Gasturbinen- anlagen:50 mg/m³,bb)von anderen gasförmigen Brenn- stoffen, ausgenommen Wasserstoff und gasförmige Brennstoffe mit einem Wasserstoffanteil von 10 Volumen-Prozent oder mehr, und flüssigen Brennstoffen:50 mg/m³; von Erdgas aaa)in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):40 mg/m³,bbb)in sonstigen Gasturbinen- anlagen:50 mg/m³, in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess):40 mg/m³, in sonstigen Gasturbinen- anlagen:50 mg/m³, von anderen gasförmigen Brenn- stoffen, ausgenommen Wasserstoff und gasförmige Brennstoffe mit einem Wasserstoffanteil von 10 Volumen-Prozent oder mehr, und flüssigen Brennstoffen:50 mg/m³;
+a)
+
+| Gesamtstaub bei Einsatz von flüssigen Brennstoffen: | 5 mg/m³, |
+| --- | --- |
+
+b) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz
+
+aa) von Erdgas
+
+aaa)
+
+| in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess): | 15 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| in sonstigen Gasturbinen- anlagen: | 30 mg/m³, |
+| --- | --- |
+
+bb)
+
+| von Hochofengas oder Koksofengas: | 35 mg/m³; |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub bei Einsatz von flüssigen Brennstoffen: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Kohlenmonoxid: | 100 mg/m³, |
+| --- | --- |
+
+c) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz
+
+aa) von Erdgas
+
+aaa)
+
+| in Anlagen im Kombibetrieb (Gas- und Dampfturbinen- prozess): | 40 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| in sonstigen Gasturbinen- anlagen: | 50 mg/m³, |
+| --- | --- |
+
+bb)
+
+| von anderen gasförmigen Brenn- stoffen, ausgenommen Wasserstoff und gasförmige Brennstoffe mit einem Wasserstoffanteil von 10 Volumen-Prozent oder mehr, und flüssigen Brennstoffen: | 50 mg/m³; |
+| --- | --- |
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet;
 
-4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, den Emissionsgrenzwert von 5 mg/m3 für Formaldehyd bei Betrieb mit einer Last von 70 Prozent überschreitet; für den Betrieb bei einer Last unter 70 Prozent legt die zuständige Behörde den zu überwachenden Teillastbereich sowie die in diesem Bereich einzuhaltende Emissionsbegrenzung fest.
+4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, den Emissionsgrenzwert von 5 mg/m³ für Formaldehyd bei Betrieb mit einer Last von 70 Prozent überschreitet; für den Betrieb bei einer Last unter 70 Prozent legt die zuständige Behörde den zu überwachenden Teillastbereich sowie die in diesem Bereich einzuhaltende Emissionsbegrenzung fest.
+
+Abweichend von Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe aa ist für Anlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, oder in Anlagen, für die der Betreiber vor dem 15. Juli 2022 einen vollständigen Genehmigungsantrag zur Errichtung und zum Betrieb nach § 4 oder § 16 des Bundes-Immissionsschutzgesetzes gestellt hat, in Anlagen im Kombibetrieb ein Emissionsgrenzwert von 30 mg/m³ und in sonstigen Gasturbinenanlagen ein Emissionsgrenzwert von 35 mg/m³ im Jahresmittel einzuhalten.
 
 (2) Soweit zur Einhaltung der Anforderungen an die Begrenzung der Emissionen von Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, nach Absatz 1 Satz 2 Nummer 1 Buchstabe b, Nummer 2 Buchstabe c oder Satz 3 der erstmalige Einsatz eines Verfahrens zur selektiven katalytischen Reduktion von Stickstoffoxiden erforderlich ist, ist diese Maßnahme zur Emissionsminderung so zu errichten und zu betreiben, dass ein Emissionsgrenzwert von 20 mg/m³ für den Jahresmittelwert nicht überschritten wird; die Anforderungen zur Einhaltung der auf den Tagesmittelwert bezogenen Emissionsgrenzwerte nach Absatz 1 Satz 2 Nummer 2 Buchstabe c bleiben unberührt.
 
@@ -736,6 +1432,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 2. anderen gasförmigen Brennstoffen als Erdgas die Absätze 1 bis 4 nicht anzuwenden.
 
+Bei Gasturbinen, die ausschließlich dem Notbetrieb während bis zu 300 Stunden im Jahr dienen, sind bei Einsatz von flüssigen Brennstoffen die Absätze 1 bis 4 mit Ausnahme von Absatz 1 Satz 2 Nummer 1 Buchstabe a und Nummer 2 Buchstabe a nicht anzuwenden; Absatz 1 Satz 2 Nummer 1 Buchstabe a und Nummer 2 Buchstabe a ist nicht anzuwenden, wenn die Prüfung durch die zuständige Behörde ergibt, dass die Anwendung dieser Vorschriften unverhältnismäßig ist.
+
 (6) Anstelle der in Absatz 1 Satz 2 Nummer 1 Buchstabe a und in Nummer 2 Buchstabe a festgelegten Emissionsgrenzwerte für Gesamtstaub kann bei Einsatz von flüssigen Brennstoffen die Rußzahlbegrenzung auf den Wert 2 im Dauerbetrieb und den Wert 4 beim Anfahren festgelegt werden, wenn durch periodische Messung der Staubkonzentration nachgewiesen wird, dass mit der Einhaltung der vorgenannten Rußzahlbegrenzung die Anforderungen des Absatzes 1 Satz 2 Nummer 1 Buchstabe a und Nummer 2 Buchstabe a stets erfüllt sind.
 
 (7) Bei Einsatz flüssiger Brennstoffe darf bei Gasturbinen nur Dieselkraftstoff oder leichtes Heizöl, das bezüglich des Schwefelgehalts die Anforderungen an leichtes Heizöl nach der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen erfüllt, verwendet werden. Abweichend von Satz 1 dürfen andere Brennstoffe verwendet werden, wenn gleichwertige Maßnahmen zur Emissionsminderung von Schwefeloxiden angewendet werden.
@@ -744,9 +1442,48 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (9) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe b, Nummer 2 Buchstabe c, Nummer 3 und Satz 3 festgelegten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf bei bestehenden Anlagen bei Einsatz von Erdgas
 
-1. im Kombibetrieb (Gas- und Dampfturbinenprozess) ein Emissionsgrenzwert für den Tagesmittelwert von 50 mg/m³, für den Halbstundenmittelwert von 100 mg/m³ und für den Jahresmittelwert bei Anlagen mit a)einem brennstoffbezogenen Nettowirkungsgrad von weniger als 75 Prozent und einer Feuerungswärmeleistung von aa)bis zu 600 MW:45 mg/m³,bb)600 MW oder mehr:40 mg/m³,b)einem brennstoffbezogenen Nettowirkungsgrad von 75 Prozent oder mehr:50 mg/m³,nicht überschritten werden; einem brennstoffbezogenen Nettowirkungsgrad von weniger als 75 Prozent und einer Feuerungswärmeleistung von aa)bis zu 600 MW:45 mg/m³,bb)600 MW oder mehr:40 mg/m³, bis zu 600 MW:45 mg/m³, 600 MW oder mehr:40 mg/m³, einem brennstoffbezogenen Nettowirkungsgrad von 75 Prozent oder mehr:50 mg/m³,
+1. im Kombibetrieb (Gas- und Dampfturbinenprozess) ein Emissionsgrenzwert für den Tagesmittelwert von 50 mg/m³, für den Halbstundenmittelwert von 100 mg/m³ und für den Jahresmittelwert bei Anlagen mit
+
+a) einem brennstoffbezogenen Nettowirkungsgrad von weniger als 75 Prozent und einer Feuerungswärmeleistung von
+
+aa)
+
+| bis zu 600 MW: | 45 mg/m³, |
+| --- | --- |
+
+bb)
+
+| 600 MW oder mehr: | 40 mg/m³, |
+| --- | --- |
+
+b)
+
+| einem brennstoffbezogenen Nettowirkungsgrad von 75 Prozent oder mehr: | 50 mg/m³, |
+| --- | --- |
+
+nicht überschritten werden;
 
 2. in anderen als den in Nummer 1 aufgeführten Gasturbinenanlagen ein Emissionsgrenzwert von 50 mg/m³ für den Jahres- und den Tagesmittelwert sowie 100 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Abweichend von Satz 1 Nummer 1 darf bei Altanlagen mit einem brennstoffbezogenen Nettowirkungsgrad von mindestens 75 Prozent und einer Feuerungswärmeleistung von
+
+1. bis zu 600 MW ein Emissionsgrenzwert von 55 mg/m³ für den Jahresmittelwert, 75 mg/m³ für den Tagesmittelwert und 150 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+2. 600 MW oder mehr ein Emissionsgrenzwert von 50 mg/m³ für den Jahresmittelwert, 65 mg/m³ für den Tagesmittelwert und 130 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Abweichend von Satz 1 Nummer 1 darf bei Altanlagen mit einem brennstoffbezogenen Nettowirkungsgrad von weniger als 75 Prozent und einer Feuerungswärmeleistung von
+
+1. bis zu 600 MW ein Emissionsgrenzwert von 45 mg/m³ für den Jahresmittelwert, 50 mg/m³ für den Tagesmittelwert und 100 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+2. 600 MW oder mehr ein Emissionsgrenzwert von 40 mg/m³ für den Jahresmittelwert, 50 mg/m³ für den Tagesmittelwert und 100 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Abweichend von Satz 1 Nummer 2 darf
+
+1. bei Altanlagen zum Antrieb von Arbeitsmaschinen ein Emissionsgrenzwert von 60 mg/m³ für den Jahresmittelwert, 65 mg/m³ für den Tagesmittelwert und 130 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
+
+2. bei 2003-Altanlagen, die ausschließlich zur Abdeckung der Spitzenlast bei der Energieversorgung während bis zu 300 Betriebsstunden jährlich in Betrieb sind, ein Emissionsgrenzwert von 150 mg/m³ für den Tagesmittelwert und von 300 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet.
+
+Abweichend von Satz 1 darf in 2003-Altanlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Stunden jährlich in Betrieb sind, ein Emissionsgrenzwert von 75 mg/m³ für den Tagesmittelwert und 150 mg/m³ für den Halbstundenmittelwert nicht überschritten werden, wobei der Emissionsgrenzwert für den Jahresmittelwert keine Anwendung findet. Satz 4 Nummer 2 bleibt unberührt. Für die von Absatz 1 abweichenden Vorschriften dieses Absatzes findet Absatz 2 entsprechend Anwendung.
 
 (10) Abweichend von dem in Absatz 1 Satz 2 Nummer 1 Buchstabe b Doppelbuchstabe bb festgelegten Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf bei bestehenden Anlagen bei Einsatz von Hochofengas oder Koksofengas ein Emissionsgrenzwert von 50 mg/m³ für den Jahresmittelwert nicht überschritten werden. Abweichend von dem in Absatz 1 Satz 2 Nummer 2 Buchstabe c Doppelbuchstabe bb festgelegten Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, darf bei Altanlagen bei Einsatz von Hochofengas oder Koksofengas ein Emissionsgrenzwert von 70 mg/m³ für den Tagesmittelwert nicht überschritten werden. Für die von Absatz 1 abweichenden Vorschriften dieses Absatzes findet Absatz 2 keine Anwendung.
 
@@ -758,6 +1495,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 3. 2003-Altanlagen, die ausschließlich zur Abdeckung der Spitzenlast bei der Energieversorgung während bis zu 300 Betriebsstunden jährlich in Betrieb sind, bei Einsatz von anderen gasförmigen Brennstoffen als Erdgas, Hochofengas und Koksofengas oder bei Einsatz von flüssigen Brennstoffen ein Emissionsgrenzwert von 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Für die von Absatz 1 abweichenden Vorschriften dieses Absatzes findet Absatz 2 entsprechend Anwendung.
+
 (12) Die Behörde kann auf Antrag des Betreibers eine bestehende Anlage, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb ist, von der Pflicht zur Einhaltung der Emissionsgrenzwerte für den Jahresmittelwert nach Absatz 1 Satz 2 Nummer 1 Buchstabe a, Absatz 9 Satz 1 Nummer 1 oder 2, Absatz 9 Satz 2 Nummer 1 oder 2, Absatz 9 Satz 3 Nummer 1 oder 2, Absatz 9 Satz 4 Nummer 1 oder Absatz 10 Satz 1 befreien.
 
 (13) Der Betreiber einer Anlage nach Absatz 9 Satz 4 Nummer 2, Satz 5 oder Absatz 11 Satz 1 Nummer 2 oder 3 oder einer Anlage, die die Behörde nach Absatz 12 von der Pflicht zur Einhaltung des Emissionsgrenzwertes für den Jahresmittelwert befreit hat, hat jeweils bis zum Ablauf des 31. März eines Jahres für die vorhergehenden fünf Kalenderjahre einen Nachweis über die Einhaltung der Betriebszeit zu führen und diesen der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber einer Anlage nach Absatz 9 Satz 1 Nummer 1 Buchstabe b oder Satz 2 Nummer 1 oder 2 hat einen Nachweis über die Einhaltung des jeweiligen brennstoffbezogenen Nettowirkungsgrades zu führen und diesen der zuständigen Behörde auf Verlangen vorzulegen. Der Betreiber hat den Nachweis nach Satz 1 jeweils fünf Jahre nach dem Ende des Nachweiszeitraums aufzubewahren. Der Betreiber hat den Nachweis nach Satz 2 fünf Jahre nach der Erbringung des Nachweises aufzubewahren.
@@ -768,13 +1507,83 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 (1) Verbrennungsmotoranlagen sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes, der Absätze 2 bis 6 Nummer 1 Satz 1 und Nummer 2 und der Absätze 7 und 8 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei Einsatz von flüssigen Brennstoffen:20 mg/m³,b)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz von aa)flüssigen Brennstoffen:140 mg/m³,bb)gasförmigen Brennstoffen:100 mg/m³; Gesamtstaub bei Einsatz von flüssigen Brennstoffen:20 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz von aa)flüssigen Brennstoffen:140 mg/m³,bb)gasförmigen Brennstoffen:100 mg/m³; flüssigen Brennstoffen:140 mg/m³, gasförmigen Brennstoffen:100 mg/m³;
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub bei Einsatz von aa)flüssigen Brennstoffen:20 mg/m³,bb)gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff:10 mg/m³,b)Kohlenmonoxid bei Einsatz von aa)flüssigen Brennstoffen:300 mg/m³,bb)gasförmigen Brennstoffen:250 mg/m³,c)Methan bei Einsatz von gasförmigen Brennstoffen aa)in Fremdzündungsmotoren im Magerbetrieb:900 mg/m³,bb)in anderen als in Doppelbuch- stabe aa genannten Fremdzündungsmotoren:300 mg/m³,cc)in Zweistoffmotoren:1 330 mg/m³,d)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz von aa)flüssigen Brennstoffen:140 mg/m³,bb)gasförmigen Brennstoffen:100 mg/m³; Gesamtstaub bei Einsatz von aa)flüssigen Brennstoffen:20 mg/m³,bb)gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff:10 mg/m³, flüssigen Brennstoffen:20 mg/m³, gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff:10 mg/m³, Kohlenmonoxid bei Einsatz von aa)flüssigen Brennstoffen:300 mg/m³,bb)gasförmigen Brennstoffen:250 mg/m³, flüssigen Brennstoffen:300 mg/m³, gasförmigen Brennstoffen:250 mg/m³, Methan bei Einsatz von gasförmigen Brennstoffen aa)in Fremdzündungsmotoren im Magerbetrieb:900 mg/m³,bb)in anderen als in Doppelbuch- stabe aa genannten Fremdzündungsmotoren:300 mg/m³,cc)in Zweistoffmotoren:1 330 mg/m³, in Fremdzündungsmotoren im Magerbetrieb:900 mg/m³, in anderen als in Doppelbuch- stabe aa genannten Fremdzündungsmotoren:300 mg/m³, in Zweistoffmotoren:1 330 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz von aa)flüssigen Brennstoffen:140 mg/m³,bb)gasförmigen Brennstoffen:100 mg/m³; flüssigen Brennstoffen:140 mg/m³, gasförmigen Brennstoffen:100 mg/m³;
+a)
+
+| Gesamtstaub bei Einsatz von flüssigen Brennstoffen: | 20 mg/m³, |
+| --- | --- |
+
+b) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz von
+
+aa)
+
+| flüssigen Brennstoffen: | 140 mg/m³, |
+| --- | --- |
+
+bb)
+
+| gasförmigen Brennstoffen: | 100 mg/m³; |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a) Gesamtstaub bei Einsatz von
+
+aa)
+
+| flüssigen Brennstoffen: | 20 mg/m³, |
+| --- | --- |
+
+bb)
+
+| gasförmigen Brennstoffen, ausgenommen Erdgas, Flüssiggas und Wasserstoff: | 10 mg/m³, |
+| --- | --- |
+
+b) Kohlenmonoxid bei Einsatz von
+
+aa)
+
+| flüssigen Brennstoffen: | 300 mg/m³, |
+| --- | --- |
+
+bb)
+
+| gasförmigen Brennstoffen: | 250 mg/m³, |
+| --- | --- |
+
+c) Methan bei Einsatz von gasförmigen Brennstoffen
+
+aa)
+
+| in Fremdzündungsmotoren im Magerbetrieb: | 900 mg/m³, |
+| --- | --- |
+
+bb)
+
+| in anderen als in Doppelbuch- stabe aa genannten Fremdzündungsmotoren: | 300 mg/m³, |
+| --- | --- |
+
+cc)
+
+| in Zweistoffmotoren: | 1 330 mg/m³, |
+| --- | --- |
+
+d) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei Einsatz von
+
+aa)
+
+| flüssigen Brennstoffen: | 140 mg/m³, |
+| --- | --- |
+
+bb)
+
+| gasförmigen Brennstoffen: | 100 mg/m³; |
+| --- | --- |
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet;
 
-4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, für Formaldehyd den Emissionsgrenzwert von 20 mg/m3 überschreitet.
+4. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, für Formaldehyd den Emissionsgrenzwert von 20 mg/m³ überschreitet.
 
 (2) Bis zum Beginn des 15. Juli 2024 gilt abweichend von Absatz 1 Satz 2 Nummer 2 Buchstabe c Doppelbuchstabe aa ein Emissionsgrenzwert für Methan von 1 050 mg/m³ für den Tagesmittelwert.
 
@@ -838,6 +1647,8 @@ Sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selek
 
 ### § 38 — Zusätzliche periodische Messungen
 
+Der Betreiber von Großfeuerungsanlagen mit zirkulierender Wirbelschichtfeuerung zum Einsatz von festen Brennstoffen oder Biobrennstoffen hat einmal jährlich die Emission von Distickstoffoxid als Mittelwert über die jeweilige Probenahmezeit und unter Zugrundelegung eines für die Messaufgabe maßgeblichen Richtwertes von 150 mg/m³ zu ermitteln. Dabei finden die auf die Durchführung und den Bericht von periodischen Messungen bezogenen Vorschriften der §§ 20 und 21 Anwendung.
+
 ## Unterabschnitt 4: Übergangsvorschriften zu Abschnitt 2
 
 ### § 39 — Übergangsregelungen
@@ -884,7 +1695,22 @@ Die Vorschriften dieses Abschnitts gelten für Großfeuerungsanlagen der Zellsto
 
 (1) Großfeuerungsanlagen, die Ablaugen aus der Zellstoffindustrie einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 und 3 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:10 mg/m³,b)Quecksilber und seine Verbindun- gen, angegeben als Quecksilber:0,03 mg/m³,c)Kohlenmonoxid:250 mg/m³, Gesamtstaub:10 mg/m³, Quecksilber und seine Verbindun- gen, angegeben als Quecksilber:0,03 mg/m³, Kohlenmonoxid:250 mg/m³,
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Quecksilber und seine Verbindun- gen, angegeben als Quecksilber: | 0,03 mg/m³, |
+| --- | --- |
+
+c)
+
+| Kohlenmonoxid: | 250 mg/m³, |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet,
 
@@ -900,9 +1726,53 @@ Die Vorschriften dieses Abschnitts gelten für Großfeuerungsanlagen der Zellsto
 
 (1) Großfeuerungsanlagen, die Sulfat-Ablaugen aus der Zellstoffindustrie einsetzen, sind so zu errichten und zu betreiben, dass zusätzlich die Anforderungen dieses Absatzes und des Absatz 2 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 300 MW:200 mg/m³,bb)mehr als 300 MW:150 mg/m³,b)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:25 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 300 MW:200 mg/m³,bb)mehr als 300 MW:150 mg/m³, 50 MW bis 300 MW:200 mg/m³, mehr als 300 MW:150 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:25 mg/m³,
+1. kein Jahresmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:250 mg/m³,bb)mehr als 100 MW bis 300 MW:200 mg/m³,cc)mehr als 300 MW:150 mg/m³,b)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:50 mg/m³,c)Gesamtkohlenstoff:10 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:250 mg/m³,bb)mehr als 100 MW bis 300 MW:200 mg/m³,cc)mehr als 300 MW:150 mg/m³, 50 MW bis 100 MW:250 mg/m³, mehr als 100 MW bis 300 MW:200 mg/m³, mehr als 300 MW:150 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid:50 mg/m³, Gesamtkohlenstoff:10 mg/m³,
+a) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+bb)
+
+| mehr als 300 MW: | 150 mg/m³, |
+| --- | --- |
+
+b)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: | 25 mg/m³, |
+| --- | --- |
+
+2. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis 100 MW: | 250 mg/m³, |
+| --- | --- |
+
+bb)
+
+| mehr als 100 MW bis 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+cc)
+
+| mehr als 300 MW: | 150 mg/m³, |
+| --- | --- |
+
+b)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: | 50 mg/m³, |
+| --- | --- |
+
+c)
+
+| Gesamtkohlenstoff: | 10 mg/m³, |
+| --- | --- |
 
 3. kein Halbstundenmittelwert das Doppelte der in Nummer 2 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -918,7 +1788,36 @@ Die Vorschriften dieses Abschnitts gelten für Großfeuerungsanlagen der Zellsto
 
 (1) Großfeuerungsanlagen, die Sulfit-Ablaugen aus der Zellstoffindustrie einsetzen, sind so zu errichten und zu betreiben, dass zusätzlich die Anforderungen dieses Absatzes sowie der Absätze 2 bis 4 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:250 mg/m³,bb)mehr als 100 MW bis 300 MW:200 mg/m³,cc)mehr als 300 MW:150 mg/m³,b)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 300 MW:200 mg/m³,bb)mehr als 300 MW:150 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:250 mg/m³,bb)mehr als 100 MW bis 300 MW:200 mg/m³,cc)mehr als 300 MW:150 mg/m³, 50 MW bis 100 MW:250 mg/m³, mehr als 100 MW bis 300 MW:200 mg/m³, mehr als 300 MW:150 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 300 MW:200 mg/m³,bb)mehr als 300 MW:150 mg/m³, 50 MW bis 300 MW:200 mg/m³, mehr als 300 MW:150 mg/m³,
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis 100 MW: | 250 mg/m³, |
+| --- | --- |
+
+bb)
+
+| mehr als 100 MW bis 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+cc)
+
+| mehr als 300 MW: | 150 mg/m³, |
+| --- | --- |
+
+b) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+bb)
+
+| mehr als 300 MW: | 150 mg/m³, |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -966,7 +1865,17 @@ Die Vorschriften dieses Abschnitts gelten für Feuerungsanlagen in Raffinerien, 
 
 Großfeuerungsanlagen in Raffinerien sind so zu errichten und zu betreiben, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Ammoniak, sofern zur Minderungder Emissionen von Stickstoffoxidenein Verfahren der selektivenkatalytischen oder nichtkatalytischenReduktion eingesetzt wird:10 mg/m³,b)Kohlenmonoxid:80 mg/m³, Ammoniak, sofern zur Minderungder Emissionen von Stickstoffoxidenein Verfahren der selektivenkatalytischen oder nichtkatalytischenReduktion eingesetzt wird:10 mg/m³, Kohlenmonoxid:80 mg/m³,
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren der selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Kohlenmonoxid: | 80 mg/m³, |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -974,7 +1883,48 @@ Großfeuerungsanlagen in Raffinerien sind so zu errichten und zu betreiben, dass
 
 (1) Großfeuerungsanlagen in Raffinerien, die Destillations- oder Konversionsrückstände einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes, der Absätze 2 und 3, des Absatzes 4 Satz 1, des Absatzes 5 Satz 1 und der Absätze 6 bis 8 sowie die Anforderungen des § 48 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:10 mg/m³,b)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:300 mg/m³,bb)mehr als 100 MW bis 300 MW:150 mg/m³,cc)mehr als 300 MW:100 mg/m³,c)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:350 mg/m³,bb)mehr als 100 MW bis 300 MW:200 mg/m³,cc)mehr als 300 MW:150 mg/m³;bei Großfeuerungsanlagen mit einer Feuerungswärmeleistung von mehr als 100 MW darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt; Gesamtstaub:10 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:300 mg/m³,bb)mehr als 100 MW bis 300 MW:150 mg/m³,cc)mehr als 300 MW:100 mg/m³, 50 MW bis 100 MW:300 mg/m³, mehr als 100 MW bis 300 MW:150 mg/m³, mehr als 300 MW:100 mg/m³, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 100 MW:350 mg/m³,bb)mehr als 100 MW bis 300 MW:200 mg/m³,cc)mehr als 300 MW:150 mg/m³;bei Großfeuerungsanlagen mit einer Feuerungswärmeleistung von mehr als 100 MW darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt; 50 MW bis 100 MW:350 mg/m³, mehr als 100 MW bis 300 MW:200 mg/m³, mehr als 300 MW:150 mg/m³;
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub: | 10 mg/m³, |
+| --- | --- |
+
+b) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis 100 MW: | 300 mg/m³, |
+| --- | --- |
+
+bb)
+
+| mehr als 100 MW bis 300 MW: | 150 mg/m³, |
+| --- | --- |
+
+cc)
+
+| mehr als 300 MW: | 100 mg/m³, |
+| --- | --- |
+
+c) Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, bei einer Feuerungswärmeleistung von
+
+aa)
+
+| 50 MW bis 100 MW: | 350 mg/m³, |
+| --- | --- |
+
+bb)
+
+| mehr als 100 MW bis 300 MW: | 200 mg/m³, |
+| --- | --- |
+
+cc)
+
+| mehr als 300 MW: | 150 mg/m³; |
+| --- | --- |
+
+bei Großfeuerungsanlagen mit einer Feuerungswärmeleistung von mehr als 100 MW darf zusätzlich zur Begrenzung der Massenkonzentration ein Schwefelabscheidegrad von mindestens 85 Prozent nicht unterschritten werden; soweit diese Anforderung zu Emissionen von weniger als 50 mg/m³ für den Tagesmittelwert führt, ist mindestens ein Schwefelabscheidegrad einzuhalten, der zu Emissionen von nicht mehr als 50 mg/m³ für den Tagesmittelwert führt;
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet und
 
@@ -988,11 +1938,15 @@ Großfeuerungsanlagen in Raffinerien sind so zu errichten und zu betreiben, dass
 
 2. mehr als 300 MW ein Emissionsgrenzwert von 150 mg/m³ für den Tagesmittelwert und von 300 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
 
+Abweichend von Satz 1 Nummer 1 darf bei Altanlagen ein Emissionsgrenzwert von 300 mg/m³ für den Tagesmittelwert und von 600 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
 (4) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe c Doppelbuchstabe bb oder cc und Nummer 2 bestimmten Emissionsgrenzwerten für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, darf bei bestehenden Anlagen mit einer Feuerungswärmeleistung von
 
 1. mehr als 100 MW bis 300 MW ein Emissionsgrenzwert von 250 mg/m³ für den Tagesmittelwert und von 500 mg/m³ für den Halbstundenmittelwert nicht überschritten werden,
 
 2. mehr als 300 MW ein Emissionsgrenzwert von 200 mg/m³ für den Tagesmittelwert und von 400 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Die Anforderungen an den Schwefelabscheidegrad nach Absatz 1 Satz 2 Nummer 1 Buchstabe c bleiben unberührt.
 
 (5) Abweichend von den in Absatz 1 Satz 2 Nummer 1 Buchstabe c und Nummer 2 bestimmten Emissionsgrenzwerten für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, darf bei Altanlagen, die im gleitenden Durchschnitt über einen Zeitraum von fünf Jahren höchstens 1 500 Betriebsstunden jährlich in Betrieb sind, mit einer Feuerungswärmeleistung von
 
@@ -1001,6 +1955,8 @@ Großfeuerungsanlagen in Raffinerien sind so zu errichten und zu betreiben, dass
 2. mehr als 100 MW bis 300 MW ein Emissionsgrenzwert von 850 mg/m³ für den Tagesmittelwert und von 1 700 mg/m³ für den Halbstundenmittelwert nicht überschritten werden sowie ein Schwefelabscheidegrad von mindestens 60 Prozent nicht unterschritten werden,
 
 3. mehr als 300 MW ein Emissionsgrenzwert von 300 mg/m³ für den Tagesmittelwert und von 600 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
+Soweit dieser Absatz keine abweichenden Regelungen zum Schwefelabscheidegrad vorsieht, bleiben die Vorschriften des Absatzes 1 Satz 2 Nummer 1 Buchstabe c zum Schwefelabscheidegrad unberührt.
 
 (6) Abweichend von Absatz 1 Satz 2 Nummer 3 ist bei Anlagen, in denen Destillations- oder Konversionsrückstände zum Eigenverbrauch in Raffinerien eingesetzt werden, der Emissionsgrenzwert nach Anlage 2 Nummer 2 ohne die Berücksichtigung von Vanadium zu bilden; für Vanadium und seine Verbindungen, angegeben als Vanadium, darf ein Emissionsgrenzwert von 0,5 mg/m³ nicht überschritten werden. Abweichend von Satz 1 zweiter Halbsatz darf bei bestehenden Anlagen für Vanadium und seine Verbindungen, angegeben als Vanadium, ein Emissionsgrenzwert von 1,0 mg/m³ nicht überschritten werden.
 
@@ -1012,7 +1968,22 @@ Großfeuerungsanlagen in Raffinerien sind so zu errichten und zu betreiben, dass
 
 (1) Großfeuerungsanlagen in Raffinerien, die Raffinerieheizgase einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und des Absatzes 2 sowie die Anforderungen des § 48 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:5 mg/m³,b)Stickstoffmonoxid und Stickstoff-dioxid, angegebenals Stickstoffdioxid:100 mg/m³,c)Schwefeldioxid und Schwefeltrioxid,angegeben als Schwefeldioxid:35 mg/m³; Gesamtstaub:5 mg/m³, Stickstoffmonoxid und Stickstoff-dioxid, angegebenals Stickstoffdioxid:100 mg/m³, Schwefeldioxid und Schwefeltrioxid,angegeben als Schwefeldioxid:35 mg/m³;
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub: | 5 mg/m³, |
+| --- | --- |
+
+b)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 100 mg/m³, |
+| --- | --- |
+
+c)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: | 35 mg/m³; |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -1022,6 +1993,8 @@ Großfeuerungsanlagen in Raffinerien sind so zu errichten und zu betreiben, dass
 
 2. der Wasserstoffgehalt des eingesetzten Brennstoffs mehr als 50 Prozent beträgt und der Betreiber die Anlage mit geeigneten Messeinrichtungen für die kontinuierliche Bestimmung des Wasserstoffgehalts im eingesetzten gasförmigen Brennstoff ausgerüstet hat,
 
+für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, ein Emissionsgrenzwert von 200 mg/m³ für den Monatsmittelwert und von 500 mg/m³ für den Halbstundenmittelwert nicht überschritten werden.
+
 ### § 51 — Emissionsgrenzwerte in Raffinerien bei Betrieb mit mehreren Brennstoffen
 
 Bei bestehenden Mischfeuerungen in Feuerungsanlagen, in denen Destillations- oder Konversionsrückstände zum Eigenverbrauch in Raffinerien eingesetzt werden, gilt
@@ -1030,13 +2003,32 @@ Bei bestehenden Mischfeuerungen in Feuerungsanlagen, in denen Destillations- ode
 
 2. im Übrigen § 6 Absatz 2 mit der Maßgabe, dass als Emissionsgrenzwert für den Brennstoff mit dem höchsten Emissionsgrenzwert das Doppelte dieses Wertes abzüglich des Emissionsgrenzwertes für den Brennstoff mit dem niedrigsten Emissionsgrenzwert angesetzt wird.
 
+Abweichend von Satz 1 kann innerhalb einer Raffinerie die zuständige Behörde auf Antrag für bestehende Großfeuerungsanlagen, die Destillations- oder Konversionsrückstände aus der Rohölraffinierung allein oder zusammen mit anderen Brennstoffen für den Eigenverbrauch verfeuern, für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, einen Emissionsgrenzwert von 600 mg/m³ für den Tagesmittelwert und von 1 200 mg/m³ für den Halbstundenmittelwert als über die Abgasvolumenströme gewichteten Durchschnittswert zulassen.
+
 ### § 52 — Emissionsgrenzwerte für Gasturbinen in Raffinerien, die Raffinerieheizgase einsetzen
 
 (1) Gasturbinenanlagen in Raffinerien, die Raffinerieheizgase einsetzen, sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 bis 6 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Stickstoffmonoxid und Stickstoff-dioxid, angegebenals Stickstoffdioxid:50 mg/m³,b)Kohlenmonoxid:100 mg/m³,c)Ammoniak, sofern zur Minderung derEmissionen von Stickstoffoxiden einVerfahren der selektiven katalytischenoder nichtkatalytischen Reduktioneingesetzt wird:10 mg/m³; Stickstoffmonoxid und Stickstoff-dioxid, angegebenals Stickstoffdioxid:50 mg/m³, Kohlenmonoxid:100 mg/m³, Ammoniak, sofern zur Minderung derEmissionen von Stickstoffoxiden einVerfahren der selektiven katalytischenoder nichtkatalytischen Reduktioneingesetzt wird:10 mg/m³;
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 50 mg/m³, |
+| --- | --- |
+
+b)
+
+| Kohlenmonoxid: | 100 mg/m³, |
+| --- | --- |
+
+c)
+
+| Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren der selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird: | 10 mg/m³; |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet.
+
+(2) Die Emissionsgrenzwerte nach Absatz 1 gelten bei Betrieb ab einer Last von 70 Prozent, bei einer Temperatur von 288,15 K, einem Druck von 101,3 kPa und einer relativen Luftfeuchte von 60 Prozent (ISO-Bedingungen). Für den Betrieb bei Lasten bis 70 Prozent legt die zuständige Behörde den zu überwachenden Teillastbereich sowie die in diesem Bereich einzuhaltenden Emissionsbegrenzungen für die in Absatz 1 genannten Schadstoffe fest.
 
 (3) Abweichend von Absatz 1 Satz 2 Nummer 1 Buchstabe a ist bei Gasturbinen im Solobetrieb, deren Wirkungsgrad unter ISO-Bedingungen mehr als 35 Prozent beträgt, der Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, entsprechend der prozentualen Wirkungsgraderhöhung heraufzusetzen. Ein Emissionsgrenzwert von 75 mg/m³ für den Tagesmittelwert darf nicht überschritten werden.
 
@@ -1050,6 +2042,11 @@ Bei bestehenden Mischfeuerungen in Feuerungsanlagen, in denen Destillations- ode
 
 (1) Abweichend von den in den §§ 6, 49 bis 52 bestimmten Emissionsgrenzwerten für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, kann die zuständige Behörde auf Antrag innerhalb einer Raffinerie für einige oder sämtliche Feuerungsanlagen, bei Einsatz von Raffinerieheizgasen oder Destillations- oder Konversionsrückständen, im alleinigen Einsatz oder bei gleichzeitigiger Verwendung mit anderen Brennstoffen, lediglich einen Emissionsgrenzwert nach folgender Berechnung zulassen:
 
+| [Abbildung: siehe amtliche Fassung] | . |
+| --- | --- |
+
+Darin bedeuten:
+
 1. EGWNOx: berechneter Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, in mg/m³ für den Tagesmittelwert,
 
 2. Qi: repräsentativer Abgasvolumenstrom der jeweiligen Anlage im Normalbetrieb in m³/h,
@@ -1058,7 +2055,14 @@ Bei bestehenden Mischfeuerungen in Feuerungsanlagen, in denen Destillations- ode
 
 4. ΣQi: repräsentativer Abgasvolumenstrom der Anlagen im Normalbetrieb in m³/h.
 
+In diese Berechnung können auf Antrag bei der zuständigen Behörde innerhalb einer Raffinerie Anlagen nach der Allgemeinen Verwaltungsvorschrift zur Umsetzung des Durchführungsbeschlusses 2014/738/EU der Kommission vom 9. Oktober 2014 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates über Industrieemissionen in Bezug auf das Raffinieren von Mineralöl und Gas mit einbezogen werden, für die eine gleichlautende Regelung zur Berechnung vorgegeben ist. Es ist sicherzustellen, dass die bei Anwendung der Sätze 1 bis 3 entstehenden Emissionen geringer sind als die, die bei Einhaltung der einzelquellbezogenen Emissionsbegrenzungen entstehen würden. Bei Änderung einer der in dieser Berechnung berücksichtigten Anlage ist der berechnete Emissionsgrenzwert zu überprüfen und gegebenenfalls neu zu ermitteln.
+
 (2) Abweichend von den in den §§ 6, 49 bis 51 Satz 1 bestimmten Emissionsgrenzwerten für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, kann die zuständige Behörde auf Antrag innerhalb einer Raffinerie für einige oder sämtliche Großfeuerungsanlagen, bei Einsatz von Raffinerieheizgasen oder Destillations- oder Konversionsrückständen, im alleinigen Einsatz oder bei gleichzeitiger Verwendung mit anderen Brennstoffen, lediglich einen Emissionsgrenzwert nach folgender Berechnung zulassen:
+
+| [Abbildung: siehe amtliche Fassung] | . |
+| --- | --- |
+
+Darin bedeuten:
 
 1. EGWSOx: berechneter Emissionsgrenzwert für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, in mg/m³ für den Tagesmittelwert,
 
@@ -1067,6 +2071,8 @@ Bei bestehenden Mischfeuerungen in Feuerungsanlagen, in denen Destillations- ode
 3. Ci SOx: nach § 6 oder 51 Satz 1 oder § 49 oder 50 bestimmter Emissionsgrenzwert für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, der jeweiligen Anlage in mg/m³ für den Tagesmittelwert,
 
 4. ΣQi: repräsentativer Abgasvolumenstrom der Anlagen im Normalbetrieb in m³/h.
+
+In diese Berechnung können auf Antrag bei der zuständigen Behörde innerhalb einer Raffinerie Anlagen nach der Allgemeinen Verwaltungsvorschrift zur Umsetzung des Durchführungsbeschlusses 2014/738/EU der Kommission vom 9. Oktober 2014 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates über Industrieemissionen in Bezug auf das Raffinieren von Mineralöl und Gas mit einbezogen werden, für die eine gleichlautende Regelung zur Berechnung vorgegeben ist. Es ist sicherzustellen, dass die bei Anwendung der Sätze 1 bis 3 entstehenden Emissionen geringer sind als die, die bei Einhaltung der einzelquellbezogenen Emissionsbegrenzungen entstehen würden. Bei Änderung einer der in dieser Berechnung berücksichtigten Anlage ist der berechnete Emissionsgrenzwert zu überprüfen und gegebenenfalls neu zu ermitteln.
 
 ## Unterabschnitt 3: Zusätzliche Anforderungen an Messung und Überwachung zu Abschnitt 4
 
@@ -1116,7 +2122,39 @@ Die Vorschriften dieses Abschnitts gelten für Großfeuerungsanlagen zur Herstel
 
 (1) Großfeuerungsanlagen im Anwendungsbereich dieses Abschnitts sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und der Absätze 2 bis 3 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Ammoniak, sofern zur Minderung derEmissionen von Stickstoffoxiden einVerfahren der selektiven katalytischenoder nichtkatalytischen Reduktioneingesetzt wird:10 mg/m³,b)Gesamtstaub:5 mg/m³,c)Kohlenmonoxid bei Einsatz von aa)Erdgas:50 mg/m³,bb)sonstigen Gasen:80 mg/m³,d)Stickstoffmonoxid und Stickstoff-dioxid, angegebenals Stickstoffdioxid:100 mg/m³,e)Schwefeldioxid und Schwefeltrioxid,angegeben als Schwefeldioxid:35 mg/m³, Ammoniak, sofern zur Minderung derEmissionen von Stickstoffoxiden einVerfahren der selektiven katalytischenoder nichtkatalytischen Reduktioneingesetzt wird:10 mg/m³, Gesamtstaub:5 mg/m³, Kohlenmonoxid bei Einsatz von aa)Erdgas:50 mg/m³,bb)sonstigen Gasen:80 mg/m³, Erdgas:50 mg/m³, sonstigen Gasen:80 mg/m³, Stickstoffmonoxid und Stickstoff-dioxid, angegebenals Stickstoffdioxid:100 mg/m³, Schwefeldioxid und Schwefeltrioxid,angegeben als Schwefeldioxid:35 mg/m³,
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren der selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird: | 10 mg/m³, |
+| --- | --- |
+
+b)
+
+| Gesamtstaub: | 5 mg/m³, |
+| --- | --- |
+
+c) Kohlenmonoxid bei Einsatz von
+
+aa)
+
+| Erdgas: | 50 mg/m³, |
+| --- | --- |
+
+bb)
+
+| sonstigen Gasen: | 80 mg/m³, |
+| --- | --- |
+
+d)
+
+| Stickstoffmonoxid und Stickstoff- dioxid, angegeben als Stickstoffdioxid: | 100 mg/m³, |
+| --- | --- |
+
+e)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: | 35 mg/m³, |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -1164,7 +2202,48 @@ Altanlage im Sinne dieses Abschnitts ist eine Anlage,
 
 (1) Großfeuerungsanlagen im Anwendungsbereich dieses Abschnitts sind so zu errichten und zu betreiben, dass die Anforderungen dieses Absatzes und des Absatzes 2 eingehalten werden. Der Betreiber hat dafür zu sorgen, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub:5 mg/m³,b)Kohlenmonoxid bei Einsatz von aa)Erdgas:50 mg/m³,bb)sonstigen gasförmigenBrennstoffen:80 mg/m³,c)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 300 MW und bei Einsatz von aaa)Erdgas:100 mg/m³,bbb)sonstigen gasförmigenBrennstoffen:200 mg/m³bb)mehr als 300 MW:100 mg/m³,d)Schwefeldioxid und Schwefeltrioxid,angegeben als Schwefeldioxid:35 mg/m³, Gesamtstaub:5 mg/m³, Kohlenmonoxid bei Einsatz von aa)Erdgas:50 mg/m³,bb)sonstigen gasförmigenBrennstoffen:80 mg/m³, Erdgas:50 mg/m³, sonstigen gasförmigenBrennstoffen:80 mg/m³, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von aa)50 MW bis 300 MW und bei Einsatz von aaa)Erdgas:100 mg/m³,bbb)sonstigen gasförmigenBrennstoffen:200 mg/m³bb)mehr als 300 MW:100 mg/m³, 50 MW bis 300 MW und bei Einsatz von aaa)Erdgas:100 mg/m³,bbb)sonstigen gasförmigenBrennstoffen:200 mg/m³ Erdgas:100 mg/m³, sonstigen gasförmigenBrennstoffen:200 mg/m³ mehr als 300 MW:100 mg/m³, Schwefeldioxid und Schwefeltrioxid,angegeben als Schwefeldioxid:35 mg/m³,
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub: | 5 mg/m³, |
+| --- | --- |
+
+b) Kohlenmonoxid bei Einsatz von
+
+aa)
+
+| Erdgas: | 50 mg/m³, |
+| --- | --- |
+
+bb)
+
+| sonstigen gasförmigen Brennstoffen: | 80 mg/m³, |
+| --- | --- |
+
+c) Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von
+
+aa) 50 MW bis 300 MW und bei Einsatz von
+
+aaa)
+
+| Erdgas: | 100 mg/m³, |
+| --- | --- |
+
+bbb)
+
+| sonstigen gasförmigen Brennstoffen: | 200 mg/m³ |
+| --- | --- |
+
+bb)
+
+| mehr als 300 MW: | 100 mg/m³, |
+| --- | --- |
+
+d)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid: | 35 mg/m³, |
+| --- | --- |
 
 2. kein Halbstundenmittelwert das Doppelte der in Nummer 1 bestimmten Emissionsgrenzwerte überschreitet.
 
@@ -1238,45 +2317,428 @@ Altanlage im Sinne dieses Abschnitts ist eine Anlage,
 
 2. entgegen § 5 Absatz 5 einen Nachweis nicht, nicht richtig oder nicht vollständig führt, nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt oder nicht oder nicht mindestens fünf Jahre aufbewahrt.
 
-### Anlage 1 — (zu § 13 Absatz 1)
+### Anlage 1 — (zu § 13 Absatz 1) Brennstoffkontrolle
+
+(Fundstelle: BGBl. I 2021, 2554 - 2556)
 
 Bei den Brennstoffkontrollen gemäß § 13 sind die nachfolgenden brennstoffbezogenen Größen zu ermitteln:
 
-1. bei Einsatz von Biobrennstoffen: a)unterer Heizwertb)Feuchtegehaltc)Aschegehaltd)Gehalt der nachfolgend genannten Stoffe (Bezug wasserfrei): aa)Kohlenstoffbb)Chlorcc)Fluordd)Stickstoffee)Schwefelff)Kaliumgg)Natriume)Gehalt der nachfolgend genannten Schwermetalle (Bezug wasserfrei): aa)Arsenbb)Cadmiumcc)Chromdd)Kupferee)Quecksilberff)Bleigg)Zink unterer Heizwert Feuchtegehalt Aschegehalt Gehalt der nachfolgend genannten Stoffe (Bezug wasserfrei): aa)Kohlenstoffbb)Chlorcc)Fluordd)Stickstoffee)Schwefelff)Kaliumgg)Natrium Kohlenstoff Chlor Fluor Stickstoff Schwefel Kalium Natrium Gehalt der nachfolgend genannten Schwermetalle (Bezug wasserfrei): aa)Arsenbb)Cadmiumcc)Chromdd)Kupferee)Quecksilberff)Bleigg)Zink Arsen Cadmium Chrom Kupfer Quecksilber Blei Zink
+1. bei Einsatz von Biobrennstoffen:
 
-2. bei Einsatz von festen Brennstoffen, ausgenommen Biobrennstoffe: a)unterer Heizwertb)Feuchtegehaltc)Asched)flüchtige Bestandteilee)gebundener Kohlenstofff)Gehalt der nachfolgend genannten Stoffe (Bezug wasserfrei): aa)Kohlenstoffbb)Wasserstoffcc)Stickstoffdd)Sauerstoffee)Schwefelff)Bromgg)Chlorhh)Fluorg)Gehalt der nachfolgend genannten Schwermetalle (Bezug wasserfrei): aa)Arsenbb)Cadmiumcc)Cobaltdd)Chromee)Kupferff)Quecksilbergg)Manganhh)Nickelii)Bleijj)Antimonkk)Thalliumll)Vanadiummm)Zink unterer Heizwert Feuchtegehalt Asche flüchtige Bestandteile gebundener Kohlenstoff Gehalt der nachfolgend genannten Stoffe (Bezug wasserfrei): aa)Kohlenstoffbb)Wasserstoffcc)Stickstoffdd)Sauerstoffee)Schwefelff)Bromgg)Chlorhh)Fluor Kohlenstoff Wasserstoff Stickstoff Sauerstoff Schwefel Brom Chlor Fluor Gehalt der nachfolgend genannten Schwermetalle (Bezug wasserfrei): aa)Arsenbb)Cadmiumcc)Cobaltdd)Chromee)Kupferff)Quecksilbergg)Manganhh)Nickelii)Bleijj)Antimonkk)Thalliumll)Vanadiummm)Zink Arsen Cadmium Cobalt Chrom Kupfer Quecksilber Mangan Nickel Blei Antimon Thallium Vanadium Zink
+a) unterer Heizwert
 
-3. bei Einsatz von flüssigen Brennstoffen, ausgenommen leichtes Heizöl: a)unterer Heizwertb)Aschegehaltc)Gehalt der nachfolgend genannten Stoffe: aa)Kohlenstoffbb)Schwefelcc)Stickstoffd)Gehalt der nachfolgend genannten Schwermetalle: aa)Nickelbb)Vanadium unterer Heizwert Aschegehalt Gehalt der nachfolgend genannten Stoffe: aa)Kohlenstoffbb)Schwefelcc)Stickstoff Kohlenstoff Schwefel Stickstoff Gehalt der nachfolgend genannten Schwermetalle: aa)Nickelbb)Vanadium Nickel Vanadium
+b) Feuchtegehalt
 
-4. bei Einsatz von leichtem Heizöl: a)unterer Heizwertb)Aschegehaltc)Gehalt der nachfolgend genannten Stoffe: aa)Kohlenstoffbb)Schwefelcc)Stickstoff unterer Heizwert Aschegehalt Gehalt der nachfolgend genannten Stoffe: aa)Kohlenstoffbb)Schwefelcc)Stickstoff Kohlenstoff Schwefel Stickstoff
+c) Aschegehalt
 
-5. bei Einsatz von Erdgas: a)unterer Heizwertb)Wobbe-Indexc)Gehalt der nachfolgend genannten Stoffe: aa)Methanbb)Ethancc)Propandd)Butanee)Kohlendioxidff)Stickstoff unterer Heizwert Wobbe-Index Gehalt der nachfolgend genannten Stoffe: aa)Methanbb)Ethancc)Propandd)Butanee)Kohlendioxidff)Stickstoff Methan Ethan Propan Butan Kohlendioxid Stickstoff
+d) Gehalt der nachfolgend genannten Stoffe (Bezug wasserfrei):
 
-6. bei Einsatz von flüssigen und gasförmigen Rückständen aus der chemischen Industrie: a)Gehalt der nachfolgend genannten Stoffe: aa)Brombb)Chlorcc)Fluordd)Kohlenstoffee)Wasserstoffff)Stickstoffgg)Sauerstoffhh)Schwefelb)Gehalt der nachfolgend genannten Schwermetalle: aa)Arsenbb)Cadmiumcc)Cobaltdd)Chromee)Kupferff)Quecksilbergg)Manganhh)Nickelii)Bleijj)Antimonkk)Thalliumll)Vanadiummm)Zinkdie Liste der nach Nummer 6 zu bestimmenden Stoffe kann auf jene Stoffe begrenzt werden, von denen auf der Grundlage von Informationen über die vorgelagerten Prozesse und die dort eingesetzten Einsatzstoffe erwartet werden kann, dass sie im Brennstoff vorhanden sind; Gehalt der nachfolgend genannten Stoffe: aa)Brombb)Chlorcc)Fluordd)Kohlenstoffee)Wasserstoffff)Stickstoffgg)Sauerstoffhh)Schwefel Brom Chlor Fluor Kohlenstoff Wasserstoff Stickstoff Sauerstoff Schwefel Gehalt der nachfolgend genannten Schwermetalle: aa)Arsenbb)Cadmiumcc)Cobaltdd)Chromee)Kupferff)Quecksilbergg)Manganhh)Nickelii)Bleijj)Antimonkk)Thalliumll)Vanadiummm)Zink Arsen Cadmium Cobalt Chrom Kupfer Quecksilber Mangan Nickel Blei Antimon Thallium Vanadium Zink
+aa) Kohlenstoff
 
-7. bei Einsatz von Koksofen- und Hochofengas: a)unterer Heizwertb)Wobbe-Indexc)Gehalt der nachfolgenden Stoffe: aa)Methan (bei Einsatz von Koksofengas)bb)höhere Kohlenwasserstoffe (bei Einsatz von Koksofengas)cc)Kohlenmonoxiddd)Kohlendioxidee)Wasserstoffff)Stickstoffgg)Schwefelhh)Staub unterer Heizwert Wobbe-Index Gehalt der nachfolgenden Stoffe: aa)Methan (bei Einsatz von Koksofengas)bb)höhere Kohlenwasserstoffe (bei Einsatz von Koksofengas)cc)Kohlenmonoxiddd)Kohlendioxidee)Wasserstoffff)Stickstoffgg)Schwefelhh)Staub Methan (bei Einsatz von Koksofengas) höhere Kohlenwasserstoffe (bei Einsatz von Koksofengas) Kohlenmonoxid Kohlendioxid Wasserstoff Stickstoff Schwefel Staub
+bb) Chlor
 
-8. bei Einsatz von anderen als den in den Nummern 5 und 7 genannten gasförmigen Brennstoffen: a)unterer Heizwertb)Wobbe-Indexc)Gehalt der nachfolgend genannten Stoffe: aa)Methanbb)Ethancc)Propandd)Butanee)Kohlenmonoxidff)Kohlendioxidgg)Wasserstoffhh)Stickstoffii)Schwefeljj)Staub unterer Heizwert Wobbe-Index Gehalt der nachfolgend genannten Stoffe: aa)Methanbb)Ethancc)Propandd)Butanee)Kohlenmonoxidff)Kohlendioxidgg)Wasserstoffhh)Stickstoffii)Schwefeljj)Staub Methan Ethan Propan Butan Kohlenmonoxid Kohlendioxid Wasserstoff Stickstoff Schwefel Staub
+cc) Fluor
 
-### Anlage 2 — (zu § 20 Absatz 5, § 28 Absatz 1,
+dd) Stickstoff
+
+ee) Schwefel
+
+ff) Kalium
+
+gg) Natrium
+
+e) Gehalt der nachfolgend genannten Schwermetalle (Bezug wasserfrei):
+
+aa) Arsen
+
+bb) Cadmium
+
+cc) Chrom
+
+dd) Kupfer
+
+ee) Quecksilber
+
+ff) Blei
+
+gg) Zink
+
+2. bei Einsatz von festen Brennstoffen, ausgenommen Biobrennstoffe:
+
+a) unterer Heizwert
+
+b) Feuchtegehalt
+
+c) Asche
+
+d) flüchtige Bestandteile
+
+e) gebundener Kohlenstoff
+
+f) Gehalt der nachfolgend genannten Stoffe (Bezug wasserfrei):
+
+aa) Kohlenstoff
+
+bb) Wasserstoff
+
+cc) Stickstoff
+
+dd) Sauerstoff
+
+ee) Schwefel
+
+ff) Brom
+
+gg) Chlor
+
+hh) Fluor
+
+g) Gehalt der nachfolgend genannten Schwermetalle (Bezug wasserfrei):
+
+aa) Arsen
+
+bb) Cadmium
+
+cc) Cobalt
+
+dd) Chrom
+
+ee) Kupfer
+
+ff) Quecksilber
+
+gg) Mangan
+
+hh) Nickel
+
+ii) Blei
+
+jj) Antimon
+
+kk) Thallium
+
+ll) Vanadium
+
+mm) Zink
+
+3. bei Einsatz von flüssigen Brennstoffen, ausgenommen leichtes Heizöl:
+
+a) unterer Heizwert
+
+b) Aschegehalt
+
+c) Gehalt der nachfolgend genannten Stoffe:
+
+aa) Kohlenstoff
+
+bb) Schwefel
+
+cc) Stickstoff
+
+d) Gehalt der nachfolgend genannten Schwermetalle:
+
+aa) Nickel
+
+bb) Vanadium
+
+4. bei Einsatz von leichtem Heizöl:
+
+a) unterer Heizwert
+
+b) Aschegehalt
+
+c) Gehalt der nachfolgend genannten Stoffe:
+
+aa) Kohlenstoff
+
+bb) Schwefel
+
+cc) Stickstoff
+
+5. bei Einsatz von Erdgas:
+
+a) unterer Heizwert
+
+b) Wobbe-Index
+
+c) Gehalt der nachfolgend genannten Stoffe:
+
+aa) Methan
+
+bb) Ethan
+
+cc) Propan
+
+dd) Butan
+
+ee) Kohlendioxid
+
+ff) Stickstoff
+
+6. bei Einsatz von flüssigen und gasförmigen Rückständen aus der chemischen Industrie:
+
+a) Gehalt der nachfolgend genannten Stoffe:
+
+aa) Brom
+
+bb) Chlor
+
+cc) Fluor
+
+dd) Kohlenstoff
+
+ee) Wasserstoff
+
+ff) Stickstoff
+
+gg) Sauerstoff
+
+hh) Schwefel
+
+b) Gehalt der nachfolgend genannten Schwermetalle:
+
+aa) Arsen
+
+bb) Cadmium
+
+cc) Cobalt
+
+dd) Chrom
+
+ee) Kupfer
+
+ff) Quecksilber
+
+gg) Mangan
+
+hh) Nickel
+
+ii) Blei
+
+jj) Antimon
+
+kk) Thallium
+
+ll) Vanadium
+
+mm) Zink
+
+die Liste der nach Nummer 6 zu bestimmenden Stoffe kann auf jene Stoffe begrenzt werden, von denen auf der Grundlage von Informationen über die vorgelagerten Prozesse und die dort eingesetzten Einsatzstoffe erwartet werden kann, dass sie im Brennstoff vorhanden sind;
+
+7. bei Einsatz von Koksofen- und Hochofengas:
+
+a) unterer Heizwert
+
+b) Wobbe-Index
+
+c) Gehalt der nachfolgenden Stoffe:
+
+aa) Methan (bei Einsatz von Koksofengas)
+
+bb) höhere Kohlenwasserstoffe (bei Einsatz von Koksofengas)
+
+cc) Kohlenmonoxid
+
+dd) Kohlendioxid
+
+ee) Wasserstoff
+
+ff) Stickstoff
+
+gg) Schwefel
+
+hh) Staub
+
+8. bei Einsatz von anderen als den in den Nummern 5 und 7 genannten gasförmigen Brennstoffen:
+
+a) unterer Heizwert
+
+b) Wobbe-Index
+
+c) Gehalt der nachfolgend genannten Stoffe:
+
+aa) Methan
+
+bb) Ethan
+
+cc) Propan
+
+dd) Butan
+
+ee) Kohlenmonoxid
+
+ff) Kohlendioxid
+
+gg) Wasserstoff
+
+hh) Stickstoff
+
+ii) Schwefel
+
+jj) Staub
+
+### Anlage 2 — (zu § 20 Absatz 5, § 28 Absatz 1, § 29 Absatz 1 und 8, § 30 Absatz 1, § 32 Absatz 1, § 42 Absatz 1, § 49 Absatz 1 und 6 und § 55) Emissionsgrenzwerte für Schwermetalle und krebserzeugende Stoffe
+
+(Fundstelle: BGBl. I 2021, 2557)
 
 Für die in den Nummern 1 bis 5 genannten Schwermetalle und krebserzeugenden Stoffe gelten folgende Emissionsgrenzwerte:
 
-1. insgesamt 0,05 mg/m³ für: a)Cadmium und seine Verbindungen, angegeben als Cadmium,b)Thallium und seine Verbindungen, angegeben als Thallium; Cadmium und seine Verbindungen, angegeben als Cadmium, Thallium und seine Verbindungen, angegeben als Thallium;
+1. insgesamt 0,05 mg/m³ für:
 
-2. insgesamt 0,5 mg/m³ für: a)Antimon und seine Verbindungen, angegeben als Antimon,b)Arsen und seine Verbindungen, angegeben als Arsen,c)Blei und seine Verbindungen, angegeben als Blei,d)Chrom und seine Verbindungen, angegeben als Chrom,e)Cobalt und seine Verbindungen, angegeben als Cobalt,f)Kupfer und seine Verbindungen, angegeben als Kupfer,g)Mangan und seine Verbindungen, angegeben als Mangan,h)Nickel und seine Verbindungen, angegeben als Nickel,i)Vanadium und seine Verbindungen, angegeben als Vanadium,j)Zinn und seine Verbindungen, angegeben als Zinn; Antimon und seine Verbindungen, angegeben als Antimon, Arsen und seine Verbindungen, angegeben als Arsen, Blei und seine Verbindungen, angegeben als Blei, Chrom und seine Verbindungen, angegeben als Chrom, Cobalt und seine Verbindungen, angegeben als Cobalt, Kupfer und seine Verbindungen, angegeben als Kupfer, Mangan und seine Verbindungen, angegeben als Mangan, Nickel und seine Verbindungen, angegeben als Nickel, Vanadium und seine Verbindungen, angegeben als Vanadium, Zinn und seine Verbindungen, angegeben als Zinn;
+a) Cadmium und seine Verbindungen, angegeben als Cadmium,
 
-3. insgesamt 0,05 mg/m³ für: a)Arsen und seine Verbindungen (außer Arsenwasserstoff), angegeben als Arsen,b)Benzo(a)pyren,c)Cadmium und seine Verbindungen, angegeben als Cadmium,d)wasserlösliche Cobaltverbindungen, angegeben als Cobalt,e)Chrom(VI)verbindungen (außer Bariumchromat und Bleichromat), angegeben als Chromoder insgesamt 0,05 mg/m³ für: a)Arsen und seine Verbindungen, angegeben als Arsen,b)Benzo(a)pyren,c)Cadmium und seine Verbindungen, angegeben als Cadmium,d)Cobalt und seine Verbindungen, angegeben als Cobalt,e)Chrom und seine Verbindungen, angegeben als Chrom; Arsen und seine Verbindungen (außer Arsenwasserstoff), angegeben als Arsen, Benzo(a)pyren, Cadmium und seine Verbindungen, angegeben als Cadmium, wasserlösliche Cobaltverbindungen, angegeben als Cobalt, Chrom(VI)verbindungen (außer Bariumchromat und Bleichromat), angegeben als Chrom Arsen und seine Verbindungen, angegeben als Arsen, Benzo(a)pyren, Cadmium und seine Verbindungen, angegeben als Cadmium, Cobalt und seine Verbindungen, angegeben als Cobalt, Chrom und seine Verbindungen, angegeben als Chrom;
+b) Thallium und seine Verbindungen, angegeben als Thallium;
+
+2. insgesamt 0,5 mg/m³ für:
+
+a) Antimon und seine Verbindungen, angegeben als Antimon,
+
+b) Arsen und seine Verbindungen, angegeben als Arsen,
+
+c) Blei und seine Verbindungen, angegeben als Blei,
+
+d) Chrom und seine Verbindungen, angegeben als Chrom,
+
+e) Cobalt und seine Verbindungen, angegeben als Cobalt,
+
+f) Kupfer und seine Verbindungen, angegeben als Kupfer,
+
+g) Mangan und seine Verbindungen, angegeben als Mangan,
+
+h) Nickel und seine Verbindungen, angegeben als Nickel,
+
+i) Vanadium und seine Verbindungen, angegeben als Vanadium,
+
+j) Zinn und seine Verbindungen, angegeben als Zinn;
+
+3. insgesamt 0,05 mg/m³ für:
+
+a) Arsen und seine Verbindungen (außer Arsenwasserstoff), angegeben als Arsen,
+
+b) Benzo(a)pyren,
+
+c) Cadmium und seine Verbindungen, angegeben als Cadmium,
+
+d) wasserlösliche Cobaltverbindungen, angegeben als Cobalt,
+
+e) Chrom(VI)verbindungen (außer Bariumchromat und Bleichromat), angegeben als Chrom
+
+oder insgesamt 0,05 mg/m³ für:
+
+a) Arsen und seine Verbindungen, angegeben als Arsen,
+
+b) Benzo(a)pyren,
+
+c) Cadmium und seine Verbindungen, angegeben als Cadmium,
+
+d) Cobalt und seine Verbindungen, angegeben als Cobalt,
+
+e) Chrom und seine Verbindungen, angegeben als Chrom;
 
 4. insgesamt 0,1 ng/m³ für Dioxine, Furane und polychlorierte Biphenyle gemäß Anlage 3;
 
 5. abweichend von Nummer 4 insgesamt 0,036 ng/m³ für Dioxine, Furane und polychlorierte Biphenyle gemäß Anlage 3 für § 32 Absatz 1 Satz 2 Nummer 4 Buchstabe d.
 
-### Anlage 3 — (zu § 20 Absatz 5 und
+### Anlage 3 — (zu § 20 Absatz 5 und Anlage 2 Nummer 4 und 5) Äquivalenzfaktoren
 
-### Anlage 4 — (zu § 16 Absatz 1 und § 19 Absatz 5)
+(Fundstelle: BGBl. I 2021, 2558)
 
-1. Der Wert des Konfidenzintervalls von 95 Prozent eines einzelnen Messergebnisses darf an dem für den Tagesmittelwert und den Jahresmittelwert festgelegten Emissionsgrenzwert die folgenden Prozentsätze dieses Emissionsgrenzwertes nicht überschreiten: a)Kohlenmonoxid10 Prozent,b)Schwefeldioxid20 Prozent,c)Stickstoffoxide20 Prozent,d)Methan20 Prozent,e)Gesamtstaub30 Prozent,f)organisch gebundener Gesamtkohlenstoff30 Prozent,g)Formaldehyd30 Prozent,h)Quecksilber40 Prozent,i)Ammoniak40 Prozent,j)Chlorwasserstoff40 Prozent.Für Quecksilber bezieht sich abweichend von Satz 1 Buchstabe h der genannte Prozentsatz auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung und soweit für den kontinuierlich zu überwachenden Luftschadstoff keine für den Jahresmittelwert festgelegte Emissionsbegrenzung vorgegeben ist, bezieht sich Satz 1 insoweit auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung. Kohlenmonoxid10 Prozent, Schwefeldioxid20 Prozent, Stickstoffoxide20 Prozent, Methan20 Prozent, Gesamtstaub30 Prozent, organisch gebundener Gesamtkohlenstoff30 Prozent, Formaldehyd30 Prozent, Quecksilber40 Prozent, Ammoniak40 Prozent, Chlorwasserstoff40 Prozent.
+Für den nach Anlage 2 zu bildenden Summenwert für polychlorierte Dibenzodioxine, Dibenzofurane und dl-PCB sind die im Abgas ermittelten Konzentrationen der nachstehend genannten Dioxine, Furane und dl-PCB mit den angegebenen Äquivalenzfaktoren zu multiplizieren und zu summieren:
+
+| Stoff | Äquivalenzfaktor |  |
+| --- | --- | --- |
+| Polychlorierte Dibenzodioxine (PCDD) | WHO-TEF 2005 |  |
+| 2,3,7,8 | – Tetrachlordibenzodioxin (TCDD) | 1 |
+| 1,2,3,7,8 | – Pentachlordibenzodioxin (PeCDD) | 1 |
+| 1,2,3,4,7,8 | – Hexachlordibenzodioxin (HxCDD) | 0,1 |
+| 1,2,3,7,8,9 | – Hexachlordibenzodioxin (HxCDD) | 0,1 |
+| 1,2,3,6,7,8 | – Hexachlordibenzodioxin (HxCDD) | 0,1 |
+| 1,2,3,4,6,7,8 | – Heptachlordibenzodioxin (HpCDD) | 0,01 |
+| Octachlordibenzodioxin (OCDD) | 0,0003 |  |
+| Polychlorierte Dibenzofurane (PCDF) | WHO-TEF 2005 |  |
+| 2,3,7,8 | – Tetrachlordibenzofuran (TCDF) | 0,1 |
+| 2,3,4,7,8 | – Pentachlordibenzofuran (PeCDF) | 0,3 |
+| 1,2,3,7,8 | – Pentachlordibenzofuran (PeCDF) | 0,03 |
+| 1,2,3,4,7,8 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 1,2,3,7,8,9 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 1,2,3,6,7,8 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 2,3,4,6,7,8 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 1,2,3,4,6,7,8 | – Heptachlordibenzofuran (HpCDF) | 0,01 |
+| 1,2,3,4,7,8,9 | – Heptachlordibenzofuran (HpCDF) | 0,01 |
+| Octachlordibenzofuran (OCDF) | 0,0003 |  |
+| Polychlorierte Biphenyle | WHO-TEF 2005 |  |
+| Non ortho PCB |  |  |
+| PCB 77 |  | 0,0001 |
+| PCB 81 |  | 0,0003 |
+| PCB 126 |  | 0,1 |
+| PCB 169 |  | 0,03 |
+| Mono ortho PCB |  |  |
+| PCB 105 |  | 0,00003 |
+| PCB 114 |  | 0,00003 |
+| PCB 118 |  | 0,00003 |
+| PCB 123 |  | 0,00003 |
+| PCB 156 |  | 0,00003 |
+| PCB 157 |  | 0,00003 |
+| PCB 167 |  | 0,00003 |
+| PCB 189 |  | 0,00003 |
+
+### Anlage 4 — (zu § 16 Absatz 1 und § 19 Absatz 5) Anforderungen an die kontinuierlichen Messeinrichtungen und die Validierung der Messergebnisse
+
+(Fundstelle: BGBl. I 2021, 2559)
+
+1. Der Wert des Konfidenzintervalls von 95 Prozent eines einzelnen Messergebnisses darf an dem für den Tagesmittelwert und den Jahresmittelwert festgelegten Emissionsgrenzwert die folgenden Prozentsätze dieses Emissionsgrenzwertes nicht überschreiten:
+
+a)
+
+| Kohlenmonoxid | 10 Prozent, |
+| --- | --- |
+
+b)
+
+| Schwefeldioxid | 20 Prozent, |
+| --- | --- |
+
+c)
+
+| Stickstoffoxide | 20 Prozent, |
+| --- | --- |
+
+d)
+
+| Methan | 20 Prozent, |
+| --- | --- |
+
+e)
+
+| Gesamtstaub | 30 Prozent, |
+| --- | --- |
+
+f)
+
+| organisch gebundener Gesamtkohlenstoff | 30 Prozent, |
+| --- | --- |
+
+g)
+
+| Formaldehyd | 30 Prozent, |
+| --- | --- |
+
+h)
+
+| Quecksilber | 40 Prozent, |
+| --- | --- |
+
+i)
+
+| Ammoniak | 40 Prozent, |
+| --- | --- |
+
+j)
+
+| Chlorwasserstoff | 40 Prozent. |
+| --- | --- |
+
+Für Quecksilber bezieht sich abweichend von Satz 1 Buchstabe h der genannte Prozentsatz auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung und soweit für den kontinuierlich zu überwachenden Luftschadstoff keine für den Jahresmittelwert festgelegte Emissionsbegrenzung vorgegeben ist, bezieht sich Satz 1 insoweit auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung.
 
 2. Abweichend von Nummer 1 bezieht sich der in Buchstabe e festgelegte Prozentsatz für Gesamtstaub auf die für den Halbstundenmittelwert festgelegte Emissionsbegrenzung, sofern die Emissionsbegrenzung einen Tagesmittelwert von 10 mg/m³ unterschreitet.
 
@@ -1286,4 +2748,19 @@ Für die in den Nummern 1 bis 5 genannten Schwermetalle und krebserzeugenden Sto
 
 5. Die Halbstundenmittelwerte vor Abzug der in der Kalibrierung ermittelten Messunsicherheit (normierte Werte) müssen für die Zwecke der nach § 22 zu ermittelnden Jahresemissionsfrachten verfügbar sein.
 
-### Anlage 5 — (zu § 2 Absatz 3
+### Anlage 5 — (zu § 2 Absatz 3 und § 19 Absatz 1) Umrechnungsformel
+
+(Fundstelle: BGBl. I 2021, 2560)
+
+Soweit Emissionsgrenzwerte auf Bezugssauerstoffgehalte im Abgas bezogen sind, sind die im Abgas gemessenen Massenkonzentrationen nach der folgenden Gleichung umzurechnen:
+
+| [Abbildung: siehe amtliche Fassung] | . |
+| --- | --- |
+
+EB = Massenkonzentration, bezogen auf den Bezugssauerstoffgehalt
+
+EM = gemessene Massenkonzentration
+
+OB = Bezugssauerstoffgehalt
+
+OM = gemessener Sauerstoffgehalt

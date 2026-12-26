@@ -1,5 +1,4 @@
-# Gesetz zur Regelung in der Deutschen Demokratischen Republik nicht
-erfüllter Entschädigungsansprüche aus Enteignung
+# Gesetz zur Regelung in der Deutschen Demokratischen Republik nicht erfüllter Entschädigungsansprüche aus Enteignung
 
 **Abkürzung:** DDR-EErfG
 **Ausfertigungsdatum:** 2003-12-10

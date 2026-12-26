@@ -9,17 +9,17 @@
 
 Im Fall der Bewilligung von Verfahrenskostenhilfe werden der beigeordneten Vertretung in den folgenden Sachen die Gebühren und Auslagen nach Maßgabe dieses Gesetzes erstattet:
 
-1.
+1. in Patentsachen,
 
-2.
+2. in Gebrauchsmustersachen,
 
-3.
+3. in Markensachen,
 
-4.
+4. in Designsachen,
 
-5.
+5. in Topographieschutzsachen und
 
-6.
+6. in Sortenschutzsachen.
 
 ### § 2 — Gebührensatz
 
@@ -29,69 +29,69 @@ In Verfahren vor dem Deutschen Patent- und Markenamt und dem Bundespatentgericht
 
 In Patentsachen steht der Gebührensatz wie folgt zu:
 
-1.
+1. für die Anmeldung eines Patents oder im Verfahren nach § 42 des Patentgesetzes: zu 13/10,
 
-2.
+2. im Prüfungsverfahren: zu 7/10,
 
-3.
+3. im Einspruchsverfahren: zu 10/10,
 
-4.
+4. im Verfahren wegen Beschränkung des Patents: zu 10/10,
 
-5.
+5. im Beschwerdeverfahren gegen eine Entscheidung über den Widerruf oder die Beschränkung des Patents: zu 13/10,
 
-6.
+6. in anderen Beschwerdeverfahren: zu 3/10.
 
 ### § 4 — Gebrauchsmustersachen
 
 In Gebrauchsmustersachen steht der Gebührensatz wie folgt zu:
 
-1.
+1. im Eintragungsverfahren: zu 10/10,
 
-2.
+2. im Beschwerdeverfahren gegen die Versagung der Eintragung: zu 13/10,
 
-3.
+3. im Löschungsverfahren: zu 15/10,
 
-4.
+4. im Beschwerdeverfahren gegen eine Entscheidung über den Löschungsantrag: zu 20/10,
 
-5.
+5. in anderen Beschwerdeverfahren: zu 3/10.
 
 ### § 5 — Markensachen
 
 In Markensachen steht der Gebührensatz wie folgt zu:
 
-1.
+1. im Beschwerdeverfahren gegen die Versagung der Eintragung: zu 13/10,
 
-2.
+2. im Beschwerdeverfahren gegen eine Entscheidung über einen Antrag auf Erklärung des Verfalls oder der Nichtigkeit: zu 20/10,
 
-3.
+3. in anderen Beschwerdeverfahren: zu 3/10.
 
 ### § 6 — Designsachen
 
 In Designsachen steht der Gebührensatz wie folgt zu:
 
-1.
+1. im Eintragungsverfahren: zu 10/10,
 
-2.
+2. im Beschwerdeverfahren gegen die Versagung der Eintragung: zu 13/10,
 
-3.
+3. im Nichtigkeitsverfahren: zu 15/10,
 
-4.
+4. im Beschwerdeverfahren gegen eine Entscheidung über den Antrag auf Feststellung oder Erklärung der Nichtigkeit: zu 20/10,
 
-5.
+5. in anderen Beschwerdeverfahren: zu 3/10.
 
 ### § 7 — Topographieschutzsachen
 
 In Topographieschutzsachen steht der Gebührensatz wie folgt zu:
 
-1.
+1. im Eintragungsverfahren: zu 10/10,
 
-2.
+2. im Beschwerdeverfahren gegen die Versagung der Eintragung: zu 13/10,
 
-3.
+3. im Löschungsverfahren: zu 15/10,
 
-4.
+4. im Beschwerdeverfahren gegen eine Entscheidung über den Löschungsantrag: zu 20/10,
 
-5.
+5. in anderen Beschwerdeverfahren: zu 3/10.
 
 ### § 8 — Sortenschutzsachen
 
@@ -113,9 +113,9 @@ Die Vertretung, deren Tätigkeit sich auf die Vertretung in einem nur zur Beweis
 
 Auf die Erstattung der Gebühren und Auslagen der Vertretung in Verfahren vor dem Deutschen Patent- und Markenamt und dem Bundespatentgericht sind im Übrigen die Vorschriften des Rechtsanwaltsvergütungsgesetzes, die für die Vergütung bei Prozesskostenhilfe gelten, sinngemäß mit folgenden Maßgaben anzuwenden:
 
-1.
+1. im Prüfungsverfahren entsteht eine Verfahrensgebühr mit einem Gebührensatz von 0,5, im Übrigen mit einem Gebührensatz von 1,0;
 
-2.
+2. im Verfahren vor dem Deutschen Patent- und Markenamt sind an Stelle der §§ 55 und 56 des Rechtsanwaltsvergütungsgesetzes § 62 Absatz 2 Satz 2 und 4 des Patentgesetzes sowie § 104 Absatz 2 der Zivilprozessordnung entsprechend anzuwenden.
 
 ### § 13 — Verfahren über die Erklärung der Nichtigkeit von Patenten und über Zwangslizenzen
 

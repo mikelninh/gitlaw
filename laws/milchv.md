@@ -3,6 +3,7 @@
 **Abkürzung:** MilchV
 **Ausfertigungsdatum:** 1970-07-15
 **Stand:** V aufgeh. durch § 8 dieser V idF v. 24.11.2025 mWv 14.7.2026
+**Status:** Seit 2026-06-14 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

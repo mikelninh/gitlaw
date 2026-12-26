@@ -2,7 +2,8 @@
 
 **Abkürzung:** BGleiG 2015
 **Ausfertigungsdatum:** 2015-04-24
-**Stand:** Ersetzt G 205-2 v. 30.11.2001 I 3234 (BGleiG)
+**Stand:** Zuletzt geändert durch Art. 4 G v. 27.2.2025 I Nr. 72
+**Hinweis:** Ersetzt G 205-2 v. 30.11.2001 I 3234 (BGleiG)
 
 ---
 
@@ -42,7 +43,15 @@ Im Sinne dieses Gesetzes sind:
 
 4. Beschäftigte: Beamtinnen und Beamte, Arbeitnehmerinnen und Arbeitnehmer einschließlich Auszubildender, Richterinnen und Richter sowie Inhaberinnen und Inhaber öffentlich-rechtlicher Ämter;
 
-5. Dienststellen: a)Bundesgerichte,b)Behörden und Verwaltungsstellen der unmittelbaren Bundesverwaltung einschließlich solcher im Bereich der Streitkräfte sowiec)Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts des Bundes;maßgebend sind § 4 Absatz 1 Nummer 4 und 6 sowie § 6 des Bundespersonalvertretungsgesetzes; Bundesgerichte, Behörden und Verwaltungsstellen der unmittelbaren Bundesverwaltung einschließlich solcher im Bereich der Streitkräfte sowie Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts des Bundes;
+5. Dienststellen:
+
+a) Bundesgerichte,
+
+b) Behörden und Verwaltungsstellen der unmittelbaren Bundesverwaltung einschließlich solcher im Bereich der Streitkräfte sowie
+
+c) Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts des Bundes;
+
+maßgebend sind § 4 Absatz 1 Nummer 4 und 6 sowie § 6 des Bundespersonalvertretungsgesetzes;
 
 6. Familienaufgaben: die tatsächliche Betreuung von mindestens einem Kind unter 18 Jahren durch Beschäftigte; dies schließt auch die Inanspruchnahme einer Elternzeit nach dem Bundeselterngeld- und Elternzeitgesetz ein;
 
@@ -102,11 +111,15 @@ Im Sinne dieses Gesetzes sind:
 
 5. bei der Abordnung und Umsetzung für jeweils mehr als drei Monate, wenn ihr ein Ausschreibungsverfahren vorausgeht.
 
+Die bevorzugte Berücksichtigung ist ausgeschlossen, wenn rechtlich schutzwürdige Interessen überwiegen, die in der Person eines Mitbewerbers liegen.
+
 (2) Absatz 1 gilt insbesondere für
 
 1. die Besetzung von Stellen von Beamtinnen und Beamten, von Arbeitnehmerinnen und Arbeitnehmern, von Auszubildenden sowie von Richterinnen und Richtern, es sei denn, für die Berufung von Richterinnen und Richtern ist eine Wahl oder die Mitwirkung eines Wahlausschusses vorgeschrieben;
 
 2. den beruflichen Aufstieg, es sei denn, die Entscheidung über diesen Aufstieg erfolgt durch eine Wahl oder unter Mitwirkung eines Wahlausschusses.
+
+Satz 1 schließt auch Führungspositionen ungeachtet der Hierarchieebene ein.
 
 (3) Die Ausnahmeregelung in Absatz 2 Satz 1 Nummer 1 gilt entsprechend für die Stellen von Mitgliedern des Bundesrechnungshofes, für deren Ernennung nach § 5 Absatz 2 Satz 2 des Bundesrechnungshofgesetzes vom 11. Juli 1985 (BGBl. I S. 1445), das zuletzt durch Artikel 15 Absatz 82 des Gesetzes vom 5. Februar 2009 (BGBl. I S. 160) geändert worden ist, der Ständige Ausschuss des Großen Senats des Bundesrechnungshofes zu hören ist.
 
@@ -116,7 +129,15 @@ Im Sinne dieses Gesetzes sind:
 
 (2) Folgende Umstände dürfen nicht Teil der vergleichenden Bewertung sein:
 
-1. durch die Wahrnehmung von Familien- oder Pflegeaufgaben bedingte a)Unterbrechungen der Berufstätigkeit,b)geringere Anzahl aktiver Dienst- oder Beschäftigungsjahre,c)Reduzierungen der Arbeitszeit oder Verzögerungen beim Abschluss einzelner Ausbildungsgänge,d)zeitliche Belastungen, Unterbrechungen der Berufstätigkeit, geringere Anzahl aktiver Dienst- oder Beschäftigungsjahre, Reduzierungen der Arbeitszeit oder Verzögerungen beim Abschluss einzelner Ausbildungsgänge, zeitliche Belastungen,
+1. durch die Wahrnehmung von Familien- oder Pflegeaufgaben bedingte
+
+a) Unterbrechungen der Berufstätigkeit,
+
+b) geringere Anzahl aktiver Dienst- oder Beschäftigungsjahre,
+
+c) Reduzierungen der Arbeitszeit oder Verzögerungen beim Abschluss einzelner Ausbildungsgänge,
+
+d) zeitliche Belastungen,
 
 2. die Einkommenssituation des Ehegatten, der Lebenspartnerin oder des Lebenspartners, der Lebensgefährtin oder des Lebensgefährten,
 
@@ -164,6 +185,8 @@ Der Gleichstellungsplan dient der Erreichung der Ziele dieses Gesetzes und ist e
 
 3. die Vereinbarkeit von Familie oder Pflege mit der Berufstätigkeit verbessert werden soll und wie insbesondere Männer motiviert werden sollen, Angebote, die eine solche Vereinbarkeit ermöglichen, stärker in Anspruch zu nehmen.
 
+Im Gleichstellungsplan sind konkrete Zielvorgaben insbesondere zum Frauen- und Männeranteil für jede einzelne Führungsebene festzulegen. Sofern Zielvorgaben zur Besetzung von Arbeitsplätzen zu entwickeln sind, über deren Besetzung die Dienststelle nicht entscheidet, sind die Vorgaben in Absprache mit der für die Arbeitsplatzbesetzung zuständigen Stelle zu entwickeln.
+
 (3) Der Gleichstellungsplan hat für jede Zielvorgabe konkrete Maßnahmen personeller, sozialer oder organisatorischer Art zur Erreichung der jeweiligen Zielvorgabe zu benennen. Er enthält insbesondere auch Maßnahmen zur Förderung der Vereinbarkeit von Familie, Pflege und Berufstätigkeit.
 
 (4) Sofern personalwirtschaftliche Maßnahmen vorgesehen sind, durch die Stellen oder Planstellen gesperrt werden oder wegfallen, ist im Gleichstellungsplan vorzusehen, dass der Anteil des unterrepräsentierten Geschlechts in den betreffenden Bereichen zumindest nicht sinkt.
@@ -192,7 +215,13 @@ Die Dienststelle hat den Gleichstellungsplan innerhalb eines Monats nach Beginn 
 
 1. bei dienstlich bedingter Abwesenheit vom regelmäßigen Dienstort sowie,
 
-2. soweit der Dienst oder die Arbeitsleistung am regelmäßigen Dienstort zur Unterstützung der Streitkräfte bei der Bewältigung von Krisenlagen anfällt und nicht innerhalb der vereinbarten regelmäßigen Arbeitszeit liegt, bei a)Ableistung von angeordneter oder genehmigter Mehrarbeit gemäß § 88 des Bundesbeamtengesetzes,b)über die regelmäßige wöchentliche Arbeitszeit hinausgehender angeordneter oder genehmigter Arbeitsleistung sowiec)Ableistung von Schichtdienst. Ableistung von angeordneter oder genehmigter Mehrarbeit gemäß § 88 des Bundesbeamtengesetzes, über die regelmäßige wöchentliche Arbeitszeit hinausgehender angeordneter oder genehmigter Arbeitsleistung sowie Ableistung von Schichtdienst.
+2. soweit der Dienst oder die Arbeitsleistung am regelmäßigen Dienstort zur Unterstützung der Streitkräfte bei der Bewältigung von Krisenlagen anfällt und nicht innerhalb der vereinbarten regelmäßigen Arbeitszeit liegt, bei
+
+a) Ableistung von angeordneter oder genehmigter Mehrarbeit gemäß § 88 des Bundesbeamtengesetzes,
+
+b) über die regelmäßige wöchentliche Arbeitszeit hinausgehender angeordneter oder genehmigter Arbeitsleistung sowie
+
+c) Ableistung von Schichtdienst.
 
 (4) Krisenlagen nach Absatz 3 Nummer 2 sind in der Regel
 
@@ -268,6 +297,8 @@ Die Dienststelle hat den Gleichstellungsplan innerhalb eines Monats nach Beginn 
 
 5. Beurlaubungen auf Grund von Familien- oder Pflegeaufgaben.
 
+Dies schließt nicht aus, dass Zeiten nach Satz 1 Nummer 1 anders behandelt werden als Zeiten nach Satz 1 Nummer 4 und 5.
+
 (2) Eine unterschiedliche Behandlung von Teilzeitbeschäftigung im Verhältnis zu Vollzeitbeschäftigung ist nur zulässig, wenn zwingende sachliche Gründe dies rechtfertigen. Dies gilt für Telearbeit, mobiles Arbeiten und Beurlaubungen auf Grund von Familien- oder Pflegeaufgaben mit Ausnahme der Elternzeit entsprechend.
 
 (3) Schwangerschafts- und mutterschaftsbedingte Abwesenheiten auf Grund mutterschutzrechtlicher Beschäftigungsverbote sowie Beurlaubungen auf Grund von Familien- oder Pflegeaufgaben sind bei der Anrechnung von Wartezeiten für eine Beförderung nach § 22 Absatz 4 des Bundesbeamtengesetzes zu berücksichtigen.
@@ -288,7 +319,13 @@ Die Dienststelle hat den Gleichstellungsplan innerhalb eines Monats nach Beginn 
 
 3. in den Dienststellen mit höchstens 1 999 Beschäftigten und einem großen Zuständigkeits- oder komplexen Aufgabenbereich zwei oder drei Stellvertreterinnen,
 
-4. in den Verwaltungen mit einem großen Geschäftsbereich, die von der Ausnahmeregelung nach Absatz 2 Gebrauch machen, sowie in Verwaltungen, zu denen Dienststellen mit weniger als 100 Beschäftigten gehören, die keine eigene Gleichstellungsbeauftragte wählen, a)bei insgesamt höchstens 1 499 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, eine Stellvertreterin,b)bei insgesamt mindestens 1 500 und höchstens 1 999 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, zwei Stellvertreterinnen,c)bei insgesamt mindestens 2 000 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, drei Stellvertreterinnen und bei insgesamt höchstens 1 499 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, eine Stellvertreterin, bei insgesamt mindestens 1 500 und höchstens 1 999 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, zwei Stellvertreterinnen, bei insgesamt mindestens 2 000 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, drei Stellvertreterinnen und
+4. in den Verwaltungen mit einem großen Geschäftsbereich, die von der Ausnahmeregelung nach Absatz 2 Gebrauch machen, sowie in Verwaltungen, zu denen Dienststellen mit weniger als 100 Beschäftigten gehören, die keine eigene Gleichstellungsbeauftragte wählen,
+
+a) bei insgesamt höchstens 1 499 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, eine Stellvertreterin,
+
+b) bei insgesamt mindestens 1 500 und höchstens 1 999 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, zwei Stellvertreterinnen,
+
+c) bei insgesamt mindestens 2 000 Beschäftigten in allen Dienststellen, die durch eine Gleichstellungsbeauftragte vertreten werden, drei Stellvertreterinnen und
 
 5. in den Dienststellen mit mindestens 2 000 Beschäftigten drei Stellvertreterinnen.
 
@@ -382,7 +419,17 @@ Die Dienststelle hat den Gleichstellungsplan innerhalb eines Monats nach Beginn 
 
 (1) Die Dienststelle beteiligt die Gleichstellungsbeauftragten frühzeitig, insbesondere bei
 
-1. personellen Angelegenheiten; dies betrifft die Vorbereitung und Entscheidung über a)die Vergabe von Ausbildungsplätzen,b)die Einstellung und die Versetzung sowie die Abordnung und Umsetzung von Beschäftigten für jeweils mehr als drei Monate,c)die Fortbildung und den beruflichen Aufstieg von Beschäftigten,d)die Abmahnung, die Einleitung und den Abschluss eines Disziplinarverfahrens einschließlich der vorläufigen Dienstenthebung,e)Kündigung sowie Aufhebungsvertrag, Entlassung, Versetzung in den Ruhestand und vergleichbare Entscheidungen, die Vergabe von Ausbildungsplätzen, die Einstellung und die Versetzung sowie die Abordnung und Umsetzung von Beschäftigten für jeweils mehr als drei Monate, die Fortbildung und den beruflichen Aufstieg von Beschäftigten, die Abmahnung, die Einleitung und den Abschluss eines Disziplinarverfahrens einschließlich der vorläufigen Dienstenthebung, Kündigung sowie Aufhebungsvertrag, Entlassung, Versetzung in den Ruhestand und vergleichbare Entscheidungen,
+1. personellen Angelegenheiten; dies betrifft die Vorbereitung und Entscheidung über
+
+a) die Vergabe von Ausbildungsplätzen,
+
+b) die Einstellung und die Versetzung sowie die Abordnung und Umsetzung von Beschäftigten für jeweils mehr als drei Monate,
+
+c) die Fortbildung und den beruflichen Aufstieg von Beschäftigten,
+
+d) die Abmahnung, die Einleitung und den Abschluss eines Disziplinarverfahrens einschließlich der vorläufigen Dienstenthebung,
+
+e) Kündigung sowie Aufhebungsvertrag, Entlassung, Versetzung in den Ruhestand und vergleichbare Entscheidungen,
 
 2. organisatorischen und sozialen Angelegenheiten,
 
@@ -412,13 +459,39 @@ Die Dienststelle hat den Gleichstellungsplan innerhalb eines Monats nach Beginn 
 
 2. in Dienststellen mit mindestens 1 500 und höchstens 1 999 Beschäftigten für eine der beiden Stellvertreterinnen im Umfang von bis zur Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft,
 
-3. in Dienststellen mit mindestens 2 000 und höchstens 2 499 Beschäftigten a)für zwei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderb)für eine Stellvertreterin im Umfang der Regelarbeitszeit einer Vollzeitkraft, für zwei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder für eine Stellvertreterin im Umfang der Regelarbeitszeit einer Vollzeitkraft,
+3. in Dienststellen mit mindestens 2 000 und höchstens 2 499 Beschäftigten
 
-4. in Dienststellen mit mindestens 2 500 Beschäftigten a)für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderb)für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft, für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft,
+a) für zwei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder
 
-5. in denjenigen Dienststellen mit höchstens 1 999 Beschäftigten, die einen großen Zuständigkeitsbereich oder einen komplexen Aufgabenbereich haben, a)bei zwei Stellvertreterinnen aa)für beide Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderbb)für eine der beiden Stellvertreterinnen im Umfang der Regelarbeitszeit einer Vollzeitkraft,b)bei drei Stellvertreterinnen aa)für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderbb)für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft, bei zwei Stellvertreterinnen aa)für beide Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderbb)für eine der beiden Stellvertreterinnen im Umfang der Regelarbeitszeit einer Vollzeitkraft, für beide Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder für eine der beiden Stellvertreterinnen im Umfang der Regelarbeitszeit einer Vollzeitkraft, bei drei Stellvertreterinnen aa)für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderbb)für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft, für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft,
+b) für eine Stellvertreterin im Umfang der Regelarbeitszeit einer Vollzeitkraft,
 
-6. in denjenigen Dienststellen mit mindestens 2 000 und höchstens 2 499 Beschäftigten, die einen großen Zuständigkeitsbereich oder einen komplexen Aufgabenbereich haben, a)für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oderb)für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft. für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft.
+4. in Dienststellen mit mindestens 2 500 Beschäftigten
+
+a) für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder
+
+b) für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft,
+
+5. in denjenigen Dienststellen mit höchstens 1 999 Beschäftigten, die einen großen Zuständigkeitsbereich oder einen komplexen Aufgabenbereich haben,
+
+a) bei zwei Stellvertreterinnen
+
+aa) für beide Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder
+
+bb) für eine der beiden Stellvertreterinnen im Umfang der Regelarbeitszeit einer Vollzeitkraft,
+
+b) bei drei Stellvertreterinnen
+
+aa) für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder
+
+bb) für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft,
+
+6. in denjenigen Dienststellen mit mindestens 2 000 und höchstens 2 499 Beschäftigten, die einen großen Zuständigkeitsbereich oder einen komplexen Aufgabenbereich haben,
+
+a) für alle drei Stellvertreterinnen jeweils im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft oder
+
+b) für eine Stellvertreterin im Umfang der regelmäßigen Arbeitszeit einer Vollzeitkraft und für eine weitere Stellvertreterin im Umfang der Hälfte der regelmäßigen Arbeitszeit einer Vollzeitkraft.
+
+Satz 2 Nummer 1 bis 4 gilt in den Verwaltungen mit einem großen Geschäftsbereich, die von der Ausnahmeregelung nach § 19 Absatz 2 Gebrauch machen, sowie in Verwaltungen, zu denen Dienststellen mit weniger als 100 Beschäftigten gehören, die keine eigene Gleichstellungsbeauftragte wählen, hinsichtlich der Gesamtzahl der im Zuständigkeitsbereich der Gleichstellungsbeauftragten tätigen Beschäftigten entsprechend. Der Umfang der Entlastung der einzelnen Stellvertreterinnen nach den Sätzen 2 und 3 darf nicht auf die Entlastung der Gleichstellungsbeauftragten angerechnet werden.
 
 (6) Vertrauensfrauen werden von anderweitigen Tätigkeiten in dem Ausmaß entlastet, wie dies zur ordnungsgemäßen Wahrnehmung ihrer Aufgaben als Informationsvermittlerin erforderlich ist. Die Entlastung beträgt mindestens ein Zehntel und bis zu einem Viertel der regelmäßigen Arbeitszeit einer Vollzeitkraft.
 
@@ -542,11 +615,17 @@ Für den Bundesnachrichtendienst gilt dieses Gesetz mit folgenden Abweichungen:
 
 4. Bewerbung, Einstellung sowie beruflicher Aufstieg,
 
-5. beruflicher Aufstieg von a)Beschäftigten, die eine Beurlaubung auf Grund von Familien- oder Pflegeaufgaben in Anspruch genommen haben, undb)Beschäftigten, die eine solche Beurlaubung nicht in Anspruch genommen haben, Beschäftigten, die eine Beurlaubung auf Grund von Familien- oder Pflegeaufgaben in Anspruch genommen haben, und Beschäftigten, die eine solche Beurlaubung nicht in Anspruch genommen haben,
+5. beruflicher Aufstieg von
+
+a) Beschäftigten, die eine Beurlaubung auf Grund von Familien- oder Pflegeaufgaben in Anspruch genommen haben, und
+
+b) Beschäftigten, die eine solche Beurlaubung nicht in Anspruch genommen haben,
 
 6. die Zahl von Beschäftigten in Führungspositionen ab Ebene der Referatsleitung in Voll- und Teilzeitbeschäftigung sowie
 
 7. Beurteilungsergebnisse von Regelbeurteilungen im höheren Dienst in den in § 3 Nummer 5 Buchstabe a und b genannten Dienststellen.
+
+Die Daten nach Satz 1 Nummer 1 bis 3 und 6 sind zum 30. Juni des Berichtsjahres zu erfassen. Die Daten nach Satz 1 Nummer 4, 5 und 7 sind für den Zeitraum vom 1. Juli des vorletzten Jahres bis zum 30. Juni des Berichtsjahres zu erfassen. Die Sätze 1 bis 3 finden unter Beachtung der datenschutzrechtlichen Vorgaben auf Beschäftigte mit dem Geschlechtseintrag „divers“ oder „keine Angabe“ entsprechende Anwendung, soweit Informationen dazu vorliegen. Die Daten der nachgeordneten Bundesbehörden sowie des mittelbaren Bundesdienstes sind bis zum 30. September der obersten Bundesbehörde oder der obersten Aufsichtsbehörde zu melden. Die obersten Bundesbehörden melden dem Statistischen Bundesamt bis zum 31. Dezember ihre eigenen Daten, die zusammengefassten Daten des jeweiligen Geschäftsbereichs sowie die zusammengefassten Daten der ihrer Rechtsaufsicht unterstehenden mittelbaren Bundesverwaltung. Bei der Zusammenfassung sind die Gruppen Körperschaften, Anstalten und Stiftungen, bei Körperschaften der Sozialversicherung die Zweige der Sozialversicherung voneinander zu trennen.
 
 (2) Jede oberste Bundesbehörde erfasst jährlich die Zahl aller in der obersten Bundesbehörde beschäftigten Frauen und Männer sowie die Zahl der Frauen und Männer nach folgenden weiteren Kriterien:
 
@@ -559,6 +638,8 @@ Für den Bundesnachrichtendienst gilt dieses Gesetz mit folgenden Abweichungen:
 4. Inanspruchnahme einer Beurlaubung auf Grund von Familien- oder Pflegeaufgaben,
 
 5. beruflicher Aufstieg.
+
+Soweit hierüber Informationen vorliegen, wird unter Beachtung der datenschutzrechtlichen Vorgaben auch die jeweilige Zahl der Beschäftigten mit dem Geschlechtseintrag „divers“ oder „keine Angabe“ erfasst. Die Daten nach Satz 1 Nummer 1 bis 4 sind zum 30. Juni des Berichtsjahres zu erfassen, die Daten nach Satz 1 Nummer 5 für den Zeitraum vom 1. Juli des Vorjahres bis zum 30. Juni des Berichtsjahres. Die Meldung an das Statistische Bundesamt hat bis zum 30. September zu erfolgen.
 
 (3) Das Statistische Bundesamt erstellt im Auftrag des Bundesministeriums für Familie, Senioren, Frauen und Jugend
 
@@ -579,6 +660,8 @@ Für den Bundesnachrichtendienst gilt dieses Gesetz mit folgenden Abweichungen:
 2. inwieweit die Ziele dieses Gesetzes erreicht sind und
 
 3. wie dieses Gesetz angewendet worden ist.
+
+Zudem weist er vorbildhafte Gleichstellungsmaßnahmen einzelner Dienststellen aus.
 
 (2) Grundlage des Gleichstellungsberichts sind die nach § 38 Absatz 1 und 2 erfassten Daten. Die obersten Bundesbehörden haben durch die Bereitstellung der erforderlichen Angaben bei der Erstellung des Gleichstellungsberichts mitzuwirken.
 

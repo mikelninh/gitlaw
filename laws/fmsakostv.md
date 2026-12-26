@@ -2,7 +2,8 @@
 
 **Abkürzung:** FMSAKostV
 **Ausfertigungsdatum:** 2015-11-06
-**Stand:** Zukünftige amtl. Langüberschrift: Verordnung über die Erstattung und Umlage von Kosten im Zusammenhang mit der Finanzmarktstabilisierung (ab 1.1.2026; BGBl. 2025 I Nr. 69)
+**Stand:** Zuletzt geändert durch Art. 6 G v. 28.2.2025 I Nr. 69
+**Hinweis:** Zukünftige amtl. Langüberschrift: Verordnung über die Erstattung und Umlage von Kosten im Zusammenhang mit der Finanzmarktstabilisierung (ab 1.1.2026; BGBl. 2025 I Nr. 69); Zukünftige amtl. Kurzüberschrift: FMS-Kostenverordnung (ab 1.1.2026; BGBl. 2025 I Nr. 69); Zukünftige amtl. Buchstabenankürzung: FMSKostV (ab 1.1.2026; BGBl. 2025 I Nr. 69)
 
 ---
 

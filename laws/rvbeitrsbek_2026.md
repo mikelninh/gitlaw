@@ -12,3 +12,5 @@ Aufgrund des § 158 Absatz 4 des Sechsten Buches Sozialgesetzbuch, der zuletzt d
 Der Beitragssatz für das Jahr 2026 beträgt weiterhin in der allgemeinen Rentenversicherung 18,6 Prozent und in der knappschaftlichen Rentenversicherung 24,7 Prozent.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

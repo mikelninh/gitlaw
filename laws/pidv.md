@@ -36,7 +36,11 @@ Im Sinne dieser Verordnung
 
 2. ist reproduktionsmedizinische Maßnahme die künstliche Befruchtung mit anschließender Gewinnung und Aufbereitung von Zellen,
 
-3. sind Zellen im Sinne der Nummern 1 und 2 Stammzellen, die a)einem in vitro erzeugten Embryo entnommen worden sind und die Fähigkeit besitzen, sich in entsprechender Umgebung selbst durch Zellteilung zu vermehren, undb)sich selbst oder deren Tochterzellen sich unter geeigneten Bedingungen zu Zellen unterschiedlicher Spezialisierung, jedoch nicht zu einem Individuum zu entwickeln vermögen. einem in vitro erzeugten Embryo entnommen worden sind und die Fähigkeit besitzen, sich in entsprechender Umgebung selbst durch Zellteilung zu vermehren, und sich selbst oder deren Tochterzellen sich unter geeigneten Bedingungen zu Zellen unterschiedlicher Spezialisierung, jedoch nicht zu einem Individuum zu entwickeln vermögen.
+3. sind Zellen im Sinne der Nummern 1 und 2 Stammzellen, die
+
+a) einem in vitro erzeugten Embryo entnommen worden sind und die Fähigkeit besitzen, sich in entsprechender Umgebung selbst durch Zellteilung zu vermehren, und
+
+b) sich selbst oder deren Tochterzellen sich unter geeigneten Bedingungen zu Zellen unterschiedlicher Spezialisierung, jedoch nicht zu einem Individuum zu entwickeln vermögen.
 
 ## Abschnitt 2: Anforderungen an Zentren und Ethikkommissionen
 
@@ -48,6 +52,8 @@ Im Sinne dieser Verordnung
 
 2. von der zuständigen Behörde für die Durchführung der Präimplantationsdiagnostik zugelassen ist.
 
+Als Zentren können auch reproduktionsmedizinische und humangenetische Einrichtungen zugelassen werden, zwischen denen durch Kooperationsvertrag sichergestellt ist, dass die in Satz 1 genannten Voraussetzungen erfüllt sind.
+
 (2) Eine Zulassung darf auf Antrag nur erteilt werden, wenn
 
 1. das Zentrum über ein System der internen Qualitätssicherung verfügt und an geeigneten externen Qualitätssicherungsmaßnahmen teilnimmt,
@@ -56,9 +62,31 @@ Im Sinne dieser Verordnung
 
 3. das Zentrum sicherstellt, dass die erforderliche Beratung zu den medizinischen, psychischen und sozialen Folgen der mit der Präimplantationsdiagnostik verbundenen Maßnahmen durch eine Ärztin oder einen Arzt erfolgt, die oder der die Maßnahmen nicht selbst durchführt,
 
-4. für den Bereich der reproduktionsmedizinischen Maßnahme a)die Person, die die reproduktionsmedizinische Einrichtung leitet, Fachärztin oder Facharzt für Frauenheilkunde und Geburtshilfe ist und über die Schwerpunktbezeichnung „Gynäkologische Endokrinologie und Reproduktionsmedizin“ verfügt,b)in der reproduktionsmedizinischen Einrichtung Kenntnisse und Erfahrungen in den Bereichen Endokrinologie der Reproduktion, gynäkologische Sonographie, operative Gynäkologie, Reproduktionsbiologie mit dem Schwerpunkt der In-vitro-Kultur, Andrologie und psychosomatische Grundversorgung vorhanden sind,c)die reproduktionsmedizinische Einrichtung über hinreichende praktische Erfahrung verfügt, insbesondere über Erfahrungen mit In-vitro-Fertilisation, intracytoplasmatischer Spermieninjektion oder vergleichbaren Verfahren, mit Embryonentransfer und mit Techniken zur Gewinnung von Zellen und zu deren Aufbereitung,d)die reproduktionsmedizinische Einrichtung über ein zellbiologisches Labor mit den notwendigen fachlichen Erfahrungen zur Zellaufbereitung verfügt und die Person, die die reproduktionsmedizinische Einrichtung leitet, Fachärztin oder Facharzt für Frauenheilkunde und Geburtshilfe ist und über die Schwerpunktbezeichnung „Gynäkologische Endokrinologie und Reproduktionsmedizin“ verfügt, in der reproduktionsmedizinischen Einrichtung Kenntnisse und Erfahrungen in den Bereichen Endokrinologie der Reproduktion, gynäkologische Sonographie, operative Gynäkologie, Reproduktionsbiologie mit dem Schwerpunkt der In-vitro-Kultur, Andrologie und psychosomatische Grundversorgung vorhanden sind, die reproduktionsmedizinische Einrichtung über hinreichende praktische Erfahrung verfügt, insbesondere über Erfahrungen mit In-vitro-Fertilisation, intracytoplasmatischer Spermieninjektion oder vergleichbaren Verfahren, mit Embryonentransfer und mit Techniken zur Gewinnung von Zellen und zu deren Aufbereitung, die reproduktionsmedizinische Einrichtung über ein zellbiologisches Labor mit den notwendigen fachlichen Erfahrungen zur Zellaufbereitung verfügt und
+4. für den Bereich der reproduktionsmedizinischen Maßnahme
 
-5. für die Maßnahme der genetischen Untersuchung a)die Person, die die humangenetische Einrichtung leitet, Fachärztin oder Facharzt für Humangenetik ist,b)die humangenetische Einrichtung über Folgendes verfügt: aa)eine Akkreditierung durch die Deutsche Akkreditierungsstelle für aaa)vergleichende Genomhybridisierung oder molekularzytogenetische Untersuchungen undbbb)molekulargenetische Untersuchungen sowiebb)hinreichende praktische Erfahrung mit der Anwendung dieser Untersuchungsmethoden an Einzelzellen. die Person, die die humangenetische Einrichtung leitet, Fachärztin oder Facharzt für Humangenetik ist, die humangenetische Einrichtung über Folgendes verfügt: aa)eine Akkreditierung durch die Deutsche Akkreditierungsstelle für aaa)vergleichende Genomhybridisierung oder molekularzytogenetische Untersuchungen undbbb)molekulargenetische Untersuchungen sowiebb)hinreichende praktische Erfahrung mit der Anwendung dieser Untersuchungsmethoden an Einzelzellen. eine Akkreditierung durch die Deutsche Akkreditierungsstelle für aaa)vergleichende Genomhybridisierung oder molekularzytogenetische Untersuchungen undbbb)molekulargenetische Untersuchungen sowie vergleichende Genomhybridisierung oder molekularzytogenetische Untersuchungen und molekulargenetische Untersuchungen sowie hinreichende praktische Erfahrung mit der Anwendung dieser Untersuchungsmethoden an Einzelzellen.
+a) die Person, die die reproduktionsmedizinische Einrichtung leitet, Fachärztin oder Facharzt für Frauenheilkunde und Geburtshilfe ist und über die Schwerpunktbezeichnung „Gynäkologische Endokrinologie und Reproduktionsmedizin“ verfügt,
+
+b) in der reproduktionsmedizinischen Einrichtung Kenntnisse und Erfahrungen in den Bereichen Endokrinologie der Reproduktion, gynäkologische Sonographie, operative Gynäkologie, Reproduktionsbiologie mit dem Schwerpunkt der In-vitro-Kultur, Andrologie und psychosomatische Grundversorgung vorhanden sind,
+
+c) die reproduktionsmedizinische Einrichtung über hinreichende praktische Erfahrung verfügt, insbesondere über Erfahrungen mit In-vitro-Fertilisation, intracytoplasmatischer Spermieninjektion oder vergleichbaren Verfahren, mit Embryonentransfer und mit Techniken zur Gewinnung von Zellen und zu deren Aufbereitung,
+
+d) die reproduktionsmedizinische Einrichtung über ein zellbiologisches Labor mit den notwendigen fachlichen Erfahrungen zur Zellaufbereitung verfügt und
+
+5. für die Maßnahme der genetischen Untersuchung
+
+a) die Person, die die humangenetische Einrichtung leitet, Fachärztin oder Facharzt für Humangenetik ist,
+
+b) die humangenetische Einrichtung über Folgendes verfügt:
+
+aa) eine Akkreditierung durch die Deutsche Akkreditierungsstelle für
+
+aaa) vergleichende Genomhybridisierung oder molekularzytogenetische Untersuchungen und
+
+bbb) molekulargenetische Untersuchungen sowie
+
+bb) hinreichende praktische Erfahrung mit der Anwendung dieser Untersuchungsmethoden an Einzelzellen.
+
+Ein Anspruch auf Zulassung besteht nicht. Bei notwendiger Auswahl zwischen mehreren geeigneten Zentren oder Einrichtungen, die eine Zulassung beantragen, entscheidet die zuständige Behörde unter Berücksichtigung der öffentlichen Interessen, der Vielfalt der Bewerber und des Bedarfs an Zentren für Präimplantationsdiagnostik.
 
 (2a) Durch Staatsvertrag können die Länder regeln, dass die Zentren in den beteiligten Ländern durch eine gemeinsame Stelle zugelassen werden.
 
@@ -115,6 +143,8 @@ Im Sinne dieser Verordnung
 3. Gutachten anfordern oder
 
 4. die Antragsberechtigte mündlich anhören.
+
+Die Ethikkommissionen sind verpflichtet, in den Fällen von Satz 1 Nummer 2 und 3 die personenbezogenen Daten zu anonymisieren oder, solange eine Anonymisierung zur Erlangung der notwendigen Erkenntnisse noch nicht möglich ist, zu pseudonymisieren.
 
 (3) Ärztinnen und Ärzte sind von der Prüfung eines Antrags auf Durchführung einer Präimplantationsdiagnostik ausgeschlossen, wenn sie im Fall einer zustimmenden Bewertung des Antrags die Präimplantationsdiagnostik durchführen, an der künstlichen Befruchtung beteiligt sein werden oder in dem Zentrum, in dem die Präimplantationsdiagnostik oder die künstliche Befruchtung durchgeführt werden soll, tätig sind.
 

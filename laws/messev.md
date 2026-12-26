@@ -30,15 +30,39 @@
 
 8. Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von Flüssigkeiten,
 
-9. Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von anderen Medien als Flüssigkeiten, sofern dadurch Folgendes bestimmt werden soll: a)der Feuchtegehalt von Getreide und Ölfrüchten,b)die Schüttdichte von Getreide,c)der Atemalkoholgehalt,d)der Fettgehalt von Milcherzeugnissen,e)der Muskelfleischanteil von Schweineschlachtkörpern, der Feuchtegehalt von Getreide und Ölfrüchten, die Schüttdichte von Getreide, der Atemalkoholgehalt, der Fettgehalt von Milcherzeugnissen, der Muskelfleischanteil von Schweineschlachtkörpern,
+9. Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von anderen Medien als Flüssigkeiten, sofern dadurch Folgendes bestimmt werden soll:
+
+a) der Feuchtegehalt von Getreide und Ölfrüchten,
+
+b) die Schüttdichte von Getreide,
+
+c) der Atemalkoholgehalt,
+
+d) der Fettgehalt von Milcherzeugnissen,
+
+e) der Muskelfleischanteil von Schweineschlachtkörpern,
 
 10. sonstige Messgrößen bei der Lieferung von strömenden Flüssigkeiten oder strömenden Gasen,
 
 11. Schalldruckpegel und daraus abgeleitete Messgrößen,
 
-12. Messgrößen im öffentlichen Verkehr, sofern dies folgenden Zwecken dient: a)der amtlichen Überwachung des öffentlichen Verkehrs,b)der Ermittlung des Beförderungsentgelts in Taxen,c)der Ermittlung des Entgelts bei Mietkraftfahrzeugen, wenn das Entgelt nach gefahrener Wegstrecke berechnet wird, der amtlichen Überwachung des öffentlichen Verkehrs, der Ermittlung des Beförderungsentgelts in Taxen, der Ermittlung des Entgelts bei Mietkraftfahrzeugen, wenn das Entgelt nach gefahrener Wegstrecke berechnet wird,
+12. Messgrößen im öffentlichen Verkehr, sofern dies folgenden Zwecken dient:
 
-13. Dosis ionisierender Strahlung, sofern es sich um die nachfolgend genannten Messgeräte zur Ermittlung der Dosis durch Photonenstrahlung handelt, der Energienenngebrauchsbereich der Messgeräte ganz oder teilweise in den Photonenenergiebereich von 0,005 bis 7 Megaelektronvolt fällt und der Messbereich zur Ermittlung der Dosis ionisierender Strahlung ganz oder teilweise innerhalb der nachfolgenden Grenzen liegt: a)Personendosimeter zwischen 10 Mikrosievert und 10 Sievert zur Bestimmung der Personendosis,b)ortsveränderliche Ortsdosimeter zwischen 0,1 Mikrosievert durch Stunde und 10 Sievert durch Stunde zur Bestimmung der Ortsdosisleistung und zwischen 0,1 Mikrosievert und 10 Sievert zur Bestimmung der Ortsdosis,c)ortsfeste Ortsdosimeter zwischen 0,1 Mikrosievert durch Stunde und 100 Sievert durch Stunde zur Bestimmung der Ortsdosisleistung und zwischen 0,1 Mikrosievert und 10 Sievert zur Bestimmung der Ortsdosis,d)Diagnostikdosimeter zwischen 1 Mikrogray und 0,3 Gray zur Bestimmung der Luftkerma und zwischen 0,1 Mikrogray durch Sekunde und 10 Milligray durch Sekunde zur Bestimmung der Luftkermaleistung oder oberhalb von 5 Mikrogray mal Meter zur Bestimmung des Luftkerma-Längenprodukts. Personendosimeter zwischen 10 Mikrosievert und 10 Sievert zur Bestimmung der Personendosis, ortsveränderliche Ortsdosimeter zwischen 0,1 Mikrosievert durch Stunde und 10 Sievert durch Stunde zur Bestimmung der Ortsdosisleistung und zwischen 0,1 Mikrosievert und 10 Sievert zur Bestimmung der Ortsdosis, ortsfeste Ortsdosimeter zwischen 0,1 Mikrosievert durch Stunde und 100 Sievert durch Stunde zur Bestimmung der Ortsdosisleistung und zwischen 0,1 Mikrosievert und 10 Sievert zur Bestimmung der Ortsdosis, Diagnostikdosimeter zwischen 1 Mikrogray und 0,3 Gray zur Bestimmung der Luftkerma und zwischen 0,1 Mikrogray durch Sekunde und 10 Milligray durch Sekunde zur Bestimmung der Luftkermaleistung oder oberhalb von 5 Mikrogray mal Meter zur Bestimmung des Luftkerma-Längenprodukts.
+a) der amtlichen Überwachung des öffentlichen Verkehrs,
+
+b) der Ermittlung des Beförderungsentgelts in Taxen,
+
+c) der Ermittlung des Entgelts bei Mietkraftfahrzeugen, wenn das Entgelt nach gefahrener Wegstrecke berechnet wird,
+
+13. Dosis ionisierender Strahlung, sofern es sich um die nachfolgend genannten Messgeräte zur Ermittlung der Dosis durch Photonenstrahlung handelt, der Energienenngebrauchsbereich der Messgeräte ganz oder teilweise in den Photonenenergiebereich von 0,005 bis 7 Megaelektronvolt fällt und der Messbereich zur Ermittlung der Dosis ionisierender Strahlung ganz oder teilweise innerhalb der nachfolgenden Grenzen liegt:
+
+a) Personendosimeter zwischen 10 Mikrosievert und 10 Sievert zur Bestimmung der Personendosis,
+
+b) ortsveränderliche Ortsdosimeter zwischen 0,1 Mikrosievert durch Stunde und 10 Sievert durch Stunde zur Bestimmung der Ortsdosisleistung und zwischen 0,1 Mikrosievert und 10 Sievert zur Bestimmung der Ortsdosis,
+
+c) ortsfeste Ortsdosimeter zwischen 0,1 Mikrosievert durch Stunde und 100 Sievert durch Stunde zur Bestimmung der Ortsdosisleistung und zwischen 0,1 Mikrosievert und 10 Sievert zur Bestimmung der Ortsdosis,
+
+d) Diagnostikdosimeter zwischen 1 Mikrogray und 0,3 Gray zur Bestimmung der Luftkerma und zwischen 0,1 Mikrogray durch Sekunde und 10 Milligray durch Sekunde zur Bestimmung der Luftkermaleistung oder oberhalb von 5 Mikrogray mal Meter zur Bestimmung des Luftkerma-Längenprodukts.
 
 (2) Die in Absatz 1 Nummer 1 bis 12 genannten Messgeräte unterfallen vorbehaltlich des Satzes 2 dem Mess- und Eichgesetz und dieser Verordnung, wenn sie bestimmt sind
 
@@ -46,11 +70,17 @@
 
 2. zur Bestimmung der Masse bei Analysen in medizinischen Laboratorien,
 
-3. zur Bestimmung der Masse, des Volumens, des Drucks, der Temperatur und der Dichte bei a)der Herstellung von Arzneimitteln in Apotheken auf Grund ärztlicher Verschreibung oderb)Analysen in pharmazeutischen Laboratorien, der Herstellung von Arzneimitteln in Apotheken auf Grund ärztlicher Verschreibung oder Analysen in pharmazeutischen Laboratorien,
+3. zur Bestimmung der Masse, des Volumens, des Drucks, der Temperatur und der Dichte bei
+
+a) der Herstellung von Arzneimitteln in Apotheken auf Grund ärztlicher Verschreibung oder
+
+b) Analysen in pharmazeutischen Laboratorien,
 
 4. zur Bestimmung der Masse bei der Ausübung der Heilkunde beim Wiegen von Patienten aus Gründen der ärztlichen Überwachung, Untersuchung und Behandlung oder
 
 5. zur Bestimmung des Reifendrucks von Kraftfahrzeugreifen in Betrieben des Kraftfahrzeuggewerbes oder an Tankstellen und Kraftfahrzeugpflegestellen, soweit diese der Allgemeinheit zugänglich sind.
+
+Messgeräte zur Bestimmung der Temperatur oder des Drucks im geschäftlichen Verkehr unterfallen dem Mess- und Eichgesetz und dieser Verordnung nur, wenn die Bestimmung der Temperatur oder des Drucks der Ermittlung anderer Messgrößen dient.
 
 (3) Die in Absatz 1 Nummer 13 genannten Messgeräte unterfallen dem Mess- und Eichgesetz und dieser Verordnung nur, wenn das Verwenden derartiger Messgeräte
 
@@ -59,6 +89,14 @@
 2. zur Messung der Ortsdosisleistung nach den Vorschriften über die Beförderung gefährlicher Güter erfolgt oder
 
 3. zur amtlichen Überwachung der in Nummer 1 und 2 genannten Verwendungen erfolgt.
+
+Die in Absatz 1 Nummer 13 genannten Messgeräte unterfallen dem Mess- und Eichgesetz und dieser Verordnung nicht, wenn sie
+
+1. im Geschäftsbereich des Bundesministeriums der Verteidigung verwendet werden,
+
+2. für Zwecke der Verteidigung bestimmt sind und
+
+3. die Messrichtigkeit auf andere Weise gewährleistet ist.
 
 (4) Das Mess- und Eichgesetz und diese Verordnung sind anzuwenden auf Medizinprodukte im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung, wenn es sich bei diesen Medizinprodukten handelt um
 
@@ -110,15 +148,43 @@ Das Mess- und Eichgesetz und diese Verordnung sind nicht anzuwenden auf folgende
 
 8. Quittungsdrucker für Taxameter und Wegstreckenzähler.
 
+Satz 1 Nummer 7 ist nicht für Zusatzeinrichtungen an nicht selbsttätigen Waagen anzuwenden.
+
 ### § 5 — Vom Anwendungsbereich ausgenommene Verwendungen
 
 (1) Auf Messgeräte oder Messwerte, die im geschäftlichen Verkehr verwendet werden, sind das Mess- und Eichgesetz und diese Verordnung nicht anzuwenden
 
-1. zur Ermittlung von leitungsgebundenen Leistungen a)in Erdöl- und Erdgasgewinnungsanlagen, die nur zur verhältnismäßigen Aufteilung einer Liefermenge auf verschiedene Geschäftspartner dienen,b)für Wasser, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 2 000 Kubikmeter pro Stunde ausgelegt sind,c)für Flüssigkeiten außer Wasser, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 600 Kubikmeter pro Stunde ausgelegt sind,d)für die Mengenmessung von Brenngasen, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 150 000 Kubikmeter pro Stunde im Normzustand ausgelegt sind,e)für Brenngase mit Brennwerten unter 6,5 Kilowattstunden pro Kubikmeter, die unter einem Überdruck von weniger als 3 bar stehen, oder für Druckluft oder andere Gase außer für Brenngase, wenn Lieferer und Empfänger die Liefermenge unabhängig voneinander messen oder die Messgeräte durch fachkundiges Personal von Lieferer und Empfänger gemeinsam überwacht werden,f)für Elektrizität mit einer höchsten dauernd zulässigen Betriebsspannung von mindestens 123 Kilovolt oder bei einer Nennstromstärke von mehr als 5 Kiloampere,g)für die Wärmemenge, zu deren Bestimmung Messgeräte in Form von Kälte- oder Wärmezählern erforderlich sind, die zumindest für eine Nennleistung von 10 Megawatt ausgelegt sind;wird die Abgabe von leitungsgebundenen Leistungen an einen Partner mit mehreren Messgeräten in einer Messstation ermittelt, so sind die genannten maximalen Durchflusswerte auf die Summe der Maximalwerte der einzelnen Messgeräte anzuwenden, in Erdöl- und Erdgasgewinnungsanlagen, die nur zur verhältnismäßigen Aufteilung einer Liefermenge auf verschiedene Geschäftspartner dienen, für Wasser, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 2 000 Kubikmeter pro Stunde ausgelegt sind, für Flüssigkeiten außer Wasser, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 600 Kubikmeter pro Stunde ausgelegt sind, für die Mengenmessung von Brenngasen, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 150 000 Kubikmeter pro Stunde im Normzustand ausgelegt sind, für Brenngase mit Brennwerten unter 6,5 Kilowattstunden pro Kubikmeter, die unter einem Überdruck von weniger als 3 bar stehen, oder für Druckluft oder andere Gase außer für Brenngase, wenn Lieferer und Empfänger die Liefermenge unabhängig voneinander messen oder die Messgeräte durch fachkundiges Personal von Lieferer und Empfänger gemeinsam überwacht werden, für Elektrizität mit einer höchsten dauernd zulässigen Betriebsspannung von mindestens 123 Kilovolt oder bei einer Nennstromstärke von mehr als 5 Kiloampere, für die Wärmemenge, zu deren Bestimmung Messgeräte in Form von Kälte- oder Wärmezählern erforderlich sind, die zumindest für eine Nennleistung von 10 Megawatt ausgelegt sind;
+1. zur Ermittlung von leitungsgebundenen Leistungen
 
-2. bei der Abgabe von Beton a)zur Bestimmung der Dichte von Beton,b)zur Bestimmung des Volumens von Beton, zur Bestimmung der Dichte von Beton, zur Bestimmung des Volumens von Beton,
+a) in Erdöl- und Erdgasgewinnungsanlagen, die nur zur verhältnismäßigen Aufteilung einer Liefermenge auf verschiedene Geschäftspartner dienen,
 
-3. beim Ausschank von a)Mischgetränken, die unmittelbar vor dem Ausschank aus mehr als zwei Getränken gemischt werden oder deren wesentlicher Bestandteil eine gefrorene oder halbgefrorene Flüssigkeit ist,b)Kaffee-, Tee-, Kakao- oder Schokoladengetränken,c)schäumenden Getränken, sofern nichtdurchsichtige Ausschankmaße verwendet werden und gewährleistet ist, dass auf Verlangen des Kunden in seiner Anwesenheit die Füllmenge mittels eines Umfüllmaßes überprüft wird und er auf diese Möglichkeit deutlich sichtbar hingewiesen wird, Mischgetränken, die unmittelbar vor dem Ausschank aus mehr als zwei Getränken gemischt werden oder deren wesentlicher Bestandteil eine gefrorene oder halbgefrorene Flüssigkeit ist, Kaffee-, Tee-, Kakao- oder Schokoladengetränken, schäumenden Getränken, sofern nichtdurchsichtige Ausschankmaße verwendet werden und gewährleistet ist, dass auf Verlangen des Kunden in seiner Anwesenheit die Füllmenge mittels eines Umfüllmaßes überprüft wird und er auf diese Möglichkeit deutlich sichtbar hingewiesen wird,
+b) für Wasser, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 2 000 Kubikmeter pro Stunde ausgelegt sind,
+
+c) für Flüssigkeiten außer Wasser, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 600 Kubikmeter pro Stunde ausgelegt sind,
+
+d) für die Mengenmessung von Brenngasen, wenn Messgeräte zur Messung erforderlich sind, die zumindest für einen maximalen Durchfluss von 150 000 Kubikmeter pro Stunde im Normzustand ausgelegt sind,
+
+e) für Brenngase mit Brennwerten unter 6,5 Kilowattstunden pro Kubikmeter, die unter einem Überdruck von weniger als 3 bar stehen, oder für Druckluft oder andere Gase außer für Brenngase, wenn Lieferer und Empfänger die Liefermenge unabhängig voneinander messen oder die Messgeräte durch fachkundiges Personal von Lieferer und Empfänger gemeinsam überwacht werden,
+
+f) für Elektrizität mit einer höchsten dauernd zulässigen Betriebsspannung von mindestens 123 Kilovolt oder bei einer Nennstromstärke von mehr als 5 Kiloampere,
+
+g) für die Wärmemenge, zu deren Bestimmung Messgeräte in Form von Kälte- oder Wärmezählern erforderlich sind, die zumindest für eine Nennleistung von 10 Megawatt ausgelegt sind;
+
+wird die Abgabe von leitungsgebundenen Leistungen an einen Partner mit mehreren Messgeräten in einer Messstation ermittelt, so sind die genannten maximalen Durchflusswerte auf die Summe der Maximalwerte der einzelnen Messgeräte anzuwenden,
+
+2. bei der Abgabe von Beton
+
+a) zur Bestimmung der Dichte von Beton,
+
+b) zur Bestimmung des Volumens von Beton,
+
+3. beim Ausschank von
+
+a) Mischgetränken, die unmittelbar vor dem Ausschank aus mehr als zwei Getränken gemischt werden oder deren wesentlicher Bestandteil eine gefrorene oder halbgefrorene Flüssigkeit ist,
+
+b) Kaffee-, Tee-, Kakao- oder Schokoladengetränken,
+
+c) schäumenden Getränken, sofern nichtdurchsichtige Ausschankmaße verwendet werden und gewährleistet ist, dass auf Verlangen des Kunden in seiner Anwesenheit die Füllmenge mittels eines Umfüllmaßes überprüft wird und er auf diese Möglichkeit deutlich sichtbar hingewiesen wird,
 
 4. bei Schiffen, um die Masse der Ladung und das Volumen des Wassers zu bestimmen, das durch die Schiffe verdrängt wird,
 
@@ -135,6 +201,8 @@ Das Mess- und Eichgesetz und diese Verordnung sind nicht anzuwenden auf folgende
 10. in gemeinnützigen Sportvereinen zur Bestimmung von Leistungen, die der Ausübung des Vereinszwecks dienen, sofern die Leistungen zum Selbstkostenpreis abgegeben werden und ein gut sichtbarer Hinweis auf die Ausnahme vom Mess- und Eichgesetz und von dieser Verordnung vor der Vornahme der Leistung gegeben ist,
 
 11. zur Ermittlung von Leistungen, die einen Betrag von 5 Euro je Geschäftsvorgang nicht überschreiten, soweit der Verwender glaubhaft machen kann, dass ein Jahresumsatz von nicht mehr als 2 000 Euro mit Leistungen erwirtschaftet wird, die durch entsprechende Messgeräte ermittelt werden; die Regelung gilt nicht für Ausschankmaße; die vorgenannten Werte für Geschäftsvorgang und Jahresumsatz verändern sich alle drei Jahre entsprechend der Preisentwicklung; die Physikalisch-Technische Bundesanstalt veröffentlicht hierzu im Bundesanzeiger jeweils im März des darauf folgenden Jahres die anhand der durchschnittlichen Veränderung des Verbraucherpreisindexes für Deutschland für die abgelaufenen drei Kalenderjahre ermittelten Beträge.
+
+Satz 1 Nummer 1 Buchstabe d ist nicht für Messgeräte anzuwenden, die an ein Brennwert- oder Gasbeschaffenheitsrekonstruktionssystem angeschlossen sind, dessen Verwendung dem Mess- und Eichgesetz und dieser Verordnung unterfällt oder die zur Bestimmung von Messgrößen nach § 25 Satz 1 Nummer 4 verwendet werden.
 
 (2) Im amtlichen Verkehr sind das Mess- und Eichgesetz und diese Verordnung nicht anzuwenden,
 
@@ -155,6 +223,12 @@ Das Mess- und Eichgesetz und diese Verordnung sind nicht anzuwenden auf folgende
 8. bei der Verwendung von Messgeräten nach Anlage VIIId der Straßenverkehrs-Zulassungs-Ordnung für die amtliche Überwachung des öffentlichen Verkehrs,
 
 9. zur Durchführung sonstiger öffentlicher Überwachungsaufgaben.
+
+Die Ausnahmen gemäß Satz 1 Nummer 6, 7 und 9 sind nur anwendbar, wenn
+
+1. in anderer Weise als nach dem Mess- und Eichgesetz und dieser Verordnung sichergestellt ist, dass das Verwenden der Messgeräte zu einer genaueren Bestimmung von Messwerten führt als dies mit einem für den Verwendungszweck geeigneten Messgerät, das dem Mess- und Eichgesetz entspricht, erreicht wird und die metrologische Rückführung des auszunehmenden Messgeräts gewährleistet ist; die Regelung ist nicht anzuwenden für Messgeräte zur amtlichen Überwachung des öffentlichen Verkehrs; oder
+
+2. die Messrichtigkeit der Geräte für den Bereich, in dem sie bei der Durchführung der amtlichen Aufgabe verwendet werden, ohne Bedeutung ist.
 
 (3) Bei Messungen im öffentlichen Interesse sind das Mess- und Eichgesetz und diese Verordnung nicht anzuwenden auf in Reifenmontiereinrichtungen installierte Reifendruckmessgeräte oder mit ihnen ermittelte Messwerte, wenn der Reifendruck durch ein dem Mess- und Eichgesetz und dieser Verordnung entsprechendes Messgerät kontrolliert wird.
 
@@ -218,6 +292,8 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 
 5. prüfbar sein.
 
+Die Fehlergrenzen sind, sofern nicht anders bestimmt, für jede relevante Einflussgröße zu überprüfen. Einzelheiten zu Umgebungsbedingungen, die Anforderungen von Satz 1 und das Verfahren nach Satz 2 sind in der Anlage 2 festgelegt.
+
 (2) Absatz 1 ist nicht anzuwenden für nichtselbsttätige Waagen.
 
 (3) Teilgeräte und Zusatzeinrichtungen haben den Anforderungen nach Absatz 1 zu genügen, die für ihre Funktionalität maßgeblich sind.
@@ -230,7 +306,11 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 
 1. Wasserzähler, die für die Volumenmessung von sauberem Kalt- oder Warmwasser bestimmt sind und im Haushalt, im Gewerbe oder in der Leichtindustrie verwendet werden (Kurzbezeichnung: EU-Wasserzähler),
 
-2. nachfolgend aufgeführte Messgeräte oder Teilgeräte für Gas, die zur Verwendung im Haushalt, im Gewerbe und in der Leichtindustrie bestimmt sind: a)Gaszähler (Kurzbezeichnung: EU-Gaszähler),b)Mengenumwerter für Gas (Kurzbezeichnung: EU-Gasmengenumwerter), Gaszähler (Kurzbezeichnung: EU-Gaszähler), Mengenumwerter für Gas (Kurzbezeichnung: EU-Gasmengenumwerter),
+2. nachfolgend aufgeführte Messgeräte oder Teilgeräte für Gas, die zur Verwendung im Haushalt, im Gewerbe und in der Leichtindustrie bestimmt sind:
+
+a) Gaszähler (Kurzbezeichnung: EU-Gaszähler),
+
+b) Mengenumwerter für Gas (Kurzbezeichnung: EU-Gasmengenumwerter),
 
 3. Elektrizitätszähler für den Wirkverbrauch, die zur Verwendung im Haushalt, im Gewerbe oder in der Leichtindustrie bestimmt sind (Kurzbezeichnung: EU-Elektrizitätszähler),
 
@@ -238,13 +318,39 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 
 5. Messanlagen für die kontinuierliche und dynamische Messung von Mengen von Flüssigkeiten außer Wasser; die Messanlage umfasst den Zähler und alle Einrichtungen, die erforderlich sind, um eine korrekte Messung zu gewährleisten, oder die dazu dienen, die Messvorgänge zu erleichtern (Kurzbezeichnung: EU-Flüssigkeitsmessanlagen),
 
-6. nachfolgend aufgeführte selbsttätige Waagen: a)selbsttätige Waagen für Einzelwägungen (Kurzbezeichnung: EU-Waagen – selbsttätig für Einzelwägungen),b)selbsttätige Kontrollwaagen (Kurzbezeichnung: EU-Waagen – selbsttätige Kontrollwaagen),c)selbsttätige Gewichtsauszeichnungswaagen (Kurzbezeichnung: EU-Waagen – selbsttätig zur Gewichtsauszeichnung),d)selbsttätige Preisauszeichnungswaagen (Kurzbezeichnung: EU-Waagen – selbsttätig zur Preisauszeichnung),e)selbsttätige Waagen zum Abwägen (Kurzbezeichnung: EU-Waagen – selbsttätig zum Abwägen),f)selbsttätige Waagen zum Totalisieren, sogenannte totalisierende Behälterwaage (Kurzbezeichnung: EU-Waagen – selbsttätig zum Totalisieren),g)selbsttätige Waagen zum kontinuierlichen Totalisieren (Kurzbezeichnung: EU-Waagen – selbsttätig zum kontinuierlichen Totalisieren),h)selbsttätige Gleiswaagen (Kurzbezeichnung: EU-Waagen – selbsttätige Gleiswaagen), selbsttätige Waagen für Einzelwägungen (Kurzbezeichnung: EU-Waagen – selbsttätig für Einzelwägungen), selbsttätige Kontrollwaagen (Kurzbezeichnung: EU-Waagen – selbsttätige Kontrollwaagen), selbsttätige Gewichtsauszeichnungswaagen (Kurzbezeichnung: EU-Waagen – selbsttätig zur Gewichtsauszeichnung), selbsttätige Preisauszeichnungswaagen (Kurzbezeichnung: EU-Waagen – selbsttätig zur Preisauszeichnung), selbsttätige Waagen zum Abwägen (Kurzbezeichnung: EU-Waagen – selbsttätig zum Abwägen), selbsttätige Waagen zum Totalisieren, sogenannte totalisierende Behälterwaage (Kurzbezeichnung: EU-Waagen – selbsttätig zum Totalisieren), selbsttätige Waagen zum kontinuierlichen Totalisieren (Kurzbezeichnung: EU-Waagen – selbsttätig zum kontinuierlichen Totalisieren), selbsttätige Gleiswaagen (Kurzbezeichnung: EU-Waagen – selbsttätige Gleiswaagen),
+6. nachfolgend aufgeführte selbsttätige Waagen:
+
+a) selbsttätige Waagen für Einzelwägungen (Kurzbezeichnung: EU-Waagen – selbsttätig für Einzelwägungen),
+
+b) selbsttätige Kontrollwaagen (Kurzbezeichnung: EU-Waagen – selbsttätige Kontrollwaagen),
+
+c) selbsttätige Gewichtsauszeichnungswaagen (Kurzbezeichnung: EU-Waagen – selbsttätig zur Gewichtsauszeichnung),
+
+d) selbsttätige Preisauszeichnungswaagen (Kurzbezeichnung: EU-Waagen – selbsttätig zur Preisauszeichnung),
+
+e) selbsttätige Waagen zum Abwägen (Kurzbezeichnung: EU-Waagen – selbsttätig zum Abwägen),
+
+f) selbsttätige Waagen zum Totalisieren, sogenannte totalisierende Behälterwaage (Kurzbezeichnung: EU-Waagen – selbsttätig zum Totalisieren),
+
+g) selbsttätige Waagen zum kontinuierlichen Totalisieren (Kurzbezeichnung: EU-Waagen – selbsttätig zum kontinuierlichen Totalisieren),
+
+h) selbsttätige Gleiswaagen (Kurzbezeichnung: EU-Waagen – selbsttätige Gleiswaagen),
 
 7. Taxameter (Kurzbezeichnung: EU-Taxameter),
 
-8. nachfolgend aufgeführte Maßverkörperungen: a)verkörperte Längenmaße (Kurzbezeichnung: EU-Längenmaße),b)Ausschankmaße (Kurzbezeichnung: EU-Ausschankmaße), verkörperte Längenmaße (Kurzbezeichnung: EU-Längenmaße), Ausschankmaße (Kurzbezeichnung: EU-Ausschankmaße),
+8. nachfolgend aufgeführte Maßverkörperungen:
 
-9. nachfolgend aufgeführte Messgeräte zur Messung von Längen und ihren Kombinationen: a)Längenmessgeräte (Kurzbezeichnung: EU-Messgerät Länge),b)Flächenmessgeräte (Kurzbezeichnung: EU-Messgerät Fläche),c)mehrdimensionale Messgeräte (Kurzbezeichnung: EU-Messgerät mehrdimensional), Längenmessgeräte (Kurzbezeichnung: EU-Messgerät Länge), Flächenmessgeräte (Kurzbezeichnung: EU-Messgerät Fläche), mehrdimensionale Messgeräte (Kurzbezeichnung: EU-Messgerät mehrdimensional),
+a) verkörperte Längenmaße (Kurzbezeichnung: EU-Längenmaße),
+
+b) Ausschankmaße (Kurzbezeichnung: EU-Ausschankmaße),
+
+9. nachfolgend aufgeführte Messgeräte zur Messung von Längen und ihren Kombinationen:
+
+a) Längenmessgeräte (Kurzbezeichnung: EU-Messgerät Länge),
+
+b) Flächenmessgeräte (Kurzbezeichnung: EU-Messgerät Fläche),
+
+c) mehrdimensionale Messgeräte (Kurzbezeichnung: EU-Messgerät mehrdimensional),
 
 10. Abgasanalysatoren, die im Rahmen der amtlichen Überwachung des öffentlichen Verkehrs zur Prüfung und fachgerechten Wartung von im Gebrauch befindlichen Kraftfahrzeugen bestimmt sind (EU-Abgasanalysatoren),
 
@@ -257,6 +363,8 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 1. der Richtlinie 2004/22/EG des Europäischen Parlaments und des Rates vom 31. März 2004 über Messgeräte (ABl. L 135 vom 30.4.2004, S. 1), die zuletzt durch Artikel 26 Absatz 1 Buchstabe g der Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12) geändert worden ist und die durch Artikel 52 der Richtlinie 2014/32/EU mit Wirkung vom 20. April 2016 aufgehoben wird sowie
 
 2. der Richtlinie 2009/23/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über nichtselbsttätige Waagen (ABl. L 122 vom 16.5.2009, S. 6), die durch Artikel 26 Absatz 1 Buchstabe i der Verordnung (EU) Nr. 1025/2012 (ABl. L 316 vom 14.11.2012, S. 12) geändert worden ist und die durch Artikel 45 der Richtlinie 2014/31/EU mit Wirkung vom 20. April 2016 aufgehoben wird.
+
+Absatz 2 ist bis zum Ablauf des 19. April 2016 mit der Maßgabe anzuwenden, dass die Begriffsbestimmungen zu verwenden sind, auf die in Anlage 3 Tabelle 2 Spalte 2 verwiesen wird.
 
 > (+++ § 8: Zur Anwendung vgl. § 58 Abs. 1 Nr. 2 +++)
 
@@ -287,6 +395,8 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 2. die Bewertung der Konformität des Messgeräts mit den wesentlichen Anforderungen im Sinne der §§ 7 und 8 ermöglichen; dazu sind die zu beachtenden Anforderungen aufzuführen und
 
 3. eine geeignete Risikoanalyse und -bewertung des Messgeräts im Hinblick auf die Einhaltung der wesentlichen Anforderungen im Sinne der §§ 7 und 8 enthalten.
+
+Der Hersteller hat insbesondere die technischen Unterlagen zu erstellen, die in den Konformitätsbewertungsverfahren nach Anlage 4 aufgeführt sind.
 
 (2) Die technischen Unterlagen müssen Folgendes enthalten:
 
@@ -394,6 +504,14 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 
 2. Angaben zur Messgenauigkeit.
 
+Im Falle des Satzes 1 Nummer 1
+
+1. kann eine Internetadresse, unter der der Hersteller und bei eingeführten Erzeugnissen der Einführer erreichbar ist, zusätzlich angegeben werden,
+
+2. darf bis zum Ablauf des 19. April 2016 auf die Angabe der zustellungsfähigen Anschrift des Herstellers verzichtet werden.
+
+Weitere Aufschriften dürfen nur dann aufgebracht werden, wenn eine Verwechselung mit den Aufschriften nach Satz 1 in Verbindung mit Satz 2 ausgeschlossen ist.
+
 (2) Messgeräte sind zusätzlich mit den folgenden Angaben zu versehen, wenn diese für die in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte als gerätespezifische Anforderungen bestimmt sind oder wenn die Angaben für den ordnungsgemäßen Betrieb oder die Überwachung des Messgeräts erforderlich sind:
 
 1. Einsatzbedingungen,
@@ -432,9 +550,13 @@ Im Sinne dieser Verordnung sind die folgenden Begriffsbestimmungen anzuwenden:
 
 11. dem Verhältnis zwischen Gewichtsschale und Lastträger, sofern es sich um mechanische Dezimalwaagen handelt.
 
+Die Höchstlast, die Mindestlast, der Eichwert und der Teilungswert müssen in der Nähe der Gewichtsanzeige angebracht sein. Jede Auswerteeinrichtung, die an einen oder mehrere Lastträger angeschlossen oder anschließbar ist, muss auch die entsprechenden Aufschriften für diese Lastträger aufweisen.
+
 (4) Eine Maßverkörperung ist mit einem Nennwert oder einer Skala und der verwendeten Maßeinheit zu markieren und mit einer Angabe oder einem Zeichen zu versehen, anhand derer oder dessen der Hersteller eindeutig zu identifizieren ist. Dies gilt nicht für Gewichtsstücke, sofern dadurch die Messrichtigkeit beeinträchtigt wäre. Weitere Pflichtangaben müssen auf der Verpackung angebracht werden und in den nach § 17 beizufügenden Informationen enthalten sein.
 
 (5) Werden Maßeinheiten oder Symbole angegeben, müssen diese dem Einheiten- und Zeitgesetz in der Fassung der Bekanntmachung vom 22. Februar 1985 (BGBl. I S. 408), das zuletzt durch Artikel 4 Absatz 68 des Gesetzes vom 7. August 2013 (BGBl. I S. 3154) geändert worden ist, in der jeweils geltenden Fassung entsprechen.
+
+(6) Die Darstellung des Messwerts an einem Messgerät hat so zu erfolgen, dass der Teilungswert für einen Messwert 1 mal 10ⁿ, 2 mal 10ⁿ oder 5 mal 10ⁿ beträgt, wobei „n“ eine ganze Zahl ist, sofern in den gerätespezifischen Anforderungen nach § 8 zur Darstellung des Messwerts nichts anderes bestimmt ist. Die Maßeinheit oder ihr Symbol ist in unmittelbarer Nähe des Zahlenwerts anzugeben.
 
 > (+++ § 15 Abs. 5: Zur Anwendung vgl. § 17 Abs. 1 Satz 3 +++)
 
@@ -470,6 +592,8 @@ Sonstige Messgeräte tragen folgende Aufschriften:
 
 2. Messgeräte zur Messung von Versorgungsleistungen.
 
+Satz 1 ist nicht für nichtselbsttätige Waagen anzuwenden.
+
 (4) Intelligenten Messsystemen und modernen Messeinrichtungen im Sinne des Messstellenbetriebsgesetzes sind – sofern es sich um Messgeräte im Sinne des Mess- und Eichgesetzes und dieser Verordnung handelt – abweichend von Absatz 3 Beschreibungen zur Handhabung der Ableseeinrichtungen beizufügen. Die Beschreibungen müssen leicht verständlich abgefasst sein. Textliche Darstellungen müssen in deutscher Sprache abgefasst sein.
 
 ## Abschnitt 3: (weggefallen)
@@ -488,7 +612,13 @@ Sonstige Messgeräte tragen folgende Aufschriften:
 
 (1) Wer ein Messgerät verwendet im Sinne des § 1 Absatz 2 und 3, muss
 
-1. sicherstellen, dass es a)über die für den Verwendungszweck erforderliche Genauigkeit verfügt,b)für die vorgesehenen Umgebungsbedingungen geeignet ist undc)innerhalb des zulässigen Messbereichs eingesetzt wird, über die für den Verwendungszweck erforderliche Genauigkeit verfügt, für die vorgesehenen Umgebungsbedingungen geeignet ist und innerhalb des zulässigen Messbereichs eingesetzt wird,
+1. sicherstellen, dass es
+
+a) über die für den Verwendungszweck erforderliche Genauigkeit verfügt,
+
+b) für die vorgesehenen Umgebungsbedingungen geeignet ist und
+
+c) innerhalb des zulässigen Messbereichs eingesetzt wird,
 
 2. es so aufstellen, anschließen, handhaben und warten, dass die Richtigkeit der Messung und die zuverlässige Ablesung der Anzeige gewährleistet sind; bedarf ein Messgerät keiner eigenen Anzeige gemäß Anlage 2 Nummer 9.1, hat der Verwender die zutreffende Darstellung der Messergebnisse in anderer Form entsprechend dem Stand der Technik sicherzustellen,
 
@@ -512,7 +642,11 @@ Werte für die folgenden Messgrößen dürfen Verwender angeben oder verwenden, 
 
 2. das Gewicht von genormten Flach- und Langerzeugnissen aus Stahl sowie Halbzeugen und Formstücken aus Stahl oder Gusseisen, wenn die Länge mit einem Messgerät im Sinne des Mess- und Eichgesetzes und dieser Verordnung bestimmt und das Gewicht nach den anerkannten Regeln der Technik aus den Werten für die Länge ermittelt worden ist,
 
-3. das Gewicht von Milch, die einem Unternehmen der Be- oder Verarbeitung von Milch (Molkerei) angeliefert wird, wenn das Volumen der Milch mit einem Messgerät im Sinne des Mess- und Eichgesetzes oder dieser Verordnung bestimmt und a)mit dem Faktor aus § 30 Absatz 2 Satz 2 der Rohmilchgüteverordnung multipliziert worden ist oderb)nach einem von der Molkerei errechneten, mindestens durch wöchentliches Nachwägen der Milch überprüften Faktor in Gewicht umgerechnet worden ist, mit dem Faktor aus § 30 Absatz 2 Satz 2 der Rohmilchgüteverordnung multipliziert worden ist oder nach einem von der Molkerei errechneten, mindestens durch wöchentliches Nachwägen der Milch überprüften Faktor in Gewicht umgerechnet worden ist,
+3. das Gewicht von Milch, die einem Unternehmen der Be- oder Verarbeitung von Milch (Molkerei) angeliefert wird, wenn das Volumen der Milch mit einem Messgerät im Sinne des Mess- und Eichgesetzes oder dieser Verordnung bestimmt und
+
+a) mit dem Faktor aus § 30 Absatz 2 Satz 2 der Rohmilchgüteverordnung multipliziert worden ist oder
+
+b) nach einem von der Molkerei errechneten, mindestens durch wöchentliches Nachwägen der Milch überprüften Faktor in Gewicht umgerechnet worden ist,
 
 4. die Verbrennungsenthalpie von Gas oder Gasbeschaffenheitskenngrößen, insbesondere der Brennwert, wenn sie nach den anerkannten Regeln der Technik ermittelt worden sind und die dafür verwendeten Messwerte mit einem dem Mess- und Eichgesetz und dieser Verordnung entsprechendem Messgerät ermittelt worden sind,
 
@@ -523,6 +657,8 @@ Werte für die folgenden Messgrößen dürfen Verwender angeben oder verwenden, 
 7. Messgrößen im Bereich der leitungsgebundenen Energieversorgung mit Elektrizität und Gas und anderen Energieträgern, deren Werte als Summe, Differenz, Produkt oder Quotient oder Kombinationen davon aus Messwerten gebildet werden, die mit einem dem Mess- und Eichgesetz und dieser Verordnung entsprechendem Messgerät ermittelt worden sind und sofern die Art der Berechnung und die verwendeten Werte für den vorgesehenen Verwendungszweck geeignet sind,
 
 8. in anderen Fällen als der Nummer 7 Messgrößen, deren Werte als Summe, Differenz, Produkt oder Quotient oder Kombinationen davon aus Messwerten gebildet werden, welche mit einem dem Mess- und Eichgesetz und dieser Verordnung entsprechendem Messgerät ermittelt worden sind, sofern der Regelermittlungsausschuss nach § 46 des Mess- und Eichgesetzes Regeln hierfür ermittelt hat, die eine Feststellung zu den zulässigen Abweichungen der Werte von den wahren Werten beinhalten und deren Fundstelle von der Physikalisch-Technischen Bundesanstalt im Bundesanzeiger bekannt gemacht wurde; die für diese Rechenoperationen verwendeten Messwerte müssen mit angegeben werden.
+
+Satz 1 Nummer 7 ist nicht anzuwenden, soweit für eine Messgröße die Voraussetzungen des Satzes 1 Nummer 8 erfüllt sind. Wurden Werte nach Satz 1 entsprechend einer vom Regelermittlungsausschuss nach § 46 des Mess- und Eichgesetzes ermittelten Regel, deren Fundstelle von der Physikalisch-Technischen Bundesanstalt im Bundesanzeiger bekannt gemacht wurde, ermittelt, so wird widerleglich vermutet, dass sie den anerkannten Regeln der Technik entsprechend ermittelt wurden.
 
 > (+++ § 25 Satz 1 Nr. 7: Zur Anwendung vgl. § 58 Abs. 7 +++)
 
@@ -592,6 +728,8 @@ Wer Gasöl, das auf Grund des § 2 Absatz 1 der Energiesteuer-Durchführungsvero
 
 2. die Dosimetriestelle regelmäßig mit Mustern von Dosimetersonden an Vergleichsmessungen teilnimmt und die dabei gestellten Anforderungen einhält.
 
+Die Vergleichsmessungen nach Satz 1 Nummer 2 werden von der Physikalisch-Technischen Bundesanstalt veranstaltet. Die Dosimetriestelle hat der zuständigen Behörde die Teilnahme an Vergleichsmessungen nach Satz 1 Nummer 2 und deren Ergebnis mitzuteilen. Die Leitung der Dosimetriestelle hat dafür zu sorgen, dass die Vorschriften der Sätze 1 und 3 eingehalten werden.
+
 (2) Eine Dosimetriestelle darf eine Dosimetersonde für ein passives, integrierendes Dosimeter nur auswerten, wenn diese Dosimetersonde zuvor von ihr nach Absatz 1 Satz 1 ausgegeben wurde.
 
 (3) Elektronische Personendosimeter dürfen für Messungen, in denen die Personendosis mit einem Dosimeter nach § 66 Absatz 1 Nummer 2 der Strahlenschutzverordnung zu messen ist, nur von einer Dosimetriestelle verwendet werden. Die Feststellung der Personendosis der jeweiligen Person muss im Fall des Satzes 1 durch die Dosimetriestelle im Wege elektronischer Datenkommunikation erfolgen.
@@ -602,7 +740,9 @@ Wer Gasöl, das auf Grund des § 2 Absatz 1 der Energiesteuer-Durchführungsvero
 
 Wer eine öffentliche Waage verwendet, hat
 
-1. die öffentliche Waage mit einem außen angebrachten Schild mit der deutlich lesbaren Aufschrift zu kennzeichnen: „Öffentliche Waage Wägebereich von … kg bis … kg“; dem Wort „Waage“ können Hinweise auf die Art der Waage, ihren Verwendungszweck oder ihren Inhaber beigefügt werden,
+1. die öffentliche Waage mit einem außen angebrachten Schild mit der deutlich lesbaren Aufschrift zu kennzeichnen: „Öffentliche Waage Wägebereich von … kg bis … kg“;
+
+dem Wort „Waage“ können Hinweise auf die Art der Waage, ihren Verwendungszweck oder ihren Inhaber beigefügt werden,
 
 2. den Beginn und die Einstellung des Betriebs einer öffentlichen Waage der zuständigen Behörde unverzüglich anzuzeigen.
 
@@ -628,7 +768,11 @@ Wer eine öffentliche Waage verwendet, hat bei Wägungen sicherzustellen, dass
 
 5. beim Wägen von Kraftfahrzeugen oder Anhängern das Kennzeichen,
 
-6. bei einer selbsttätigen Waage, die mit Zählwerk ausgerüstet ist, a)der Stand des Zählwerks vor und nach der öffentlichen Wägung sowieb)das ermittelte Wägeergebnis. der Stand des Zählwerks vor und nach der öffentlichen Wägung sowie das ermittelte Wägeergebnis.
+6. bei einer selbsttätigen Waage, die mit Zählwerk ausgerüstet ist,
+
+a) der Stand des Zählwerks vor und nach der öffentlichen Wägung sowie
+
+b) das ermittelte Wägeergebnis.
 
 (2) Wer eine öffentliche Waage verwendet, muss die Unterlagen über die bescheinigten öffentlichen Wägungen für die Dauer von zwei Jahren, gerechnet ab dem Zeitpunkt der Beendigung der Wägung, aufbewahren.
 
@@ -656,6 +800,8 @@ Wer eine öffentliche Waage verwendet, hat bei Wägungen sicherzustellen, dass
 
 2. in einer bis zum Ablauf des 31. Dezember 2014 erteilten Bauartzulassung der Physikalisch-Technischen Bundesanstalt.
 
+Soweit nicht die Eichfrist nach § 37 Absatz 1 Satz 2 des Mess- und Eichgesetzes beginnt, ist für den Fristbeginn auf den Tag der Eichung abzustellen. Wird ein Messgerät nach Ablauf der Eichfrist geeicht, beginnt die neue Eichfrist mit Ablauf der vorausgegangenen Eichfrist. Wenn ein Messgerät nach Ablauf der Eichfrist nachweislich länger als ein Jahr nicht verwendet wurde, ist für den erneuten Fristbeginn auf den Tag der Eichung abzustellen.
+
 (2) Unabhängig von dem nach Absatz 1 sich ergebenden rechnerischen Ende der Eichfrist endet diese bei Eichfristen, die mindestens ein Jahr betragen, erst mit dem Ende des Jahres, in dem die Frist rechnerisch endet. Es wird vermutet, dass das Messgerät in dem Jahr in Verkehr gebracht wurde, in dem es nach § 14 gekennzeichnet wurde.
 
 (3) Unabhängig von dem nach Absatz 1 sich ergebenden rechnerischen Ende der Eichfrist endet diese bei Eichfristen, die weniger als zwölf Monate betragen, mit dem Ablauf des Kalendermonats, in dem die Frist rechnerisch endet. Es wird vermutet, dass das Messgerät zum Ende des Jahres in Verkehr gebracht wurde, in dem es nach § 14 gekennzeichnet wurde.
@@ -678,6 +824,8 @@ Die nach § 40 Absatz 1 des Mess- und Eichgesetzes zuständige Behörde verläng
 
 7. das Stichprobenverfahren so rechtzeitig begonnen wurde, dass alle Messgeräte des Loses vor Beendigung der Eichfrist ersetzt werden könnten, sofern der Nachweis der Messrichtigkeit im Rahmen des Stichprobenverfahrens nicht gelingt.
 
+Bei der Verlängerung der Eichfrist ist der Einfluss des zu erwartenden Alterungsverhaltens der Messgeräte auf die Messbeständigkeit unter den gegebenen Verwendungsbedingungen angemessen zu berücksichtigen. Ein Antrag auf Verlängerung kann frühestens zwei Jahre vor Ablauf der Eichfrist gestellt werden.
+
 ### § 36 — Durchführung der Eichung
 
 Die Eichung besteht aus der eichtechnischen Prüfung (§ 37) und dem Aufbringen der Eichkennzeichen auf dem Messgerät (§ 38).
@@ -689,6 +837,8 @@ Die Eichung besteht aus der eichtechnischen Prüfung (§ 37) und dem Aufbringen 
 (2) Die eichtechnische Prüfung eines Messgeräts muss den angegebenen Messbereich unter Berücksichtigung der Fehlergrenzen abdecken. Die zuständige Behörde kann auf eine eichtechnische Prüfung in den Messbereichen verzichten, die geringer als die Fehlergrenzen sind.
 
 (3) Über das Ergebnis der Eichung ist auf Verlangen des Antragstellers ein Eichschein auszustellen. Das Verlangen muss spätestens bei der Durchführung der Eichung erklärt werden. In den Eichschein sind auf Verlangen des Antragstellers auch jene Angaben aufzunehmen, die für eine benötigte Anerkennung als metrologischer Rückführungsnachweis nach den anerkannten Regeln der Technik erforderlich sind, sofern diese Angaben im Rahmen der Eichung des betreffenden Messgeräts anfallen.
+
+> (+++ § 37: Zur Anwendung vgl. § 50 Abs. 1 +++) (+++ § 37 Abs. 1 u. 2: Zur Anwendung vgl. § 39 Abs. 1 +++)
 
 ### § 38 — Kennzeichnung der Messgeräte
 
@@ -728,7 +878,17 @@ Die Eichung besteht aus der eichtechnischen Prüfung (§ 37) und dem Aufbringen 
 
 (3) Die Genehmigung darf nur erteilt werden, wenn die nachfolgenden Voraussetzungen gegeben sind:
 
-1. das Messgerät, für das die aktualisierte Software bestimmt ist, a)ist konkret bezeichnet,b)ist zur Aktualisierung von Software geeignet und die Eignung ist durch eine Konformitätsbescheinigung bestätigt, wobei dies insbesondere umfasst, dass aa)die Aktualisierung der Software nach dem Beginn selbsttätig abläuft,bb)durch informationstechnische Verfahren gewährleistet ist, dass die Software zur Aktualisierung aus einer autorisierten Quelle stammt und nicht verändert wurde gegenüber der in der Konformitätsbescheinigung genannten Software,cc)Aktualisierungen und Aktualisierungsversuche der Software im Messgerät automatisch protokolliert werden und für einen Zeitraum von sechs Monaten nach Ablauf der Eichfrist gespeichert werden, ist konkret bezeichnet, ist zur Aktualisierung von Software geeignet und die Eignung ist durch eine Konformitätsbescheinigung bestätigt, wobei dies insbesondere umfasst, dass aa)die Aktualisierung der Software nach dem Beginn selbsttätig abläuft,bb)durch informationstechnische Verfahren gewährleistet ist, dass die Software zur Aktualisierung aus einer autorisierten Quelle stammt und nicht verändert wurde gegenüber der in der Konformitätsbescheinigung genannten Software,cc)Aktualisierungen und Aktualisierungsversuche der Software im Messgerät automatisch protokolliert werden und für einen Zeitraum von sechs Monaten nach Ablauf der Eichfrist gespeichert werden, die Aktualisierung der Software nach dem Beginn selbsttätig abläuft, durch informationstechnische Verfahren gewährleistet ist, dass die Software zur Aktualisierung aus einer autorisierten Quelle stammt und nicht verändert wurde gegenüber der in der Konformitätsbescheinigung genannten Software, Aktualisierungen und Aktualisierungsversuche der Software im Messgerät automatisch protokolliert werden und für einen Zeitraum von sechs Monaten nach Ablauf der Eichfrist gespeichert werden,
+1. das Messgerät, für das die aktualisierte Software bestimmt ist,
+
+a) ist konkret bezeichnet,
+
+b) ist zur Aktualisierung von Software geeignet und die Eignung ist durch eine Konformitätsbescheinigung bestätigt, wobei dies insbesondere umfasst, dass
+
+aa) die Aktualisierung der Software nach dem Beginn selbsttätig abläuft,
+
+bb) durch informationstechnische Verfahren gewährleistet ist, dass die Software zur Aktualisierung aus einer autorisierten Quelle stammt und nicht verändert wurde gegenüber der in der Konformitätsbescheinigung genannten Software,
+
+cc) Aktualisierungen und Aktualisierungsversuche der Software im Messgerät automatisch protokolliert werden und für einen Zeitraum von sechs Monaten nach Ablauf der Eichfrist gespeichert werden,
 
 2. eine Konformitätsbescheinigung vorliegt, die die Übereinstimmung des mit der aktualisierten Software versehenen Baumusters des Messgeräts mit den wesentlichen Anforderungen im Sinne des § 6 Absatz 2 des Mess- und Eichgesetzes bestätigt und
 
@@ -767,6 +927,8 @@ Die Konformitätsbewertung der aktualisierten Software hat durch eine Konformit�
 1. die Prüfstelle die Voraussetzungen nach den §§ 43 und 44 erfüllt und
 
 2. die Leitung und die stellvertretende Leitung der Prüfstelle nach § 48 öffentlich bestellt sind.
+
+Sind Leitung und stellvertretende Leitung der Prüfstelle noch nicht öffentlich bestellt, darf eine Anerkennung der Prüfstelle nur unter der aufschiebenden Bedingung der öffentlichen Bestellung dieser Personen erteilt werden.
 
 (4) Die Anerkennung bedarf der Schriftform. In der Anerkennung sind zu benennen:
 
@@ -843,6 +1005,8 @@ Die Leitung oder stellvertretende Leitung einer Prüfstelle darf nur ausüben, w
 4. (weggefallen)
 
 5. die Erklärung des Trägers der Prüfstelle, dass dieser mit der Bewerbung einverstanden ist.
+
+Der Antragsteller hat ferner ein Führungszeugnis im Sinne des § 30 Absatz 5 des Bundeszentralregistergesetzes vorzulegen. Die Unterlagen nach den Sätzen 1 und 2, ausgenommen Ausbildungs- und Befähigungsnachweise, dürfen bei Antragstellung nicht älter als drei Monate sein.
 
 ### § 47 — Sachkunde
 
@@ -940,6 +1104,8 @@ Die staatlich anerkannten Prüfstellen haben über die von ihnen durchgeführten
 
 2. die Instandsetzung von einer Person seines Betriebs durchgeführt wurde, die über die hierfür erforderliche nachgewiesene Sachkunde verfügt; der Instandsetzer hat eine Übersicht der Personen seines Betriebs zu führen, die über die erforderliche nachgewiesene Sachkunde verfügen.
 
+Im unteren Feld des Instandsetzerkennzeichens sind beim Anbringen des Instandsetzerkennzeichens das Datum seiner Anbringung und das Namenskürzel der Person einzutragen, die das Gerät instand gesetzt hat.
+
 (2) Der Instandsetzer hat Zusatzzeichen am Messgerät im Sinne der Anlage 8 Nummer 1.3 nach der Instandsetzung zu entwerten. Entfernte Sicherungszeichen hat der Instandsetzer durch das Sicherungszeichen im Sinne der Anlage 8 Nummer 3.2 zu ersetzen, bevor er das Instandsetzerkennzeichen anbringt.
 
 (3) Der Instandsetzer hat die zuständige Behörde unverzüglich über eine durchgeführte Instandsetzung schriftlich oder elektronisch zu informieren; dabei hat er das Messgerät näher zu bezeichnen und den Standort des Messgeräts anzugeben.
@@ -1010,39 +1176,155 @@ Ordnungswidrig im Sinne des § 60 Absatz 1 Nummer 26 des Mess- und Eichgesetzes 
 
 (7) § 25 Satz 1 Nummer 7 ist auch auf Werte von Messgrößen anzuwenden, die vor dem 3. November 2021 aufgrund einer entsprechend geübten Praxis ermittelt wurden.
 
-### Anlage 1 — (zu § 2 Satz 2)
+### Anlage 1 — (zu § 2 Satz 2) Ausnahmen vom Anwendungsbereich für einzelne Messgeräte
+
+(Fundstelle: BGBl. I 2014, 2033 - 2034; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Die nachfolgend genannten Messgeräte sind vom Anwendungsbereich des Mess- und Eichgesetzes und dieser Verordnung ausgenommen:
 
-1. Aus der Gruppe der Messgeräte zur Bestimmung der Länge oder Kombinationen von Längen zur Längen- oder Flächenbestimmung: a)verkörperte Längenmaße mit einer Länge von 2 Metern oder weniger,b)Längenmessgeräte aa)zur Messung von aaa)Folien mit einer Dicke von 0,5 Millimetern oder weniger,bbb)Kunststoffschnüren mit einem Durchmesser von 1 Millimeter oder weniger,ccc)Bändern jeder Art, Litzen, Drahtgeflechten, Drahtgeweben, Dachpappen und Dämmstoffen,bb)ausgeführt als aaa)Fadenzähler, Messschieber, soweit sie nicht zur Vermessung von Holz verwendet werden, Messschrauben, Messuhren,bbb)Meterzähler oder Wickelautomaten mit eingebautem Lagenzähler für die Messung von Garnen bei Verkaufseinheiten von 10 000 Metern oder weniger,ccc)Wickellängen- oder Dickenmessgeräte für Naturdärme,ddd)Verbandsstoffmessmaschinen,c)Flächenmesswerkzeuge zum Bestimmen und Ausschneiden von regelmäßig begrenzten Flächen von vorgegebener Form und vorgegebenen Abmessungen. verkörperte Längenmaße mit einer Länge von 2 Metern oder weniger, Längenmessgeräte aa)zur Messung von aaa)Folien mit einer Dicke von 0,5 Millimetern oder weniger,bbb)Kunststoffschnüren mit einem Durchmesser von 1 Millimeter oder weniger,ccc)Bändern jeder Art, Litzen, Drahtgeflechten, Drahtgeweben, Dachpappen und Dämmstoffen,bb)ausgeführt als aaa)Fadenzähler, Messschieber, soweit sie nicht zur Vermessung von Holz verwendet werden, Messschrauben, Messuhren,bbb)Meterzähler oder Wickelautomaten mit eingebautem Lagenzähler für die Messung von Garnen bei Verkaufseinheiten von 10 000 Metern oder weniger,ccc)Wickellängen- oder Dickenmessgeräte für Naturdärme,ddd)Verbandsstoffmessmaschinen, zur Messung von aaa)Folien mit einer Dicke von 0,5 Millimetern oder weniger,bbb)Kunststoffschnüren mit einem Durchmesser von 1 Millimeter oder weniger,ccc)Bändern jeder Art, Litzen, Drahtgeflechten, Drahtgeweben, Dachpappen und Dämmstoffen, Folien mit einer Dicke von 0,5 Millimetern oder weniger, Kunststoffschnüren mit einem Durchmesser von 1 Millimeter oder weniger, Bändern jeder Art, Litzen, Drahtgeflechten, Drahtgeweben, Dachpappen und Dämmstoffen, ausgeführt als aaa)Fadenzähler, Messschieber, soweit sie nicht zur Vermessung von Holz verwendet werden, Messschrauben, Messuhren,bbb)Meterzähler oder Wickelautomaten mit eingebautem Lagenzähler für die Messung von Garnen bei Verkaufseinheiten von 10 000 Metern oder weniger,ccc)Wickellängen- oder Dickenmessgeräte für Naturdärme,ddd)Verbandsstoffmessmaschinen, Fadenzähler, Messschieber, soweit sie nicht zur Vermessung von Holz verwendet werden, Messschrauben, Messuhren, Meterzähler oder Wickelautomaten mit eingebautem Lagenzähler für die Messung von Garnen bei Verkaufseinheiten von 10 000 Metern oder weniger, Wickellängen- oder Dickenmessgeräte für Naturdärme, Verbandsstoffmessmaschinen, Flächenmesswerkzeuge zum Bestimmen und Ausschneiden von regelmäßig begrenzten Flächen von vorgegebener Form und vorgegebenen Abmessungen.
+1. Aus der Gruppe der Messgeräte zur Bestimmung der Länge oder Kombinationen von Längen zur Längen- oder Flächenbestimmung:
 
-2. Aus der Gruppe der Messgeräte zur Bestimmung der Masse: Eiersortiermaschinen.
+a) verkörperte Längenmaße mit einer Länge von 2 Metern oder weniger,
 
-3. Aus der Gruppe der Messgeräte zur Bestimmung der Temperatur: Thermometer zur Messung der Rauchgastemperatur nach der Ersten Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes vom 26. Januar 2010 (BGBl. I S. 38).
+b) Längenmessgeräte
 
-4. Aus der Gruppe der Messgeräte zur Bestimmung des Drucks: keine.
+aa) zur Messung von
 
-5. Aus der Gruppe der Messgeräte zur Bestimmung des Volumens: a)Maßverkörperungen in Form von Hohlmaßen aa)die über Messanlagen befüllt werden, die dem Mess- und Eichgesetz unterliegen, wenn gewährleistet ist, dass Teilentnahmen vor Erreichen des Bestimmungsorts nicht erfolgen können,bb)als Lager-, Haupt- und Zwischensammelgefäße nach dem Branntweinmonopolrecht, die vor dem 1. Juli 1973 in Gebrauch genommen und zollamtlich vermessen wurden,cc)zur Bestimmung des Volumens von Abfall oder Bodenaushub,b)Messgeräte für ruhende Flüssigkeiten aa)für Bitumen,bb)zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung,c)Messgeräte für strömende Flüssigkeiten aa)für Abwasser, Brauchwasser, Flusswasser oder Löschwasser,bb)zur Füllung von Ausschankmaßen,cc)zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung,dd)für Bitumen,ee)bis zum Ablauf des 31. Dezember 2022 für Milch bei der direkten Abgabe durch den Erzeuger über Milchabgabeautomaten, die vor dem 31. Dezember 2017 rechtmäßig in Betrieb genommen worden sind,d)Gaszähler für Wasserdampf. Maßverkörperungen in Form von Hohlmaßen aa)die über Messanlagen befüllt werden, die dem Mess- und Eichgesetz unterliegen, wenn gewährleistet ist, dass Teilentnahmen vor Erreichen des Bestimmungsorts nicht erfolgen können,bb)als Lager-, Haupt- und Zwischensammelgefäße nach dem Branntweinmonopolrecht, die vor dem 1. Juli 1973 in Gebrauch genommen und zollamtlich vermessen wurden,cc)zur Bestimmung des Volumens von Abfall oder Bodenaushub, die über Messanlagen befüllt werden, die dem Mess- und Eichgesetz unterliegen, wenn gewährleistet ist, dass Teilentnahmen vor Erreichen des Bestimmungsorts nicht erfolgen können, als Lager-, Haupt- und Zwischensammelgefäße nach dem Branntweinmonopolrecht, die vor dem 1. Juli 1973 in Gebrauch genommen und zollamtlich vermessen wurden, zur Bestimmung des Volumens von Abfall oder Bodenaushub, Messgeräte für ruhende Flüssigkeiten aa)für Bitumen,bb)zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung, für Bitumen, zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung, Messgeräte für strömende Flüssigkeiten aa)für Abwasser, Brauchwasser, Flusswasser oder Löschwasser,bb)zur Füllung von Ausschankmaßen,cc)zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung,dd)für Bitumen,ee)bis zum Ablauf des 31. Dezember 2022 für Milch bei der direkten Abgabe durch den Erzeuger über Milchabgabeautomaten, die vor dem 31. Dezember 2017 rechtmäßig in Betrieb genommen worden sind, für Abwasser, Brauchwasser, Flusswasser oder Löschwasser, zur Füllung von Ausschankmaßen, zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung, für Bitumen, bis zum Ablauf des 31. Dezember 2022 für Milch bei der direkten Abgabe durch den Erzeuger über Milchabgabeautomaten, die vor dem 31. Dezember 2017 rechtmäßig in Betrieb genommen worden sind, Gaszähler für Wasserdampf.
+aaa) Folien mit einer Dicke von 0,5 Millimetern oder weniger,
 
-6. Aus der Gruppe der Messgeräte zur Bestimmung von Messgrößen bei der Lieferung von Elektrizität: a)Elektrizitätszähler aa)in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren,bb)an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik,cc)zur Bestimmung von Transformatorenverlusten,dd)zur Bestimmung des Überschussblindverbrauchs, die aus Wirk- und Blindverbrauchszählern zusammengesetzt sind,b)Messwandler für Elektrizitätszähler aa)in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren,bb)an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik. Elektrizitätszähler aa)in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren,bb)an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik,cc)zur Bestimmung von Transformatorenverlusten,dd)zur Bestimmung des Überschussblindverbrauchs, die aus Wirk- und Blindverbrauchszählern zusammengesetzt sind, in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren, an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik, zur Bestimmung von Transformatorenverlusten, zur Bestimmung des Überschussblindverbrauchs, die aus Wirk- und Blindverbrauchszählern zusammengesetzt sind, Messwandler für Elektrizitätszähler aa)in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren,bb)an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik. in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren, an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik.
+bbb) Kunststoffschnüren mit einem Durchmesser von 1 Millimeter oder weniger,
 
-7. Aus der Gruppe der Messgeräte zur Bestimmung der Wärmemenge (Wärme und Kälte in Kreislaufsystemen): keine.
+ccc) Bändern jeder Art, Litzen, Drahtgeflechten, Drahtgeweben, Dachpappen und Dämmstoffen,
 
-8. Aus der Gruppe der Messgeräte zur Bestimmung von Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von Flüssigkeiten: a)Messgeräte zur Schnellbestimmung des Fettgehalts von Milch und Milcherzeugnissen nach einem optischen Verfahren, wenn die Messergebnisse mindestens zweimal täglich mit einem Messgerät für milchwirtschaftliche Untersuchungen überprüft werden, das dem Mess- und Eichgesetz entspricht,b)Messgeräte zur Bestimmung des Zuckergehalts in wässrigen Lösungen durch Lichtbrechung in flüssigen Medien (Refraktometer). Messgeräte zur Schnellbestimmung des Fettgehalts von Milch und Milcherzeugnissen nach einem optischen Verfahren, wenn die Messergebnisse mindestens zweimal täglich mit einem Messgerät für milchwirtschaftliche Untersuchungen überprüft werden, das dem Mess- und Eichgesetz entspricht, Messgeräte zur Bestimmung des Zuckergehalts in wässrigen Lösungen durch Lichtbrechung in flüssigen Medien (Refraktometer).
+bb) ausgeführt als
 
-9. Aus der Gruppe der Messgeräte zur Bestimmung von Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration bei anderen Medien als Flüssigkeiten: Messgeräte zur Schnellbestimmung des Fettgehalts von Milcherzeugnissen nach einem optischen Verfahren, wenn die Messergebnisse mindestens zweimal täglich mit einem Messgerät für milchwirtschaftliche Untersuchungen überprüft werden, das dem Mess- und Eichgesetz entspricht.
+aaa) Fadenzähler, Messschieber, soweit sie nicht zur Vermessung von Holz verwendet werden, Messschrauben, Messuhren,
 
-10. Aus der Gruppe der Messgeräte zur Bestimmung von sonstigen Messgrößen bei der Lieferung von strömenden Flüssigkeiten oder strömenden Gasen: keine.
+bbb) Meterzähler oder Wickelautomaten mit eingebautem Lagenzähler für die Messung von Garnen bei Verkaufseinheiten von 10 000 Metern oder weniger,
 
-11. Aus der Gruppe der Messgeräte zur Bestimmung des Schalldruckpegels und daraus abgeleiteter Größen: keine.
+ccc) Wickellängen- oder Dickenmessgeräte für Naturdärme,
 
-12. Aus der Gruppe der Messgeräte im öffentlichen Verkehr: a)mechanische Reifenprofilmessgeräte,b)Bremsverzögerungsmessgeräte,c)Bremsprüfstände,d)Messgeräte zur Prüfung der Einstellung von Scheinwerfern an Fahrzeugen,e)Messgeräte zur Überwachung von Wasserfahrzeugen, wenn diese nicht die Geschwindigkeit betreffen, sowie von Luft- und Schienenfahrzeugen,f)Messgeräte zur Durchführung von Prüfungen von Fahrtschreibern und Kontrollgeräten im Sinne der Anlage XVIIIb der Straßenverkehrszulassungsordnung vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 8 der Verordnung vom 5. November 2013 (BGBl. I S. 3920) geändert worden ist, in der jeweils geltenden Fassung, sofern dort nicht etwas anderes bestimmt ist,g)Parkuhren und Parkscheinautomaten,h)Wegstreckenzähler in Mietkraftfahrzeugen, die bestimmt sind aa)für Selbstfahrer,bb)als Mietomnibusse im Sinne des § 49 Absatz 1 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das durch Artikel 2 Absatz 147 des Gesetzes vom 7. August 2013 (BGBl. I S. 3154) geändert worden ist, in der jeweils geltenden Fassung,cc)für Beförderungen, die vom Personenbeförderungsgesetz freigestellt sind nach der Freistellungs-Verordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1-1, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 1 der Verordnung vom 4. Mai 2012 (BGBl. I S. 1037) geändert worden ist, in der jeweils geltenden Fassung,dd)als Fahrzeuge des Güterkraftverkehrs. mechanische Reifenprofilmessgeräte, Bremsverzögerungsmessgeräte, Bremsprüfstände, Messgeräte zur Prüfung der Einstellung von Scheinwerfern an Fahrzeugen, Messgeräte zur Überwachung von Wasserfahrzeugen, wenn diese nicht die Geschwindigkeit betreffen, sowie von Luft- und Schienenfahrzeugen, Messgeräte zur Durchführung von Prüfungen von Fahrtschreibern und Kontrollgeräten im Sinne der Anlage XVIIIb der Straßenverkehrszulassungsordnung vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 8 der Verordnung vom 5. November 2013 (BGBl. I S. 3920) geändert worden ist, in der jeweils geltenden Fassung, sofern dort nicht etwas anderes bestimmt ist, Parkuhren und Parkscheinautomaten, Wegstreckenzähler in Mietkraftfahrzeugen, die bestimmt sind aa)für Selbstfahrer,bb)als Mietomnibusse im Sinne des § 49 Absatz 1 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das durch Artikel 2 Absatz 147 des Gesetzes vom 7. August 2013 (BGBl. I S. 3154) geändert worden ist, in der jeweils geltenden Fassung,cc)für Beförderungen, die vom Personenbeförderungsgesetz freigestellt sind nach der Freistellungs-Verordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1-1, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 1 der Verordnung vom 4. Mai 2012 (BGBl. I S. 1037) geändert worden ist, in der jeweils geltenden Fassung,dd)als Fahrzeuge des Güterkraftverkehrs. für Selbstfahrer, als Mietomnibusse im Sinne des § 49 Absatz 1 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das durch Artikel 2 Absatz 147 des Gesetzes vom 7. August 2013 (BGBl. I S. 3154) geändert worden ist, in der jeweils geltenden Fassung, für Beförderungen, die vom Personenbeförderungsgesetz freigestellt sind nach der Freistellungs-Verordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1-1, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 1 der Verordnung vom 4. Mai 2012 (BGBl. I S. 1037) geändert worden ist, in der jeweils geltenden Fassung, als Fahrzeuge des Güterkraftverkehrs.
+ddd) Verbandsstoffmessmaschinen,
 
-13. Aus der Gruppe der Messgeräte zur Bestimmung der Dosis ionisierender Strahlung keine.
+c) Flächenmesswerkzeuge zum Bestimmen und Ausschneiden von regelmäßig begrenzten Flächen von vorgegebener Form und vorgegebenen Abmessungen.
+
+2. Aus der Gruppe der Messgeräte zur Bestimmung der Masse:
+
+Eiersortiermaschinen.
+
+3. Aus der Gruppe der Messgeräte zur Bestimmung der Temperatur:
+
+Thermometer zur Messung der Rauchgastemperatur nach der Ersten Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes vom 26. Januar 2010 (BGBl. I S. 38).
+
+4. Aus der Gruppe der Messgeräte zur Bestimmung des Drucks:
+
+keine.
+
+5. Aus der Gruppe der Messgeräte zur Bestimmung des Volumens:
+
+a) Maßverkörperungen in Form von Hohlmaßen
+
+aa) die über Messanlagen befüllt werden, die dem Mess- und Eichgesetz unterliegen, wenn gewährleistet ist, dass Teilentnahmen vor Erreichen des Bestimmungsorts nicht erfolgen können,
+
+bb) als Lager-, Haupt- und Zwischensammelgefäße nach dem Branntweinmonopolrecht, die vor dem 1. Juli 1973 in Gebrauch genommen und zollamtlich vermessen wurden,
+
+cc) zur Bestimmung des Volumens von Abfall oder Bodenaushub,
+
+b) Messgeräte für ruhende Flüssigkeiten
+
+aa) für Bitumen,
+
+bb) zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung,
+
+c) Messgeräte für strömende Flüssigkeiten
+
+aa) für Abwasser, Brauchwasser, Flusswasser oder Löschwasser,
+
+bb) zur Füllung von Ausschankmaßen,
+
+cc) zur ordnungsgemäßen Kennzeichnung von Gasölen nach § 2 Absatz 1 der Energiesteuerdurchführungsverordnung in der jeweils geltenden Fassung,
+
+dd) für Bitumen,
+
+ee) bis zum Ablauf des 31. Dezember 2022 für Milch bei der direkten Abgabe durch den Erzeuger über Milchabgabeautomaten, die vor dem 31. Dezember 2017 rechtmäßig in Betrieb genommen worden sind,
+
+d) Gaszähler für Wasserdampf.
+
+6. Aus der Gruppe der Messgeräte zur Bestimmung von Messgrößen bei der Lieferung von Elektrizität:
+
+a) Elektrizitätszähler
+
+aa) in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren,
+
+bb) an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik,
+
+cc) zur Bestimmung von Transformatorenverlusten,
+
+dd) zur Bestimmung des Überschussblindverbrauchs, die aus Wirk- und Blindverbrauchszählern zusammengesetzt sind,
+
+b) Messwandler für Elektrizitätszähler
+
+aa) in konventionellen Eisenbahnfahrzeugen sowie in Gleichstrombahnen und in Hochgeschwindigkeitsfahrzeugen, wenn diese auf dem transeuropäischen Schienennetz und auf dem damit verknüpften Gesamtnetz verkehren,
+
+bb) an Einspeisepunkten in das transeuropäische Schienennetz für die Bahn-Technik.
+
+7. Aus der Gruppe der Messgeräte zur Bestimmung der Wärmemenge (Wärme und Kälte in Kreislaufsystemen):
+
+keine.
+
+8. Aus der Gruppe der Messgeräte zur Bestimmung von Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von Flüssigkeiten:
+
+a) Messgeräte zur Schnellbestimmung des Fettgehalts von Milch und Milcherzeugnissen nach einem optischen Verfahren, wenn die Messergebnisse mindestens zweimal täglich mit einem Messgerät für milchwirtschaftliche Untersuchungen überprüft werden, das dem Mess- und Eichgesetz entspricht,
+
+b) Messgeräte zur Bestimmung des Zuckergehalts in wässrigen Lösungen durch Lichtbrechung in flüssigen Medien (Refraktometer).
+
+9. Aus der Gruppe der Messgeräte zur Bestimmung von Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration bei anderen Medien als Flüssigkeiten:
+
+Messgeräte zur Schnellbestimmung des Fettgehalts von Milcherzeugnissen nach einem optischen Verfahren, wenn die Messergebnisse mindestens zweimal täglich mit einem Messgerät für milchwirtschaftliche Untersuchungen überprüft werden, das dem Mess- und Eichgesetz entspricht.
+
+10. Aus der Gruppe der Messgeräte zur Bestimmung von sonstigen Messgrößen bei der Lieferung von strömenden Flüssigkeiten oder strömenden Gasen:
+
+keine.
+
+11. Aus der Gruppe der Messgeräte zur Bestimmung des Schalldruckpegels und daraus abgeleiteter Größen:
+
+keine.
+
+12. Aus der Gruppe der Messgeräte im öffentlichen Verkehr:
+
+a) mechanische Reifenprofilmessgeräte,
+
+b) Bremsverzögerungsmessgeräte,
+
+c) Bremsprüfstände,
+
+d) Messgeräte zur Prüfung der Einstellung von Scheinwerfern an Fahrzeugen,
+
+e) Messgeräte zur Überwachung von Wasserfahrzeugen, wenn diese nicht die Geschwindigkeit betreffen, sowie von Luft- und Schienenfahrzeugen,
+
+f) Messgeräte zur Durchführung von Prüfungen von Fahrtschreibern und Kontrollgeräten im Sinne der Anlage XVIIIb der Straßenverkehrszulassungsordnung vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 8 der Verordnung vom 5. November 2013 (BGBl. I S. 3920) geändert worden ist, in der jeweils geltenden Fassung, sofern dort nicht etwas anderes bestimmt ist,
+
+g) Parkuhren und Parkscheinautomaten,
+
+h) Wegstreckenzähler in Mietkraftfahrzeugen, die bestimmt sind
+
+aa) für Selbstfahrer,
+
+bb) als Mietomnibusse im Sinne des § 49 Absatz 1 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das durch Artikel 2 Absatz 147 des Gesetzes vom 7. August 2013 (BGBl. I S. 3154) geändert worden ist, in der jeweils geltenden Fassung,
+
+cc) für Beförderungen, die vom Personenbeförderungsgesetz freigestellt sind nach der Freistellungs-Verordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1-1, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 1 der Verordnung vom 4. Mai 2012 (BGBl. I S. 1037) geändert worden ist, in der jeweils geltenden Fassung,
+
+dd) als Fahrzeuge des Güterkraftverkehrs.
+
+13. Aus der Gruppe der Messgeräte zur Bestimmung der Dosis ionisierender Strahlung
+
+keine.
 
 > Anlage 1 Nr. 5 Buchst. c DBuchst. ee: Eingef. durch Art. 1 Nr. 20 Buchst. b V v. 10.8.2017 I 3098 mWv 16.8.2017; Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde nach dem Wort "sind" ein Komma gesetzt und der Punkt entfernt
 
-### Anlage 2 — (zu § 7 Absatz 1 Satz 3)
+### Anlage 2 — (zu § 7 Absatz 1 Satz 3) Anforderungen an Messgeräte
+
+(Fundstelle: BGBl. I 2014, 2035 - 2038; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung der Messrichtigkeit, Messbeständigkeit und Prüfbarkeit einhalten; nachfolgend genannte Vorgaben zur Beurteilung der Einhaltung der Anforderungen sind zu beachten.
 
@@ -1052,41 +1334,126 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 1.1.1 Unter Nennbetriebsbedingungen und ohne das Auftreten einer Störgröße darf die Messabweichung die nach § 7 Absatz 1 Nummer 1 bestimmten Fehlergrenzen nicht überschreiten.
 
-1.1.2 Unter Nennbetriebsbedingungen und beim Auftreten einer Störgröße darf die Messabweichung die nach § 7 Absatz 1 Nummer 1 bestimmten Fehlergrenzen zuzüglich eines bestimmten Betrags nicht überschreiten; diese ist in den entsprechenden gerätespezifischen Anforderungen der in § 8 Absatz 1 Nummer 1 bis 10 bestimmten Messgeräte festgelegt. Sind gerätespezifische Festlegungen nicht getroffen, muss das Messgerät unter Nennbetriebsbedingungen eine dem Stand der Technik entsprechende Festigkeit gegen Störgrößen aufweisen. Soll das Gerät in einem vorgegebenen kontinuierlichen elektromagnetischen Feld eingesetzt werden, müssen die erlaubten Messeigenschaften während der Prüfung in einem amplitudenmodulierten elektromagnetischen Hochfrequenz-Feld innerhalb der Fehlergrenzen liegen.
+1.1.2 Unter Nennbetriebsbedingungen und beim Auftreten einer Störgröße darf die Messabweichung die nach § 7 Absatz 1 Nummer 1 bestimmten Fehlergrenzen zuzüglich eines bestimmten Betrags nicht überschreiten; diese ist in den entsprechenden gerätespezifischen Anforderungen der in § 8 Absatz 1 Nummer 1 bis 10 bestimmten Messgeräte festgelegt. Sind gerätespezifische Festlegungen nicht getroffen, muss das Messgerät unter Nennbetriebsbedingungen eine dem Stand der Technik entsprechende Festigkeit gegen Störgrößen aufweisen.
 
-1.2 Umgebungsbedingungen Der Hersteller hat die klimatischen, mechanischen und elektromagnetischen Umgebungsbedingungen, unter denen das Gerät eingesetzt werden soll, sowie die Stromversorgung und andere Einflussgrößen, die seine Genauigkeit beeinträchtigen können, anzugeben. Er hat dabei die entsprechenden gerätespezifischen Anforderungen für Messgeräte nach § 8 Absatz 1 Nummer 1 bis 10 einzuhalten.
+Soll das Gerät in einem vorgegebenen kontinuierlichen elektromagnetischen Feld eingesetzt werden, müssen die erlaubten Messeigenschaften während der Prüfung in einem amplitudenmodulierten elektromagnetischen Hochfrequenz-Feld innerhalb der Fehlergrenzen liegen.
 
-1.2.1 Klimatische Umgebungsbedingungen Der Hersteller gibt die für den Verwendungszweck und zur Gewährleistung der Messrichtigkeit geeignete obere und untere Grenze für die Umgebungstemperatur des Messgeräts sowie die zulässige Umgebungsfeuchte auf der Grundlage des Stands der Technik an. Für Messgeräte nach § 8 Absatz 1 Nummer 1 bis 10 legt der Hersteller die Temperaturgrenzen unter Verwendung der in Tabelle 1 ausgewiesenen Werte fest, sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt. Der Hersteller gibt an, ob das Messgerät für betaute oder nicht betaute Feuchtigkeitsbedingungen und ob es für offene oder geschlossene Einsatzorte ausgelegt ist. Tabelle 1 TemperaturgrenzenObere Temperaturgrenze30 °C40 °C55 °C70 °CUntere Temperaturgrenze5 °C– 10 °C– 25 °C– 40 °C
+1.2 Umgebungsbedingungen
 
-1.2.2 Mechanische Umgebungsbedingungen Der Hersteller gibt die für den Verwendungszweck und zur Gewährleistung der Messrichtigkeit geeigneten mechanischen Umgebungsbedingungen auf der Grundlage des Stands der Technik an, sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt.
+Der Hersteller hat die klimatischen, mechanischen und elektromagnetischen Umgebungsbedingungen, unter denen das Gerät eingesetzt werden soll, sowie die Stromversorgung und andere Einflussgrößen, die seine Genauigkeit beeinträchtigen können, anzugeben. Er hat dabei die entsprechenden gerätespezifischen Anforderungen für Messgeräte nach § 8 Absatz 1 Nummer 1 bis 10 einzuhalten.
 
-1.2.2.1 Für Messgeräte im Sinne des § 8 Absatz 1 Nummer 1 bis 10 gibt der Hersteller eine der nachfolgend beschriebenen Klassen M1 bis M3 für die mechanischen Umgebungsbedingungen an: a)M1: für Messgeräte, die an Einsatzorten verwendet werden, an denen unbedeutende Schwingungen und Erschütterungen auftreten können, zum Beispiel bei Messgeräten, die an leichten Stützkonstruktionen angebracht und geringfügigen Schwingungen und Erschütterungen ausgesetzt sind, die von örtlichen Spreng- oder Ramm-Arbeiten, zuschlagenden Türen oder ähnlichem ausgehen.b)M2: für Messgeräte, die an Einsatzorten verwendet werden, an denen erhebliche bis starke Schwingungen und Erschütterungen auftreten können, verursacht zum Beispiel von in der Nähe befindlichen Maschinen und vorbeifahrenden Fahrzeugen oder ausgehend von angrenzenden Schwermaschinen, Förderbändern oder ähnlichen Einrichtungen.c)M3: für Messgeräte, die an Einsatzorten verwendet werden, an denen starke bis sehr starke Schwingungen und Erschütterungen auftreten können, zum Beispiel bei Messgeräten, die direkt an Maschinen, Förderbändern oder ähnlichen Einrichtungen angebracht sind. M1: für Messgeräte, die an Einsatzorten verwendet werden, an denen unbedeutende Schwingungen und Erschütterungen auftreten können, zum Beispiel bei Messgeräten, die an leichten Stützkonstruktionen angebracht und geringfügigen Schwingungen und Erschütterungen ausgesetzt sind, die von örtlichen Spreng- oder Ramm-Arbeiten, zuschlagenden Türen oder ähnlichem ausgehen. M2: für Messgeräte, die an Einsatzorten verwendet werden, an denen erhebliche bis starke Schwingungen und Erschütterungen auftreten können, verursacht zum Beispiel von in der Nähe befindlichen Maschinen und vorbeifahrenden Fahrzeugen oder ausgehend von angrenzenden Schwermaschinen, Förderbändern oder ähnlichen Einrichtungen. M3: für Messgeräte, die an Einsatzorten verwendet werden, an denen starke bis sehr starke Schwingungen und Erschütterungen auftreten können, zum Beispiel bei Messgeräten, die direkt an Maschinen, Förderbändern oder ähnlichen Einrichtungen angebracht sind.
+1.2.1 Klimatische Umgebungsbedingungen
 
-1.2.2.2 In Bezug auf die mechanischen Umgebungsbedingungen hat der Hersteller folgende Einflussgrößen zu berücksichtigen: a)Schwingungen,b)Erschütterungen. Schwingungen, Erschütterungen.
+Der Hersteller gibt die für den Verwendungszweck und zur Gewährleistung der Messrichtigkeit geeignete obere und untere Grenze für die Umgebungstemperatur des Messgeräts sowie die zulässige Umgebungsfeuchte auf der Grundlage des Stands der Technik an. Für Messgeräte nach § 8 Absatz 1 Nummer 1 bis 10 legt der Hersteller die Temperaturgrenzen unter Verwendung der in Tabelle 1 ausgewiesenen Werte fest, sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt. Der Hersteller gibt an, ob das Messgerät für betaute oder nicht betaute Feuchtigkeitsbedingungen und ob es für offene oder geschlossene Einsatzorte ausgelegt ist.
 
-1.2.3 Elektromagnetische Umgebungsbedingungen Der Hersteller gibt die für den Verwendungszweck und zur Gewährleistung der Messrichtigkeit geeigneten elektromagnetischen Umgebungsbedingungen auf der Grundlage des Stands der Technik an, sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt.
+Tabelle 1
 
-1.2.3.1 Für die in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte gibt der Hersteller eine der nachfolgend beschriebenen Klassen für die elektromagnetischen Umgebungsbedingungen an: a)E1: für Messgeräte, die an Einsatzorten verwendet werden, an denen elektromagnetische Störungen wie in Wohn- und Gewerbegebäuden sowie Gebäuden der Leichtindustrie auftreten können.b)E2: für Messgeräte, die an Einsatzorten verwendet werden, an denen elektromagnetische Störungen wie in anderen Industriegebäuden auftreten können.c)E3: für Messgeräte mit Stromversorgung durch die Fahrzeugbatterie. Die Messgeräte müssen den Anforderungen der Klasse E2 auch unter den folgenden zusätzlichen Anforderungen entsprechen: aa)Spannungsabfälle, die durch das Einschalten der Startermotor-Stromkreise von Verbrennungsmotoren verursacht werden,bb)Transienten bei Lastabfall, der dann auftritt, wenn eine entladene Batterie bei laufendem Motor abgeklemmt wird. E1: für Messgeräte, die an Einsatzorten verwendet werden, an denen elektromagnetische Störungen wie in Wohn- und Gewerbegebäuden sowie Gebäuden der Leichtindustrie auftreten können. E2: für Messgeräte, die an Einsatzorten verwendet werden, an denen elektromagnetische Störungen wie in anderen Industriegebäuden auftreten können. E3: für Messgeräte mit Stromversorgung durch die Fahrzeugbatterie. Die Messgeräte müssen den Anforderungen der Klasse E2 auch unter den folgenden zusätzlichen Anforderungen entsprechen: aa)Spannungsabfälle, die durch das Einschalten der Startermotor-Stromkreise von Verbrennungsmotoren verursacht werden,bb)Transienten bei Lastabfall, der dann auftritt, wenn eine entladene Batterie bei laufendem Motor abgeklemmt wird. Spannungsabfälle, die durch das Einschalten der Startermotor-Stromkreise von Verbrennungsmotoren verursacht werden, Transienten bei Lastabfall, der dann auftritt, wenn eine entladene Batterie bei laufendem Motor abgeklemmt wird.
+|  | Temperaturgrenzen |  |  |  |
+| --- | --- | --- | --- | --- |
+| Obere Temperaturgrenze | 30 °C | 40 °C | 55 °C | 70 °C |
+| Untere Temperaturgrenze | 5 °C | – 10 °C | – 25 °C | – 40 °C |
 
-1.2.3.2 In Bezug auf die elektromagnetischen Umgebungsbedingungen hat der Hersteller die folgenden Einflussgrößen zu berücksichtigen: a)Spannungsunterbrechungen,b)kurzzeitige Spannungsabfälle,c)Spannungstransienten in Versorgungs- oder Signalleitungen,d)Entladung statischer Elektrizität,e)elektromagnetische Hochfrequenz-Felder,f)leitungsgeführte elektromagnetische Hochfrequenz-Felder in Versorgungs- und Signalleitungen,g)Stoßspannungen in Versorgungs- und Signalleitungen. Spannungsunterbrechungen, kurzzeitige Spannungsabfälle, Spannungstransienten in Versorgungs- oder Signalleitungen, Entladung statischer Elektrizität, elektromagnetische Hochfrequenz-Felder, leitungsgeführte elektromagnetische Hochfrequenz-Felder in Versorgungs- und Signalleitungen, Stoßspannungen in Versorgungs- und Signalleitungen.
+1.2.2 Mechanische Umgebungsbedingungen
 
-1.2.4 Sofern die vom Hersteller zu bezeichnenden Verwendungsbedingungen des Messgeräts, einschließlich der örtlichen Bedingungen des Einsatzes, hierfür Anlass geben, sind auch die folgenden Einflussgrößen zu berücksichtigen: a)Spannungsschwankungen,b)Schwankungen der Netzfrequenz,c)netzfrequente magnetische Felder,d)sonstige Größen, die die Genauigkeit des Messgeräts erheblich beeinflussen können. Spannungsschwankungen, Schwankungen der Netzfrequenz, netzfrequente magnetische Felder, sonstige Größen, die die Genauigkeit des Messgeräts erheblich beeinflussen können.
+Der Hersteller gibt die für den Verwendungszweck und zur Gewährleistung der Messrichtigkeit geeigneten mechanischen Umgebungsbedingungen auf der Grundlage des Stands der Technik an, sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt.
+
+1.2.2.1 Für Messgeräte im Sinne des § 8 Absatz 1 Nummer 1 bis 10 gibt der Hersteller eine der nachfolgend beschriebenen Klassen M1 bis M3 für die mechanischen Umgebungsbedingungen an:
+
+a) M1: für Messgeräte, die an Einsatzorten verwendet werden, an denen unbedeutende Schwingungen und Erschütterungen auftreten können, zum Beispiel bei Messgeräten, die an leichten Stützkonstruktionen angebracht und geringfügigen Schwingungen und Erschütterungen ausgesetzt sind, die von örtlichen Spreng- oder Ramm-Arbeiten, zuschlagenden Türen oder ähnlichem ausgehen.
+
+b) M2: für Messgeräte, die an Einsatzorten verwendet werden, an denen erhebliche bis starke Schwingungen und Erschütterungen auftreten können, verursacht zum Beispiel von in der Nähe befindlichen Maschinen und vorbeifahrenden Fahrzeugen oder ausgehend von angrenzenden Schwermaschinen, Förderbändern oder ähnlichen Einrichtungen.
+
+c) M3: für Messgeräte, die an Einsatzorten verwendet werden, an denen starke bis sehr starke Schwingungen und Erschütterungen auftreten können, zum Beispiel bei Messgeräten, die direkt an Maschinen, Förderbändern oder ähnlichen Einrichtungen angebracht sind.
+
+1.2.2.2 In Bezug auf die mechanischen Umgebungsbedingungen hat der Hersteller folgende Einflussgrößen zu berücksichtigen:
+
+a) Schwingungen,
+
+b) Erschütterungen.
+
+1.2.3 Elektromagnetische Umgebungsbedingungen
+
+Der Hersteller gibt die für den Verwendungszweck und zur Gewährleistung der Messrichtigkeit geeigneten elektromagnetischen Umgebungsbedingungen auf der Grundlage des Stands der Technik an, sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt.
+
+1.2.3.1 Für die in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte gibt der Hersteller eine der nachfolgend beschriebenen Klassen für die elektromagnetischen Umgebungsbedingungen an:
+
+a) E1: für Messgeräte, die an Einsatzorten verwendet werden, an denen elektromagnetische Störungen wie in Wohn- und Gewerbegebäuden sowie Gebäuden der Leichtindustrie auftreten können.
+
+b) E2: für Messgeräte, die an Einsatzorten verwendet werden, an denen elektromagnetische Störungen wie in anderen Industriegebäuden auftreten können.
+
+c) E3: für Messgeräte mit Stromversorgung durch die Fahrzeugbatterie. Die Messgeräte müssen den Anforderungen der Klasse E2 auch unter den folgenden zusätzlichen Anforderungen entsprechen:
+
+aa) Spannungsabfälle, die durch das Einschalten der Startermotor-Stromkreise von Verbrennungsmotoren verursacht werden,
+
+bb) Transienten bei Lastabfall, der dann auftritt, wenn eine entladene Batterie bei laufendem Motor abgeklemmt wird.
+
+1.2.3.2 In Bezug auf die elektromagnetischen Umgebungsbedingungen hat der Hersteller die folgenden Einflussgrößen zu berücksichtigen:
+
+a) Spannungsunterbrechungen,
+
+b) kurzzeitige Spannungsabfälle,
+
+c) Spannungstransienten in Versorgungs- oder Signalleitungen,
+
+d) Entladung statischer Elektrizität,
+
+e) elektromagnetische Hochfrequenz-Felder,
+
+f) leitungsgeführte elektromagnetische Hochfrequenz-Felder in Versorgungs- und Signalleitungen,
+
+g) Stoßspannungen in Versorgungs- und Signalleitungen.
+
+1.2.4 Sofern die vom Hersteller zu bezeichnenden Verwendungsbedingungen des Messgeräts, einschließlich der örtlichen Bedingungen des Einsatzes, hierfür Anlass geben, sind auch die folgenden Einflussgrößen zu berücksichtigen:
+
+a) Spannungsschwankungen,
+
+b) Schwankungen der Netzfrequenz,
+
+c) netzfrequente magnetische Felder,
+
+d) sonstige Größen, die die Genauigkeit des Messgeräts erheblich beeinflussen können.
 
 1.3 Für die Durchführung der Prüfungen gemäß dieser Verordnung ist Folgendes zu beachten:
 
-1.3.1 Grundregeln für die Prüfung und die Bestimmung der Messabweichungen Die Anforderungen der Nummer 1.1 sind für jede relevante Einflussgröße zu überprüfen. Sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt, ist a)bei den in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräten jede Einflussgröße gesondert zu überprüfen, wobei alle anderen Einflussgrößen relativ konstant auf ihrem Referenzwert gehalten werden,b)bei allen übrigen Messgeräten der Einfluss verschiedener Einflussgrößen nach dem Stand der Technik zu ermitteln. bei den in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräten jede Einflussgröße gesondert zu überprüfen, wobei alle anderen Einflussgrößen relativ konstant auf ihrem Referenzwert gehalten werden, bei allen übrigen Messgeräten der Einfluss verschiedener Einflussgrößen nach dem Stand der Technik zu ermitteln. Die messtechnische Prüfung ist während oder nach dem Anlegen der Einflussgröße durchzuführen, wobei der Zustand zu berücksichtigen ist, der dem üblichen Betriebszustand desjenigen Messgeräts entspricht, bei dem ein Auftreten dieser Einflussgröße wahrscheinlich ist.
+1.3.1 Grundregeln für die Prüfung und die Bestimmung der Messabweichungen
 
-1.3.2 Umgebungsfeuchte In Abhängigkeit von der klimatischen Umgebung, in der das Messgerät eingesetzt werden soll, kann für die in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte eine Prüfung durchgeführt werden entweder a)bei feuchter Wärme und konstanter Temperatur (keine Betauung) oderb)bei feuchter Wärme und zyklischer Temperaturänderung (Betauung). bei feuchter Wärme und konstanter Temperatur (keine Betauung) oder bei feuchter Wärme und zyklischer Temperaturänderung (Betauung). Sofern die vom Hersteller zu bezeichnenden Verwendungsbedingungen des Messgeräts, einschließlich der örtlichen Bedingungen des Einsatzes, hierfür Anlass geben, sind bei den übrigen Messgeräten auch Prüfungen bei anderen Bedingungen der Umgebungsfeuchte vorzunehmen. Die Prüfung bei feuchter Wärme und zyklischer Temperaturänderung ist vorzunehmen, wenn die Betauung von Bedeutung ist oder das Eindringen von Dampf durch den Atmungseffekt beschleunigt wird. Unter Bedingungen, bei denen es auf eine betauungsfreie Feuchte ankommt, kann die Prüfung bei feuchter Wärme und konstanter Temperatur gewählt werden.
+Die Anforderungen der Nummer 1.1 sind für jede relevante Einflussgröße zu überprüfen. Sofern sich aus den gerätespezifischen Anforderungen nach § 8 nichts anderes ergibt, ist
 
-2. Reproduzierbarkeit der Messergebnisse Bei der Bestimmung von ein und derselben Messgröße an unterschiedlichen Orten oder durch unterschiedliche Benutzer – unter ansonsten unveränderten Bedingungen – müssen aufeinander folgende Messergebnisse sehr nah beieinanderliegen. Sie dürfen sich unter Berücksichtigung der jeweiligen Fehlergrenze des Messgeräts nur geringfügig voneinander unterscheiden.
+a) bei den in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräten jede Einflussgröße gesondert zu überprüfen, wobei alle anderen Einflussgrößen relativ konstant auf ihrem Referenzwert gehalten werden,
 
-3. Wiederholbarkeit der Messergebnisse Bei der Messung von ein und derselben Messgröße unter identischen Messbedingungen müssen aufeinander folgende Messergebnisse sehr nah beieinanderliegen. Sie dürfen sich unter Berücksichtigung der jeweiligen Fehlergrenzen des Messgeräts nur geringfügig voneinander unterscheiden.
+b) bei allen übrigen Messgeräten der Einfluss verschiedener Einflussgrößen nach dem Stand der Technik zu ermitteln.
 
-4. Ansprechschwelle und Empfindlichkeit des Messgeräts Ein Messgerät muss für die jeweils beabsichtigten Messungen ausreichend empfindlich sein und eine ausreichend niedrige Ansprechschwelle besitzen.
+Die messtechnische Prüfung ist während oder nach dem Anlegen der Einflussgröße durchzuführen, wobei der Zustand zu berücksichtigen ist, der dem üblichen Betriebszustand desjenigen Messgeräts entspricht, bei dem ein Auftreten dieser Einflussgröße wahrscheinlich ist.
 
-5. Messbeständigkeit Ein Messgerät ist so auszulegen, dass es messbeständig gemäß der Definition in § 3 Nummer 12 des Mess- und Eichgesetzes ist, sofern es ordnungsgemäß aufgestellt und gewartet sowie entsprechend der Bedienungsanleitung unter den vorgesehenen Umgebungsbedingungen eingesetzt wird. Sofern der Hersteller nicht ausdrücklich einen anderen Zeitraum angibt, ist davon auszugehen, dass die Nutzungsdauer des Messgeräts mindestens einer Eichfrist entspricht.
+1.3.2 Umgebungsfeuchte
 
-6. Einfluss eines Defekts auf die Genauigkeit der Messergebnisse Ein Messgerät ist so auszulegen, dass der Einfluss eines Defekts, der zu einem ungenauen Messergebnis führen würde, so weit wie möglich vermindert wird, sofern ein derartiger Defekt nicht offensichtlich ist.
+In Abhängigkeit von der klimatischen Umgebung, in der das Messgerät eingesetzt werden soll, kann für die in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte eine Prüfung durchgeführt werden entweder
+
+a) bei feuchter Wärme und konstanter Temperatur (keine Betauung) oder
+
+b) bei feuchter Wärme und zyklischer Temperaturänderung (Betauung).
+
+Sofern die vom Hersteller zu bezeichnenden Verwendungsbedingungen des Messgeräts, einschließlich der örtlichen Bedingungen des Einsatzes, hierfür Anlass geben, sind bei den übrigen Messgeräten auch Prüfungen bei anderen Bedingungen der Umgebungsfeuchte vorzunehmen. Die Prüfung bei feuchter Wärme und zyklischer Temperaturänderung ist vorzunehmen, wenn die Betauung von Bedeutung ist oder das Eindringen von Dampf durch den Atmungseffekt beschleunigt wird. Unter Bedingungen, bei denen es auf eine betauungsfreie Feuchte ankommt, kann die Prüfung bei feuchter Wärme und konstanter Temperatur gewählt werden.
+
+2. Reproduzierbarkeit der Messergebnisse
+
+Bei der Bestimmung von ein und derselben Messgröße an unterschiedlichen Orten oder durch unterschiedliche Benutzer – unter ansonsten unveränderten Bedingungen – müssen aufeinander folgende Messergebnisse sehr nah beieinanderliegen. Sie dürfen sich unter Berücksichtigung der jeweiligen Fehlergrenze des Messgeräts nur geringfügig voneinander unterscheiden.
+
+3. Wiederholbarkeit der Messergebnisse
+
+Bei der Messung von ein und derselben Messgröße unter identischen Messbedingungen müssen aufeinander folgende Messergebnisse sehr nah beieinanderliegen. Sie dürfen sich unter Berücksichtigung der jeweiligen Fehlergrenzen des Messgeräts nur geringfügig voneinander unterscheiden.
+
+4. Ansprechschwelle und Empfindlichkeit des Messgeräts
+
+Ein Messgerät muss für die jeweils beabsichtigten Messungen ausreichend empfindlich sein und eine ausreichend niedrige Ansprechschwelle besitzen.
+
+5. Messbeständigkeit
+
+Ein Messgerät ist so auszulegen, dass es messbeständig gemäß der Definition in § 3 Nummer 12 des Mess- und Eichgesetzes ist, sofern es ordnungsgemäß aufgestellt und gewartet sowie entsprechend der Bedienungsanleitung unter den vorgesehenen Umgebungsbedingungen eingesetzt wird. Sofern der Hersteller nicht ausdrücklich einen anderen Zeitraum angibt, ist davon auszugehen, dass die Nutzungsdauer des Messgeräts mindestens einer Eichfrist entspricht.
+
+6. Einfluss eines Defekts auf die Genauigkeit der Messergebnisse
+
+Ein Messgerät ist so auszulegen, dass der Einfluss eines Defekts, der zu einem ungenauen Messergebnis führen würde, so weit wie möglich vermindert wird, sofern ein derartiger Defekt nicht offensichtlich ist.
 
 7. Eignung des Messgeräts
 
@@ -1118,7 +1485,15 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 9. Anzeige des Messergebnisses
 
-9.1 Das Messergebnis wird in Form einer Sichtanzeige oder eines Ausdrucks angezeigt. Sofern es sich um keines der in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte handelt, ist eine Sichtanzeige oder eine Vorrichtung zum Ausdruck des Messergebnisses dann kein notwendiger Bestandteil des Messgeräts, wenn a)das Messgerät für ein System bestimmt ist, in dem die zutreffende Anzeige des Messergebnisses an anderer Stelle entsprechend dem Stand der Technik gewährleistet ist,b)hinsichtlich des vom Hersteller bestimmten Verwendungszwecks nicht davon auszugehen ist, dass der Verzicht auf eine am Messgerät angebrachte Sichtanzeige oder auf eine Vorrichtung zum Ausdruck des Messergebnisses dem Informationsinteresse der von der Messung Betroffenen entgegen steht,c)das Messergebnis und die zur Bestimmung eines bestimmten Vorgangs erforderlichen Angaben im Messgerät oder in einem externen Speicher dauerhaft so aufgezeichnet werden, dass nachträgliche Veränderungen der Messdaten ausgeschlossen sind und jeder Messvorgang als solcher im Messgerät selbst nachweisbar ist undd)das Messgerät zum Zweck der Prüfbarkeit über eine Schnittstelle und eine Bedienmöglichkeit verfügt, mittels derer die im Messgerät verfügbaren Daten ohne besonderen Aufwand über eine handelsübliche Sichtanzeige oder Druckeinrichtung dargestellt oder berechtigten Dritten jederzeit die Messwerte und die erforderlichen Angaben nach Buchstabe c zur Verfügung gestellt werden können und deren Vollständigkeit und Integrität überprüft werden kann. das Messgerät für ein System bestimmt ist, in dem die zutreffende Anzeige des Messergebnisses an anderer Stelle entsprechend dem Stand der Technik gewährleistet ist, hinsichtlich des vom Hersteller bestimmten Verwendungszwecks nicht davon auszugehen ist, dass der Verzicht auf eine am Messgerät angebrachte Sichtanzeige oder auf eine Vorrichtung zum Ausdruck des Messergebnisses dem Informationsinteresse der von der Messung Betroffenen entgegen steht, das Messergebnis und die zur Bestimmung eines bestimmten Vorgangs erforderlichen Angaben im Messgerät oder in einem externen Speicher dauerhaft so aufgezeichnet werden, dass nachträgliche Veränderungen der Messdaten ausgeschlossen sind und jeder Messvorgang als solcher im Messgerät selbst nachweisbar ist und das Messgerät zum Zweck der Prüfbarkeit über eine Schnittstelle und eine Bedienmöglichkeit verfügt, mittels derer die im Messgerät verfügbaren Daten ohne besonderen Aufwand über eine handelsübliche Sichtanzeige oder Druckeinrichtung dargestellt oder berechtigten Dritten jederzeit die Messwerte und die erforderlichen Angaben nach Buchstabe c zur Verfügung gestellt werden können und deren Vollständigkeit und Integrität überprüft werden kann.
+9.1 Das Messergebnis wird in Form einer Sichtanzeige oder eines Ausdrucks angezeigt. Sofern es sich um keines der in § 8 Absatz 1 Nummer 1 bis 10 genannten Messgeräte handelt, ist eine Sichtanzeige oder eine Vorrichtung zum Ausdruck des Messergebnisses dann kein notwendiger Bestandteil des Messgeräts, wenn
+
+a) das Messgerät für ein System bestimmt ist, in dem die zutreffende Anzeige des Messergebnisses an anderer Stelle entsprechend dem Stand der Technik gewährleistet ist,
+
+b) hinsichtlich des vom Hersteller bestimmten Verwendungszwecks nicht davon auszugehen ist, dass der Verzicht auf eine am Messgerät angebrachte Sichtanzeige oder auf eine Vorrichtung zum Ausdruck des Messergebnisses dem Informationsinteresse der von der Messung Betroffenen entgegen steht,
+
+c) das Messergebnis und die zur Bestimmung eines bestimmten Vorgangs erforderlichen Angaben im Messgerät oder in einem externen Speicher dauerhaft so aufgezeichnet werden, dass nachträgliche Veränderungen der Messdaten ausgeschlossen sind und jeder Messvorgang als solcher im Messgerät selbst nachweisbar ist und
+
+d) das Messgerät zum Zweck der Prüfbarkeit über eine Schnittstelle und eine Bedienmöglichkeit verfügt, mittels derer die im Messgerät verfügbaren Daten ohne besonderen Aufwand über eine handelsübliche Sichtanzeige oder Druckeinrichtung dargestellt oder berechtigten Dritten jederzeit die Messwerte und die erforderlichen Angaben nach Buchstabe c zur Verfügung gestellt werden können und deren Vollständigkeit und Integrität überprüft werden kann.
 
 9.2 Die Anzeige des Messergebnisses muss klar und eindeutig sein. Sie muss mit den nötigen Markierungen und Aufschriften versehen sein, um dem Benutzer die Bedeutung des Ergebnisses zu verdeutlichen. Unter normalen Einsatzbedingungen muss ein problemloses Ablesen des dargestellten Messergebnisses gewährleistet sein. Zusätzliche Anzeigen sind gestattet, sofern Verwechslungen mit den dieser Verordnung unterliegenden Anzeigen ausgeschlossen sind.
 
@@ -1130,17 +1505,91 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 10. Weiterverarbeitung von Daten zum Abschluss des Geschäftsvorgangs
 
-10.1 Ein Messgerät muss das Messergebnis und die Angaben, die zur Bestimmung eines bestimmten Geschäftsvorgangs erforderlich sind, dauerhaft aufzeichnen, wenn a)die Messung nicht wiederholbar ist undb)das Messgerät normalerweise dazu bestimmt ist, in Abwesenheit einer der Parteien benutzt zu werden. die Messung nicht wiederholbar ist und das Messgerät normalerweise dazu bestimmt ist, in Abwesenheit einer der Parteien benutzt zu werden. Satz 1 ist nicht anzuwenden für Messgeräte im Sinne des § 8 Absatz 1 Nummer 1 bis 10, sofern diese zur Messung von Versorgungsleistungen bestimmt sind sowie für Maßverkörperungen.
+10.1 Ein Messgerät muss das Messergebnis und die Angaben, die zur Bestimmung eines bestimmten Geschäftsvorgangs erforderlich sind, dauerhaft aufzeichnen, wenn
+
+a) die Messung nicht wiederholbar ist und
+
+b) das Messgerät normalerweise dazu bestimmt ist, in Abwesenheit einer der Parteien benutzt zu werden.
+
+Satz 1 ist nicht anzuwenden für Messgeräte im Sinne des § 8 Absatz 1 Nummer 1 bis 10, sofern diese zur Messung von Versorgungsleistungen bestimmt sind sowie für Maßverkörperungen.
 
 10.2 Darüber hinaus muss bei Abschluss der Messung, die nicht der Ermittlung von Versorgungsleistungen dient, auf Anfrage ein dauerhafter Nachweis des Messergebnisses und der Angaben, die zur Bestimmung eines bestimmten Geschäftsvorgangs erforderlich sind, zur Verfügung stehen. Satz 1 ist nicht anzuwenden für Maßverkörperungen.
 
-11. Konformitätsbewertung Ein Messgerät ist so auszulegen, dass eine Bewertung seiner Konformität mit den entsprechenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung möglich ist.
+11. Konformitätsbewertung
 
-### Anlage 3 — (zu § 8, § 9 Absatz 1 Satz 2, § 9 Absatz 4)
+Ein Messgerät ist so auszulegen, dass eine Bewertung seiner Konformität mit den entsprechenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung möglich ist.
 
-### Anlage 4 — (zu § 9 Absatz 1 Satz 1)
+### Anlage 3 — (zu § 8, § 9 Absatz 1 Satz 2, § 9 Absatz 4) Gerätespezifische Anforderungen und anzuwendende Konformitätsbewertungsverfahren für einzelne Messgeräte
 
-1. Technische Unterlagen Der Hersteller hat für ein Messgerät jeweils die nachfolgenden technischen Unterlagen zu erstellen, sofern diese in dem vom Hersteller nach Teil B jeweils gewählten Modul gefordert werden:
+(Fundstelle: BGBl. I 2014, 2039 - 2044; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Tabelle 1 Verweisungen auf die Richtlinie 2014/31/EU und die Richtlinie 2014/32/EU
+
+|  | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 |
+| --- | --- | --- | --- | --- |
+| Num- merierung nach § 8 Absatz 1 | Kurzbezeichnung | Begriffsbestimmung nach | spezifische Anforderungen im Sinne des § 8 Absatz 1 geregelt in | Konformitätsbewertungsverfahren im Sinne des § 9 Absatz 1 Satz 2 (Module nach Anlage 4) |
+| Nummer 1 | EU-Wasserzähler | Anhang III der Richtlinie 2014/32/EU | Anhang III der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 2 Buchstabe a | EU-Gaszähler | Anhang IV der Richtlinie 2014/32/EU | Teil I Anhang IV der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 2 Buchstabe b | EU-Gasmengenumwerter | Anhang IV der Richtlinie 2014/32/EU | Teil II Anhang IV der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 3 | EU-Elektrizitätszähler | Anhang V der Richtlinie 2014/32/EU | Anhang V der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 4 | EU-Wärmezähler | Anhang VI der Richtlinie 2014/32/EU | Anhang VI der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 5 | EU-Flüssigkeitsmessanlagen | Anhang VII der Richtlinie 2014/32/EU | Anhang VII der Richtlinie 2014/32/EU | B und F oder B und D oder H1 oder G |
+| Nummer 6 Buchstabe a | EU-Waagen – selbsttätig für Einzelwägungen | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel II Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe b | EU-Waagen – selbsttätige Kontrollwaagen | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel II Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe c | EU-Waagen – selbsttätig zur Gewichtsauszeichnung | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel II Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe d | EU-Waagen – selbsttätig zur Preisauszeichnung | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel II Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe e | EU-Waagen – selbsttätig zum Abwägen | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel III Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe f | EU-Waagen – selbsttätig zum Totalisieren | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel IV Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe g | EU-Waagen – selbsttätig zum kontinuierlichen Totalisieren | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel V Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 6 Buchstabe h | EU-Waagen – selbsttätige Gleiswaagen | Anhang VIII der Richtlinie 2014/32/EU | Kapitel I, Kapitel VI Anhang VIII der Richtlinie 2014/32/EU | B und D oder B und F oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: B und E für mechanische Geräte zusätzlich: D1 oder F1 |
+| Nummer 7 | EU-Taxameter | Anhang IX der Richtlinie 2014/32/EU | Anhang IX der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 8 Buchstabe a | EU-Längenmaße | Kapitel I Anhang X der Richtlinie 2014/32/EU | Kapitel I Anhang X der Richtlinie 2014/32/EU | F1 oder D1 oder B und D oder H oder G |
+| Nummer 8 Buchstabe b | EU-Ausschankmaße | Kapitel II Anhang X der Richtlinie 2014/32/EU | Kapitel II Anhang X der Richtlinie 2014/32/EU | A2 oder F1 oder D1 oder E1 oder B und D oder B und E oder H |
+| Nummer 9 Buchstabe a | EU-Messgerät Länge | Anhang XI der Richtlinie 2014/32/EU | Kapitel I, Kapitel II Anhang XI der Richtlinie 2014/32/EU | B und F oder B und D oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: F1 oder E1 oder D1 oder B und E oder H |
+| Nummer 9 Buchstabe b | EU-Messgerät Fläche | Anhang XI der Richtlinie 2014/32/EU | Kapitel I, Kapitel III Anhang XI der Richtlinie 2014/32/EU | B und F oder B und D oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: F1 oder E1 oder D1 oder B und E oder H |
+| Nummer 9 Buchstabe c | EU-Messgerät mehrdimensional | Anhang XI der Richtlinie 2014/32/EU | Kapitel I, Kapitel IV Anhang XI der Richtlinie 2014/32/EU | B und F oder B und D oder H1 oder G für mechanische und elektromechanische Geräte zusätzlich: F1 oder E1 oder D1 oder B und E oder H |
+| Nummer 10 | EU-Abgasanaly- satoren | Anhang XII der Richtlinie 2014/32/EU | Anhang XII der Richtlinie 2014/32/EU | B und F oder B und D oder H1 |
+| Nummer 11 | EU-Waagen – nichtselbsttätig | Artikel 2 Nummer 1 und 2 der Richtlinie 2014/31/EU | Anhang I der Richtlinie 2014/31/EU | B und F oder B und D oder G für nichtselbsttätige Waagen, in denen keine elektronische Einrichtung benutzt wird und deren Auswägeeinrichtung keine Feder zum Ausgleich der aufgebrachten Last benutzt zusätzlich: F1 oder D1 Zusätzlich sind die besonderen Vorgaben für nichtselbsttätige Waagen gemäß Anlage 4 Teil A Nummer 4 zu beachten |
+
+Tabelle 2 nach § 8 Absatz 3 und § 9 Absatz 4 bis zum Ablauf des 19. April 2016 anzuwendende Verweisungen auf die Richtlinien 2004/22/EG und 2009/23/EG
+
+|  | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 |
+| --- | --- | --- | --- | --- |
+| Num- merierung nach § 8 Absatz 1 | Kurzbezeichnung | Begriffsbestimmung im Sinne des § 8 Absatz 3 nach | spezifische Anforderungen im Sinne des § 8 Absatz 3 geregelt in | Konformitätsbewertungs- verfahren im Sinne des § 9 Absatz 4 (Anhänge nach Richtlinie 2004/22/EG oder Richtlinie 2009/23/EG) |
+| Nummer 1 | EU-Wasserzähler | Anhang MI-001 der Richtlinie 2004/22/EG | Anhang MI-001 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 2 Buchstabe a | EU-Gaszähler | Anhang MI-002 der Richtlinie 2004/22/EG | Teil I Anhang MI-002 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 2 Buchstabe b | EU-Gasmengenumwerter | Anhang MI-002 der Richtlinie 2004/22/EG | Teil II Anhang MI-002 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 3 | EU-Elektrizitätszähler | Anhang MI-003 der Richtlinie 2004/22/EG | Anhang MI-003 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 4 | EU-Wärmezähler | Anhang MI-004 der Richtlinie 2004/22/EG | Anhang MI-004 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 5 | EU-Flüssigkeitsmessanlagen | Anhang MI-005 der Richtlinie 2004/22/EG | Anhang MI-005 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 oder G der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe a | EU-Waagen – selbsttätig für Einzelwägungen | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel II Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe b | EU-Waagen – selbsttätige Kontrollwaagen | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel II Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe c | EU-Waagen – selbsttätige Gewichtsauszeichnung | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel II Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe d | EU-Waagen – selbsttätige Preisauszeichnung | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel II Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe e | EU-Waagen – selbsttätig zum Abwägen | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel III Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe f | EU-Waagen – selbsttätig zum Totalisieren | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel IV Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe g | EU-Waagen – selbsttätig zum kontinuierlichen Totalisieren | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel V Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 6 Buchstabe h | EU-Waagen – selbsttätige Gleiswaagen | Anhang MI-006 der Richtlinie 2004/22/EG | Kapitel I, Kapitel VI Anhang MI-006 der Richtlinie 2004/22/EG | Anhänge B und D oder B und F oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge B und E der Richtlinie 2004/22/EG für mechanische Geräte zusätzlich: Anhänge D1 oder F1 der Richtlinie 2004/22/EG |
+| Nummer 7 | EU-Taxameter | Anhang MI-007 der Richtlinie 2004/22/EG | Anhang MI-007 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 8 Buchstabe a | EU-Längenmaße | Kapitel I Anhang MI-008 der Richtlinie 2004/22/EG | Kapitel I Anhang MI-008 der Richtlinie 2004/22/EG | Anhänge F1 oder D1 oder B und D oder H oder G der Richtlinie 2004/22/EG |
+| Nummer 8 Buchstabe b | EU-Ausschankmaße | Kapitel II Anhang MI-008 der Richtlinie 2004/22/EG | Kapitel II Anhang MI-008 der Richtlinie 2004/22/EG | Anhänge A1 oder F1 oder D1 oder E1 oder B und D oder B und E oder H der Richtlinie 2004/22/EG |
+| Nummer 9 Buchstabe a | EU-Messgerät Länge | Anhang MI-009 der Richtlinie 2004/22/EG | Kapitel I, Kapitel II Anhang MI-009 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge F1 oder E1 oder D1 oder B und E oder H der Richtlinie 2004/22/EG |
+| Nummer 9 Buchstabe b | EU-Messgerät Fläche | Anhang MI-009 der Richtlinie 2004/22/EG | Kapitel I, Kapitel III Anhang MI-009 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge F1 oder E1 oder D1 oder B und E oder H der Richtlinie 2004/22/EG |
+| Nummer 9 Buchstabe c | EU-Messgerät mehrdimensional | Anhang MI-009 der Richtlinie 2004/22/EG | Kapitel I, Kapitel IV Anhang MI-009 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 oder G der Richtlinie 2004/22/EG für mechanische und elektromechanische Geräte zusätzlich: Anhänge F1 oder E1 oder D1 oder B und E oder H der Richtlinie 2004/22/EG |
+| Nummer 10 | EU-Abgasanalysatoren | Anhang MI-010 der Richtlinie 2004/22/EG | Anhang MI-010 der Richtlinie 2004/22/EG | Anhänge B und F oder B und D oder H1 der Richtlinie 2004/22/EG |
+| Nummer 11 | EU-Waagen – nichtselbsttätig | Artikel 2 Nummer 1 und 2 der Richtlinie 2009/23/EG | Anhang I der Richtlinie 2009/23/EG | Anhänge II 1. und II 3. und II 5. oder Anhänge II 1. und II 2. und II 5. oder Anhänge II 4. und II 5. der Richtlinie 2009/23/EG Nichtselbsttätige Waagen, in denen keine elektronische Einrichtung benutzt wird und deren Auswägeeinrichtung keine Feder zum Ausgleich der aufgebrachten Last benutzt, brauchen nicht der EG-Baumusterprüfung nach Anhang II 1. der Richtlinie 2009/23/EG unterzogen zu werden |
+
+### Anlage 4 — (zu § 9 Absatz 1 Satz 1) Konformitätsbewertungsverfahren
+
+(Fundstelle: BGBl. I 2014, 2045 - 2060)
+
+Teil A
+
+Allgemeine Vorschriften
+
+1. Technische Unterlagen
+
+Der Hersteller hat für ein Messgerät jeweils die nachfolgenden technischen Unterlagen zu erstellen, sofern diese in dem vom Hersteller nach Teil B jeweils gewählten Modul gefordert werden:
 
 1.1 eine allgemeine Beschreibung des Messgeräts,
 
@@ -1170,7 +1619,11 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 2.2 Jede Konformitätsbewertungsstelle unterrichtet die übrigen Konformitätsbewertungsstellen über die Baumusterprüfbescheinigungen, Konformitätsbescheinigungen für Qualitätssicherungssysteme oder Entwurfsprüfbescheinigungen oder etwaige Ergänzungen dazu, die sie im Rahmen der Module B, D, D1, E, E1, H und H1 verweigert, zurückgenommen, ausgesetzt oder auf andere Weise eingeschränkt hat, und teilt ihnen, wenn sie dazu aufgefordert wird, alle von ihr ausgestellten Bescheinigungen oder Ergänzungen dazu mit.
 
-3. Konformitätserklärung Der Hersteller fügt ein Exemplar der Konformitätserklärung jedem Messgerät bei, das in Verkehr gebracht wird. Werden mehrere Messgeräte an ein und denselben Verwender geliefert, reicht die Bereitstellung einer Konformitätserklärung für die Sendung aus, sofern es sich um Messgeräte des gleichen Modells handelt. Aus der Konformitätserklärung muss hervorgehen, für welches Gerät sie ausgestellt wurde. Der Hersteller hat die Konformitätserklärung zusammen mit den technischen Unterlagen nach dem Inverkehrbringen des Messgeräts zehn Jahre lang für die nationalen Behörden bereitzuhalten. Ein Exemplar der Konformitätserklärung ist den zuständigen Behörden auf Verlangen zur Verfügung zu stellen.
+3. Konformitätserklärung
+
+Der Hersteller fügt ein Exemplar der Konformitätserklärung jedem Messgerät bei, das in Verkehr gebracht wird. Werden mehrere Messgeräte an ein und denselben Verwender geliefert, reicht die Bereitstellung einer Konformitätserklärung für die Sendung aus, sofern es sich um Messgeräte des gleichen Modells handelt.
+
+Aus der Konformitätserklärung muss hervorgehen, für welches Gerät sie ausgestellt wurde. Der Hersteller hat die Konformitätserklärung zusammen mit den technischen Unterlagen nach dem Inverkehrbringen des Messgeräts zehn Jahre lang für die nationalen Behörden bereitzuhalten. Ein Exemplar der Konformitätserklärung ist den zuständigen Behörden auf Verlangen zur Verfügung zu stellen.
 
 4. Besondere Vorschriften für nichtselbsttätige Waagen
 
@@ -1178,7 +1631,9 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 4.1.1 die Beförderung der nichtselbsttätigen Waage zum Verwendungsort, ihre Zerlegung und die Inbetriebnahme am Verwendungsort erfordern keinen erneuten Zusammenbau oder sonstige technische Arbeiten, durch die die Anzeigegenauigkeit der nichtselbsttätigen Waage beeinträchtigt werden könnte, und
 
-4.1.2 die nichtselbsttätige Waage ist im Rahmen der Fertigung so ausgelegt und justiert, dass die am Ort der Inbetriebnahme vorliegende Fallbeschleunigung bereits berücksichtigt ist oder die Anzeigegenauigkeit der nichtselbsttätigen Waage nicht durch Änderungen der Fallbeschleunigung beeinflusst wird. In allen anderen Fällen hat die Konformitätsbewertung am Verwendungsort der nichtselbsttätigen Waage zu erfolgen.
+4.1.2 die nichtselbsttätige Waage ist im Rahmen der Fertigung so ausgelegt und justiert, dass die am Ort der Inbetriebnahme vorliegende Fallbeschleunigung bereits berücksichtigt ist oder die Anzeigegenauigkeit der nichtselbsttätigen Waage nicht durch Änderungen der Fallbeschleunigung beeinflusst wird.
+
+In allen anderen Fällen hat die Konformitätsbewertung am Verwendungsort der nichtselbsttätigen Waage zu erfolgen.
 
 4.2 Wird die Messgenauigkeit der nichtselbsttätigen Waage durch Änderungen der Fallbeschleunigung beeinflusst, darf die Konformitätsbewertung gemäß der in Teil B genannten Module D, D1, F, F1 oder G in zwei Stufen durchgeführt werden. Die zweite Stufe muss alle Untersuchungen und Prüfungen umfassen, bei denen das Ergebnis von der Fallbeschleunigung abhängt. Die erste Stufe muss alle übrigen Untersuchungen und Prüfungen umfassen. Die zweite Stufe ist am Verwendungsort der nichtselbsttätigen Waage durchzuführen.
 
@@ -1196,11 +1651,25 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 4.3 Konformitätserklärungen für nichtselbsttätige Waagen sind vom Hersteller für jedes Gerätemodell zu erstellen und zehn Jahre aufzubewahren. Sie müssen nicht jedem Messgerät beigefügt sein, das in Verkehr gebracht wird.
 
-1. Begriffsbestimmung Die interne Fertigungskontrolle ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2, 3 und 4 genannten Verpflichtungen zu erfüllen hat und auf seine alleinige Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Teil B
 
-2. Technische Unterlagen Der Hersteller hat die technischen Unterlagen nach Teil A Nummer 1 zu erstellen.
+Einzelheiten der Konformitätsbewertungsverfahren
 
-3. Herstellung von Messgeräten Der Hersteller hat die für den Fertigungsprozess und seine Überwachung sowie für die Übereinstimmung der Messgeräte mit den technischen Unterlagen und mit den für die Messgeräte geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung erforderlichen Maßnahmen zu treffen.
+Modul A
+
+Interne Fertigungskontrolle
+
+1. Begriffsbestimmung
+
+Die interne Fertigungskontrolle ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2, 3 und 4 genannten Verpflichtungen zu erfüllen hat und auf seine alleinige Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Technische Unterlagen
+
+Der Hersteller hat die technischen Unterlagen nach Teil A Nummer 1 zu erstellen.
+
+3. Herstellung von Messgeräten
+
+Der Hersteller hat die für den Fertigungsprozess und seine Überwachung sowie für die Übereinstimmung der Messgeräte mit den technischen Unterlagen und mit den für die Messgeräte geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung erforderlichen Maßnahmen zu treffen.
 
 4. Konformitätskennzeichnung und Konformitätserklärung
 
@@ -1208,11 +1677,21 @@ Messgeräte müssen die nachfolgend genannten Anforderungen zur Gewährleistung 
 
 4.2 Der Hersteller hat für ein Messgerätemodell eine Konformitätserklärung im Sinne des § 11 dieser Verordnung auszustellen.
 
-5. Bevollmächtigter Die in Nummer 4 genannten Verpflichtungen des Herstellers dürfen unter seiner Verantwortung von seinem Bevollmächtigten erfüllt werden, wenn dieser dazu ausdrücklich ermächtigt ist.
+5. Bevollmächtigter
+
+Die in Nummer 4 genannten Verpflichtungen des Herstellers dürfen unter seiner Verantwortung von seinem Bevollmächtigten erfüllt werden, wenn dieser dazu ausdrücklich ermächtigt ist.
+
+Modul A1
+
+Interne Fertigungskontrolle mit überwachten Produktprüfungen
 
 Bei der internen Fertigungskontrolle samt überwachten Produktprüfungen sind über das Modul A hinaus an jedem einzelnen hergestellten Messgerät vom Hersteller oder in seinem Auftrag eine oder mehrere Prüfungen eines oder mehrerer bestimmter Aspekte des Messgeräts vorzunehmen, um die Übereinstimmung mit den entsprechenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung zu überprüfen. Es ist dem Hersteller freigestellt, ob er die Prüfungen durch eine akkreditierte interne Stelle durchführen lässt oder ob er sie einer von ihm gewählten Konformitätsbewertungsstelle nach § 13 oder § 14 des Mess- und Eichgesetzes überträgt.
 
 Führt eine Konformitätsbewertungsstelle im Sinne der §§ 13 und 14 des Mess- und Eichgesetzes die Prüfungen durch, bringt der Hersteller unter ihrer Verantwortung während des Fertigungsprozesses ihre Kennnummer an.
+
+Modul A2
+
+Interne Fertigungskontrolle mit überwachten Produktprüfungen in unregelmäßigen Abständen
 
 Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgenden überwachten Produktprüfungen sind über die Vorgaben des Moduls A hinaus folgende Bestimmungen anzuwenden:
 
@@ -1222,9 +1701,17 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 3. Führt eine Konformitätsbewertungsstelle im Sinne der §§ 13 und 14 des Mess- und Eichgesetzes die Prüfungen durch, bringt der Hersteller nach erfolgreichem Stichprobenverfahren unter ihrer Verantwortung während des Fertigungsprozesses ihre Kennnummer an.
 
-1. Begriffsbestimmung Die Baumusterprüfung ist der Teil eines Konformitätsbewertungsverfahrens, bei dem eine Konformitätsbewertungsstelle im Sinne des § 13 oder des § 14 des Mess- und Eichgesetzes den technischen Entwurf eines Messgeräts zu untersuchen und zu prüfen hat und bescheinigt, dass er die für das Messgerät geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung erfüllt.
+Modul B
 
-2. Arten der Baumusterprüfung Eine Baumusterprüfung darf auf jede der folgenden drei Arten durchgeführt werden:
+Baumusterprüfung
+
+1. Begriffsbestimmung
+
+Die Baumusterprüfung ist der Teil eines Konformitätsbewertungsverfahrens, bei dem eine Konformitätsbewertungsstelle im Sinne des § 13 oder des § 14 des Mess- und Eichgesetzes den technischen Entwurf eines Messgeräts zu untersuchen und zu prüfen hat und bescheinigt, dass er die für das Messgerät geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung erfüllt.
+
+2. Arten der Baumusterprüfung
+
+Eine Baumusterprüfung darf auf jede der folgenden drei Arten durchgeführt werden:
 
 2.1 Prüfung eines für die geplante Produktion repräsentativen Musters des vollständigen Messgeräts (Baumuster),
 
@@ -1250,9 +1737,13 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 3.2.5 einen zusätzlichen Nachweis für eine angemessene Lösung durch den technischen Entwurf; in diesem zusätzlichen Nachweis müssen alle Unterlagen vermerkt sein, nach denen insbesondere dann vorgegangen wurde, wenn die einschlägigen harmonisierten Normen, normativen Dokumente oder vom Ausschuss nach § 46 des Mess- und Eichgesetzes ermittelten Regeln, technische Spezifikationen oder Feststellungen nicht in vollem Umfang angewandt worden sind; der zusätzliche Nachweis umfasst erforderlichenfalls die Ergebnisse von Prüfungen, die von einem geeigneten Labor des Herstellers oder von einem anderen Prüflabor in seinem Auftrag und unter seiner Verantwortung durchgeführt wurden.
 
-4. Aufgaben der Konformitätsbewertungsstelle Die Konformitätsbewertungsstelle hat folgende Aufgaben:
+4. Aufgaben der Konformitätsbewertungsstelle
 
-4.1 Bezogen auf das Messgerät: Prüfung der technischen Unterlagen und zusätzlichen Nachweise, um zu bewerten, ob der technische Entwurf des Messgeräts angemessen ist.
+Die Konformitätsbewertungsstelle hat folgende Aufgaben:
+
+4.1 Bezogen auf das Messgerät:
+
+Prüfung der technischen Unterlagen und zusätzlichen Nachweise, um zu bewerten, ob der technische Entwurf des Messgeräts angemessen ist.
 
 4.2 Bezogen auf das Muster:
 
@@ -1264,9 +1755,13 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 4.2.4 Vereinbarung mit dem Hersteller, wo die Untersuchungen und Prüfungen durchgeführt werden.
 
-4.3 Bezogen auf die Teile des Messgeräts, die nicht Bestandteil des Musters sind: Prüfung der technischen Unterlagen und zusätzlichen Nachweise, um zu bewerten, ob der technische Entwurf dieser Teile des Messgeräts angemessen ist.
+4.3 Bezogen auf die Teile des Messgeräts, die nicht Bestandteil des Musters sind:
 
-5. Prüfungsbericht der Konformitätsbewertungsstelle Die Konformitätsbewertungsstelle hat einen Prüfungsbericht über die gemäß Nummer 4 durchgeführten Maßnahmen und die dabei erzielten Ergebnisse zu erstellen. Unbeschadet ihrer Verpflichtungen gegenüber der anerkennenden Behörde aus § 20 des Mess-und Eichgesetzes veröffentlicht die Konformitätsbewertungsstelle den Inhalt dieses Berichts oder Teile davon nur mit Zustimmung des Herstellers.
+Prüfung der technischen Unterlagen und zusätzlichen Nachweise, um zu bewerten, ob der technische Entwurf dieser Teile des Messgeräts angemessen ist.
+
+5. Prüfungsbericht der Konformitätsbewertungsstelle
+
+Die Konformitätsbewertungsstelle hat einen Prüfungsbericht über die gemäß Nummer 4 durchgeführten Maßnahmen und die dabei erzielten Ergebnisse zu erstellen. Unbeschadet ihrer Verpflichtungen gegenüber der anerkennenden Behörde aus § 20 des Mess-und Eichgesetzes veröffentlicht die Konformitätsbewertungsstelle den Inhalt dieses Berichts oder Teile davon nur mit Zustimmung des Herstellers.
 
 6. Baumusterprüfbescheinigung
 
@@ -1294,15 +1789,29 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 7.2 Der Hersteller hat die Konformitätsbewertungsstelle, der die technischen Unterlagen zur Baumusterprüfbescheinigung vorliegen, über alle Änderungen an dem anerkannten Baumuster zu unterrichten, die dessen Übereinstimmung mit den wesentlichen Anforderungen oder den Bedingungen für die Gültigkeit der Bescheinigung beeinträchtigen können. Derartige Änderungen erfordern eine Zusatzbewertung in Form einer Ergänzung der ursprünglichen Baumusterprüfbescheinigung.
 
-8. Übersendung der Baumusterprüfbescheinigung an Dritte Die Konformitätsbewertungsstelle kann auf Verlangen der Europäischen Kommission, der Mitgliedstaaten und der anderen Konformitätsbewertungsstellen eine Abschrift der Baumusterprüfbescheinigungen und ihrer Ergänzungen übersenden, sofern es sich um Messgeräte im Sinne des § 8 Absatz 1 handelt. Wenn die Europäische Kommission und die Mitgliedstaaten dies verlangen, können sie eine Abschrift der technischen Unterlagen und der Ergebnisse der durch die Konformitätsbewertungsstelle vorgenommenen Prüfungen von Messgeräten im Sinne des § 8 Absatz 1 erhalten. Die Konformitätsbewertungsstelle bewahrt ein Exemplar der Baumusterprüfbescheinigung, ihrer Anhänge und Ergänzungen sowie des technischen Dossiers einschließlich der vom Hersteller eingereichten Unterlagen so lange auf, bis die Gültigkeitsdauer der Bescheinigung endet.
+8. Übersendung der Baumusterprüfbescheinigung an Dritte
 
-9. Aufbewahrungspflichten für Baumusterprüfbescheinigungen Der Hersteller hat ein Exemplar der Baumusterprüfbescheinigung, ihrer Anhänge und Ergänzungen zusammen mit den technischen Unterlagen nach dem Inverkehrbringen des Messgeräts zehn Jahre lang für die nationalen Behörden bereitzuhalten.
+Die Konformitätsbewertungsstelle kann auf Verlangen der Europäischen Kommission, der Mitgliedstaaten und der anderen Konformitätsbewertungsstellen eine Abschrift der Baumusterprüfbescheinigungen und ihrer Ergänzungen übersenden, sofern es sich um Messgeräte im Sinne des § 8 Absatz 1 handelt. Wenn die Europäische Kommission und die Mitgliedstaaten dies verlangen, können sie eine Abschrift der technischen Unterlagen und der Ergebnisse der durch die Konformitätsbewertungsstelle vorgenommenen Prüfungen von Messgeräten im Sinne des § 8 Absatz 1 erhalten. Die Konformitätsbewertungsstelle bewahrt ein Exemplar der Baumusterprüfbescheinigung, ihrer Anhänge und Ergänzungen sowie des technischen Dossiers einschließlich der vom Hersteller eingereichten Unterlagen so lange auf, bis die Gültigkeitsdauer der Bescheinigung endet.
 
-10. Bevollmächtigter Der Bevollmächtigte des Herstellers darf bei entsprechender Beauftragung den in Nummer 3 genannten Antrag einreichen und die in den Nummern 7.2 und 9 genannten Verpflichtungen erfüllen.
+9. Aufbewahrungspflichten für Baumusterprüfbescheinigungen
 
-1. Begriffsbestimmung Die Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2 und 3 genannten Verpflichtungen zu erfüllen und zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Der Hersteller hat ein Exemplar der Baumusterprüfbescheinigung, ihrer Anhänge und Ergänzungen zusammen mit den technischen Unterlagen nach dem Inverkehrbringen des Messgeräts zehn Jahre lang für die nationalen Behörden bereitzuhalten.
 
-2. Herstellung Der Hersteller hat alle erforderlichen Maßnahmen zu treffen, damit der Fertigungsprozess und seine Überwachung die Übereinstimmung der hergestellten Messgeräte mit der in der Baumusterprüfbescheinigung beschriebenen anerkannten Bauart und mit den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
+10. Bevollmächtigter
+
+Der Bevollmächtigte des Herstellers darf bei entsprechender Beauftragung den in Nummer 3 genannten Antrag einreichen und die in den Nummern 7.2 und 9 genannten Verpflichtungen erfüllen.
+
+Modul C
+
+Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle
+
+1. Begriffsbestimmung
+
+Die Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2 und 3 genannten Verpflichtungen zu erfüllen und zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller hat alle erforderlichen Maßnahmen zu treffen, damit der Fertigungsprozess und seine Überwachung die Übereinstimmung der hergestellten Messgeräte mit der in der Baumusterprüfbescheinigung beschriebenen anerkannten Bauart und mit den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
 
 3. Konformitätskennzeichnung und Konformitätserklärung
 
@@ -1310,9 +1819,17 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 3.2 Der Hersteller hat für ein Messgerätemodell eine Konformitätserklärung im Sinne des § 11 dieser Verordnung auszustellen.
 
-4. Bevollmächtigter Die in Nummer 3 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+4. Bevollmächtigter
 
-1. Begriffsbestimmung Die Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller über die Vorschriften des Moduls C hinaus die in Nummer 2 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Die in Nummer 3 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+
+Modul C1
+
+Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen
+
+1. Begriffsbestimmung
+
+Die Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller über die Vorschriften des Moduls C hinaus die in Nummer 2 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
 
 2. Produktprüfungen
 
@@ -1320,7 +1837,13 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 2.2 Führt eine Konformitätsbewertungsstelle die Prüfungen durch, hat der Hersteller unter ihrer Verantwortung während des Fertigungsprozesses ihre Kennnummer anzubringen.
 
-1. Begriffsbestimmung Die Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmäßigen Abständen ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller über die Vorschriften des Moduls C hinaus die in Nummer 2 festgelegten Pflichten zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Modul C2
+
+Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmäßigen Abständen
+
+1. Begriffsbestimmung
+
+Die Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmäßigen Abständen ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller über die Vorschriften des Moduls C hinaus die in Nummer 2 festgelegten Pflichten zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
 
 2. Produktprüfungen
 
@@ -1330,9 +1853,17 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 2.3 Führt eine Konformitätsbewertungsstelle die Prüfungen durch, bringt der Hersteller unter ihrer Verantwortung während des Fertigungsprozesses ihre Kennnummer an.
 
-1. Begriffsbestimmung Die Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf den Produktionsprozess ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Modul D
 
-2. Herstellung Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
+Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf den Produktionsprozess
+
+1. Begriffsbestimmung
+
+Die Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf den Produktionsprozess ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
 
 3. Qualitätssicherungssystem
 
@@ -1392,7 +1923,9 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 5.2 Der Hersteller hat für jedes Messgerätemodell eine Konformitätserklärung im Sinne des § 11 auszustellen.
 
-6. Aufbewahrung von Unterlagen Der Hersteller hat für einen Zeitraum von mindestens zehn Jahren ab dem Inverkehrbringen des Messgeräts die folgenden Unterlagen aufzubewahren:
+6. Aufbewahrung von Unterlagen
+
+Der Hersteller hat für einen Zeitraum von mindestens zehn Jahren ab dem Inverkehrbringen des Messgeräts die folgenden Unterlagen aufzubewahren:
 
 6.1 die Unterlagen gemäß Nummer 3.1,
 
@@ -1400,11 +1933,21 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 6.3 die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäß den Nummern 3.8, 4.3 und 4.4.
 
-7. Bevollmächtigter Die in den Nummern 3.1, 3.8, 5 und 6 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+7. Bevollmächtigter
 
-1. Begriffsbestimmung Die Qualitätssicherung bezogen auf den Produktionsprozess ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Die in den Nummern 3.1, 3.8, 5 und 6 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
 
-2. Herstellung Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
+Modul D1
+
+Qualitätssicherung bezogen auf den Produktionsprozess
+
+1. Begriffsbestimmung
+
+Die Qualitätssicherung bezogen auf den Produktionsprozess ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
 
 3. Qualitätssicherungssystem
 
@@ -1418,7 +1961,9 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 3.5 Die Bestimmungen von Modul D Nummer 3.7 und 3.8 sind entsprechend anwendbar mit der Maßgabe, dass die Konformitätsbewertungsstelle das Einhalten der in der hiesigen Nummer 3.2 genannten Anforderungen zu prüfen hat.
 
-4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle Die Bestimmungen von Modul D Nummer 4 sind entsprechend anzuwenden. Darüber hinaus hat der Hersteller der Konformitätsbewertungsstelle auch die Unterlagen nach der hiesigen Nummer 3.1 zur Verfügung zu stellen.
+4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle
+
+Die Bestimmungen von Modul D Nummer 4 sind entsprechend anzuwenden. Darüber hinaus hat der Hersteller der Konformitätsbewertungsstelle auch die Unterlagen nach der hiesigen Nummer 3.1 zur Verfügung zu stellen.
 
 5. Konformitätskennzeichnung und Konformitätserklärung
 
@@ -1426,7 +1971,9 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 5.2 Der Hersteller hat für jedes Messgerätemodell eine Konformitätserklärung im Sinne des § 11 dieser Verordnung auszustellen.
 
-6. Aufbewahrung von Unterlagen Der Hersteller hat für einen Zeitraum von mindestens zehn Jahren ab dem Inverkehrbringen des Messgeräts die folgenden Unterlagen aufzubewahren:
+6. Aufbewahrung von Unterlagen
+
+Der Hersteller hat für einen Zeitraum von mindestens zehn Jahren ab dem Inverkehrbringen des Messgeräts die folgenden Unterlagen aufzubewahren:
 
 6.1 die Unterlagen gemäß Nummer 3.1,
 
@@ -1434,25 +1981,53 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 6.3 die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäß den Nummern 3.5 und 4.
 
-7. Bevollmächtigter Die in den Nummern 3.1, 3.5, 5 und 6 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, soweit dieser dazu ausdrücklich ermächtigt ist.
+7. Bevollmächtigter
 
-1. Begriffsbestimmung Die Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf das Produkt ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Die in den Nummern 3.1, 3.5, 5 und 6 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, soweit dieser dazu ausdrücklich ermächtigt ist.
 
-2. Herstellung Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
+Modul E
 
-3. Qualitätssicherungssystem Die Bestimmungen von Modul D Nummer 3 sind mit der Maßgabe anzuwenden, dass die Pflicht gemäß Modul D Nummer 3.3.2 entfällt und die Pflicht aus Modul D Nummer 3.3.3 sich nur auf Untersuchungen und Prüfungen nach der Herstellung bezieht.
+Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf das Produkt
 
-4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle Es sind die Bestimmungen von Modul D Nummer 4 entsprechend anzuwenden.
+1. Begriffsbestimmung
 
-5. Konformitätskennzeichnung und Konformitätserklärung Es sind die Bestimmungen von Modul D Nummer 5 entsprechend anzuwenden.
+Die Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung bezogen auf das Produkt ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
 
-6. Aufbewahrung von Unterlagen Es sind die Bestimmungen von Modul D Nummer 6 entsprechend anzuwenden.
+2. Herstellung
 
-7. Bevollmächtigter Die in den Nummern 5 und 6 sowie in dem Modul D Nummer 3.1 und 3.8 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
 
-1. Begriffsbestimmung Die Qualitätssicherung von Endabnahme und Prüfung der Produkte ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+3. Qualitätssicherungssystem
 
-2. Herstellung Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
+Die Bestimmungen von Modul D Nummer 3 sind mit der Maßgabe anzuwenden, dass die Pflicht gemäß Modul D Nummer 3.3.2 entfällt und die Pflicht aus Modul D Nummer 3.3.3 sich nur auf Untersuchungen und Prüfungen nach der Herstellung bezieht.
+
+4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle
+
+Es sind die Bestimmungen von Modul D Nummer 4 entsprechend anzuwenden.
+
+5. Konformitätskennzeichnung und Konformitätserklärung
+
+Es sind die Bestimmungen von Modul D Nummer 5 entsprechend anzuwenden.
+
+6. Aufbewahrung von Unterlagen
+
+Es sind die Bestimmungen von Modul D Nummer 6 entsprechend anzuwenden.
+
+7. Bevollmächtigter
+
+Die in den Nummern 5 und 6 sowie in dem Modul D Nummer 3.1 und 3.8 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+
+Modul E1
+
+Qualitätssicherung von Endabnahme und Prüfung der Produkte
+
+1. Begriffsbestimmung
+
+Die Qualitätssicherung von Endabnahme und Prüfung der Produkte ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2 und 5 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für die Endabnahme und Prüfung der betreffenden Messgeräte gemäß Nummer 3 zu unterhalten.
 
 3. Qualitätssicherungssystem
 
@@ -1476,17 +2051,33 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 3.6 Die Bestimmungen von Modul D Nummer 3.7 und 3.8 sind entsprechend anwendbar mit der Maßgabe, dass die Konformitätsbewertungsstelle das Einhalten der in der hiesigen Nummer 3.2 genannten Anforderungen zu prüfen hat.
 
-4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle Die Bestimmungen von Modul D Nummer 4 sind entsprechend anzuwenden. Darüber hinaus hat der Hersteller der Konformitätsbewertungsstelle auch die Unterlagen nach der hiesigen Nummer 3.1 zur Verfügung zu stellen.
+4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle
 
-5. Konformitätskennzeichnung und Konformitätserklärung Es sind die Bestimmungen von Modul D Nummer 5 entsprechend anzuwenden.
+Die Bestimmungen von Modul D Nummer 4 sind entsprechend anzuwenden. Darüber hinaus hat der Hersteller der Konformitätsbewertungsstelle auch die Unterlagen nach der hiesigen Nummer 3.1 zur Verfügung zu stellen.
 
-6. Aufbewahrung von Unterlagen Es sind die Bestimmungen von Modul D Nummer 6 entsprechend anzuwenden.
+5. Konformitätskennzeichnung und Konformitätserklärung
 
-7. Bevollmächtigter Die in den Nummern 5 und 6 sowie in dem Modul D Nummer 3.1 und 3.8 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+Es sind die Bestimmungen von Modul D Nummer 5 entsprechend anzuwenden.
 
-1. Begriffsbestimmung Die Konformität mit der Bauart auf der Grundlage einer Prüfung der Produkte ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2, 5.1 und 6 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die den Bestimmungen von Nummer 3 unterworfenen betroffenen Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+6. Aufbewahrung von Unterlagen
 
-2. Herstellung Der Hersteller hat alle erforderlichen Maßnahmen zu treffen, damit der Fertigungsprozess und seine Überwachung die Übereinstimmung der hergestellten Messgeräte mit der in der Baumusterprüfbescheinigung beschriebenen anerkannten Bauart und mit den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
+Es sind die Bestimmungen von Modul D Nummer 6 entsprechend anzuwenden.
+
+7. Bevollmächtigter
+
+Die in den Nummern 5 und 6 sowie in dem Modul D Nummer 3.1 und 3.8 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
+
+Modul F
+
+Konformität mit der Bauart auf der Grundlage einer Produktprüfung
+
+1. Begriffsbestimmung
+
+Die Konformität mit der Bauart auf der Grundlage einer Prüfung der Produkte ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2, 5.1 und 6 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die den Bestimmungen von Nummer 3 unterworfenen betroffenen Messgeräte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller hat alle erforderlichen Maßnahmen zu treffen, damit der Fertigungsprozess und seine Überwachung die Übereinstimmung der hergestellten Messgeräte mit der in der Baumusterprüfbescheinigung beschriebenen anerkannten Bauart und mit den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
 
 3. Überprüfung
 
@@ -1530,13 +2121,25 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 6.2 Stimmt die Konformitätsbewertungsstelle zu, darf der Hersteller unter der Verantwortung dieser Stelle deren Kennnummer bereits während des Fertigungsprozesses auf den Messgeräten anbringen.
 
-7. Bevollmächtigter Die Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, soweit dieser ausdrücklich dazu beauftragt ist. Ein Bevollmächtigter darf nicht die in den Nummern 2 und 5.1 festgelegten Verpflichtungen des Herstellers erfüllen.
+7. Bevollmächtigter
 
-1. Begriffsbestimmung Die Konformität auf der Grundlage einer Prüfung der Produkte ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2, 3, 6.1 und 7 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die den Bestimmungen von Nummer 4 unterworfenen betroffenen Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Die Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, soweit dieser ausdrücklich dazu beauftragt ist. Ein Bevollmächtigter darf nicht die in den Nummern 2 und 5.1 festgelegten Verpflichtungen des Herstellers erfüllen.
 
-2. Technische Unterlagen Der Hersteller hat die technischen Unterlagen nach Teil A Nummer 1 zu erstellen.
+Modul F1
 
-3. Herstellung Der Hersteller hat alle erforderlichen Maßnahmen zu ergreifen, damit der Fertigungsprozess und seine Überwachung die Konformität der hergestellten Messgeräte mit den geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
+Konformität auf der Grundlage einer Prüfung der Produkte
+
+1. Begriffsbestimmung
+
+Die Konformität auf der Grundlage einer Prüfung der Produkte ist der Teil eines Konformitätsbewertungsverfahrens, bei dem der Hersteller die in den Nummern 2, 3, 6.1 und 7 festgelegten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die den Bestimmungen von Nummer 4 unterworfenen betroffenen Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Technische Unterlagen
+
+Der Hersteller hat die technischen Unterlagen nach Teil A Nummer 1 zu erstellen.
+
+3. Herstellung
+
+Der Hersteller hat alle erforderlichen Maßnahmen zu ergreifen, damit der Fertigungsprozess und seine Überwachung die Konformität der hergestellten Messgeräte mit den geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
 
 4. Überprüfung
 
@@ -1544,9 +2147,13 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 4.2 Die Untersuchungen und Prüfungen zur Kontrolle der Konformität mit diesen Anforderungen sind nach Wahl des Herstellers entweder mittels Prüfung und Erprobung jedes einzelnen Messgeräts gemäß Nummer 5 oder mittels einer statistischen Prüfung und Erprobung der Messgeräte gemäß Nummer 6 durchzuführen.
 
-5. Überprüfung der Konformität durch Prüfung und Erprobung jedes einzelnen Messgeräts Die Bestimmungen von Modul F Nummer 4 sind entsprechend anzuwenden mit der Maßgabe, dass die Konformität der Geräte mit den geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung zu überprüfen ist.
+5. Überprüfung der Konformität durch Prüfung und Erprobung jedes einzelnen Messgeräts
 
-6. Überprüfung der Konformität mit statistischen Mitteln Die nachfolgenden Vorschriften zur Überprüfung der Konformität mit statistischen Mitteln sind nicht auf nichtselbsttätige Waagen anzuwenden.
+Die Bestimmungen von Modul F Nummer 4 sind entsprechend anzuwenden mit der Maßgabe, dass die Konformität der Geräte mit den geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung zu überprüfen ist.
+
+6. Überprüfung der Konformität mit statistischen Mitteln
+
+Die nachfolgenden Vorschriften zur Überprüfung der Konformität mit statistischen Mitteln sind nicht auf nichtselbsttätige Waagen anzuwenden.
 
 6.1 Der Hersteller hat alle erforderlichen Maßnahmen zu treffen, damit der Fertigungsprozess die Einheitlichkeit aller produzierten Lose gewährleistet. Der Hersteller hat seine Messgeräte in einheitlichen Losen zur Überprüfung vorzulegen.
 
@@ -1558,13 +2165,25 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 7.2 Die Bestimmungen von Modul F Nummer 6.2. sind entsprechend anzuwenden.
 
-8. Bevollmächtigter Die Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind. Die in den Nummern 2, 3 und 6.1 festgelegten Verpflichtungen darf ein Bevollmächtigter nicht erfüllen.
+8. Bevollmächtigter
 
-1. Begriffsbestimmung Die Konformität auf der Grundlage einer Einzelprüfung ist das Konformitätsbewertungsverfahren, mit dem der Hersteller die in den Nummern 2, 3 und 5 genannten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass das den Bestimmungen gemäß Nummer 4 unterzogene Messgerät den hierfür geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügt.
+Die Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind. Die in den Nummern 2, 3 und 6.1 festgelegten Verpflichtungen darf ein Bevollmächtigter nicht erfüllen.
 
-2. Technische Unterlagen Der Hersteller hat die technischen Unterlagen gemäß Teil A Nummer 1 zu erstellen und sie der nach Nummer 4 ausgewählten Konformitätsbewertungsstelle zur Verfügung zu stellen.
+Modul G
 
-3. Herstellung Der Hersteller hat alle erforderlichen Maßnahmen zu ergreifen, damit der Fertigungsprozess und seine Überwachung die Konformität der hergestellten Messgeräte mit den geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
+Konformität auf der Grundlage einer Einzelprüfung
+
+1. Begriffsbestimmung
+
+Die Konformität auf der Grundlage einer Einzelprüfung ist das Konformitätsbewertungsverfahren, mit dem der Hersteller die in den Nummern 2, 3 und 5 genannten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass das den Bestimmungen gemäß Nummer 4 unterzogene Messgerät den hierfür geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügt.
+
+2. Technische Unterlagen
+
+Der Hersteller hat die technischen Unterlagen gemäß Teil A Nummer 1 zu erstellen und sie der nach Nummer 4 ausgewählten Konformitätsbewertungsstelle zur Verfügung zu stellen.
+
+3. Herstellung
+
+Der Hersteller hat alle erforderlichen Maßnahmen zu ergreifen, damit der Fertigungsprozess und seine Überwachung die Konformität der hergestellten Messgeräte mit den geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung gewährleisten.
 
 4. Überprüfung
 
@@ -1580,11 +2199,21 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 5.2 Der Hersteller stellt für jedes Messgerätemodell eine Konformitätserklärung im Sinne des § 11 dieser Verordnung aus.
 
-6. Bevollmächtigter Die in den Nummern 2 und 5 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls dieses in der Beauftragung ausdrücklich festgelegt ist.
+6. Bevollmächtigter
 
-1. Begriffsbestimmung Die Konformität auf der Grundlage einer umfassenden Qualitätssicherung ist das Konformitätsbewertungsverfahren, mit dem der Hersteller die in den Nummern 2 und 5 genannten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+Die in den Nummern 2 und 5 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten in seinem Auftrag und unter seiner Verantwortung erfüllt werden, falls dieses in der Beauftragung ausdrücklich festgelegt ist.
 
-2. Herstellung Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für Entwicklung, Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte nach Nummer 3 zu unterhalten.
+Modul H
+
+Konformität auf der Grundlage einer umfassenden Qualitätssicherung
+
+1. Begriffsbestimmung
+
+Die Konformität auf der Grundlage einer umfassenden Qualitätssicherung ist das Konformitätsbewertungsverfahren, mit dem der Hersteller die in den Nummern 2 und 5 genannten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller hat ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für Entwicklung, Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte nach Nummer 3 zu unterhalten.
 
 3. Qualitätssicherungssystem
 
@@ -1618,17 +2247,33 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 3.4 Die Bestimmungen von Modul D Nummer 3.4. bis 3.8. sind entsprechend mit der Maßgabe anzuwenden, dass nur die Anforderungen der hiesigen Nummern 3.2 und 3.3 erfüllt sein müssen.
 
-4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle Die Bestimmungen von Modul D Nummer 4 sind entsprechend anzuwenden. Zusätzlich sind der Konformitätsbewertungsstelle die im Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen qualitätsbezogenen Aufzeichnungen, wie beispielsweise Ergebnisse von Analysen, Berechnungen oder Tests, zur Verfügung zu stellen.
+4. Überwachung unter der Verantwortung der Konformitätsbewertungsstelle
 
-5. Konformitätskennzeichnung und Konformitätserklärung Die Bestimmungen von Modul D Nummer 5 sind entsprechend anzuwenden.
+Die Bestimmungen von Modul D Nummer 4 sind entsprechend anzuwenden. Zusätzlich sind der Konformitätsbewertungsstelle die im Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen qualitätsbezogenen Aufzeichnungen, wie beispielsweise Ergebnisse von Analysen, Berechnungen oder Tests, zur Verfügung zu stellen.
 
-6. Aufbewahrung von Unterlagen Die Bestimmungen von Modul D Nummer 6 sind entsprechend mit der Maßgabe anzuwenden, dass anstelle der Unterlagen nach der dortigen Nummer 3.1 die technischen Unterlagen und die Unterlagen über das Qualitätssicherungssystem nach der hiesigen Nummer 3.1 aufzubewahren sind.
+5. Konformitätskennzeichnung und Konformitätserklärung
 
-7. Bevollmächtigter Die in den Nummern 3.1, 5 und 6 sowie in dem Modul D Nummer 3.8 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten unter seiner Verantwortung erfüllt werden, falls dieses in der Beauftragung ausdrücklich festgelegt ist.
+Die Bestimmungen von Modul D Nummer 5 sind entsprechend anzuwenden.
 
-1. Begriffsbestimmung Die Konformität auf der Grundlage einer umfassenden Qualitätssicherung mit Entwurfsprüfung ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2 und 6 genannten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+6. Aufbewahrung von Unterlagen
 
-2. Herstellung Der Hersteller betreibt ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für Entwicklung, Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte nach Nummer 3. Die Eignung des technischen Entwurfs der Messgeräte muss gemäß Nummer 4 geprüft worden sein.
+Die Bestimmungen von Modul D Nummer 6 sind entsprechend mit der Maßgabe anzuwenden, dass anstelle der Unterlagen nach der dortigen Nummer 3.1 die technischen Unterlagen und die Unterlagen über das Qualitätssicherungssystem nach der hiesigen Nummer 3.1 aufzubewahren sind.
+
+7. Bevollmächtigter
+
+Die in den Nummern 3.1, 5 und 6 sowie in dem Modul D Nummer 3.8 genannten Verpflichtungen des Herstellers dürfen von seinem Bevollmächtigten unter seiner Verantwortung erfüllt werden, falls dieses in der Beauftragung ausdrücklich festgelegt ist.
+
+Modul H1
+
+Konformität auf der Grundlage einer umfassenden Qualitätssicherung mit Entwurfsprüfung
+
+1. Begriffsbestimmung
+
+Die Konformität auf der Grundlage einer umfassenden Qualitätssicherung mit Entwurfsprüfung ist das Konformitätsbewertungsverfahren, bei dem der Hersteller die in den Nummern 2 und 6 genannten Verpflichtungen zu erfüllen und auf eigene Verantwortung zu erklären hat, dass die betreffenden Messgeräte den für sie geltenden Anforderungen des Mess- und Eichgesetzes und dieser Verordnung genügen.
+
+2. Herstellung
+
+Der Hersteller betreibt ein von einer Konformitätsbewertungsstelle anerkanntes Qualitätssicherungssystem für Entwicklung, Herstellung, Endabnahme und Prüfung der betreffenden Messgeräte nach Nummer 3. Die Eignung des technischen Entwurfs der Messgeräte muss gemäß Nummer 4 geprüft worden sein.
 
 3. Qualitätssicherungssystem
 
@@ -1684,7 +2329,9 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 6.2 Der Hersteller hat für jedes Messgerätemodell eine Konformitätserklärung im Sinne des § 11 dieser Verordnung auszustellen.
 
-7. Aufbewahrung von Unterlagen Der Hersteller hat die Unterlagen für einen Zeitraum von mindestens zehn Jahren ab dem Inverkehrbringen des Messgeräts aufzubewahren. Darunter fallen:
+7. Aufbewahrung von Unterlagen
+
+Der Hersteller hat die Unterlagen für einen Zeitraum von mindestens zehn Jahren ab dem Inverkehrbringen des Messgeräts aufzubewahren. Darunter fallen:
 
 7.1 die Unterlagen über das Qualitätssicherungssystem gemäß Nummer 3.1,
 
@@ -1692,9 +2339,13 @@ Bei der internen Fertigungskontrolle mit in unregelmäßigen Abständen erfolgen
 
 7.3 die Entscheidungen und Berichte der Konformitätsbewertungsstelle nach diesem Modul.
 
-8. Bevollmächtigter Der in den Nummern 4.1 und 4.2 genannte Antrag darf vom Bevollmächtigten eingereicht und die in den Nummern 3.1, 6 und 7 genannten Verpflichtungen sowie die Verpflichtung zur Unterrichtung der Konformitätsbewertungsstelle über Änderungen dürfen vom Bevollmächtigten unter der Verantwortung des Herstellers erfüllt werden, falls dies in der Beauftragung ausdrücklich festgelegt ist.
+8. Bevollmächtigter
 
-### Anlage 5 — (zu § 11 Absatz 2)
+Der in den Nummern 4.1 und 4.2 genannte Antrag darf vom Bevollmächtigten eingereicht und die in den Nummern 3.1, 6 und 7 genannten Verpflichtungen sowie die Verpflichtung zur Unterrichtung der Konformitätsbewertungsstelle über Änderungen dürfen vom Bevollmächtigten unter der Verantwortung des Herstellers erfüllt werden, falls dies in der Beauftragung ausdrücklich festgelegt ist.
+
+### Anlage 5 — (zu § 11 Absatz 2) Konformitätserklärung für Messgeräte, die nicht europäischen Vorschriften unterliegen
+
+(Fundstelle: BGBl. I 2014, 2061; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Nr.: ……. (eindeutige Kennnummer des Messgeräts)
 
@@ -1722,9 +2373,124 @@ Unterzeichnet für und im Namen von ……………….
 
 ### Anlage 6 — (weggefallen)
 
-### Anlage 7 — (zu § 34 Absatz 1 Nummer 1)
+### Anlage 7 — (zu § 34 Absatz 1 Nummer 1) Besondere Eichfristen für einzelne Messgeräte
 
-### Anlage 8 — (zu § 38, § 50 Absatz 2 und 3, § 54 Absatz 3 Satz 2, § 55 Absatz 2 Satz 2)
+(Fundstelle: BGBl. I 2014, 2064 - 2068; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Tabelle 1
+
+| Ordnungs- nummer | Messgeräteart | Eichfrist in Jahren, sofern nicht anders angegeben |
+| --- | --- | --- |
+| 1. | Messgeräte zur Bestimmung der Länge oder Kombinationen von Längen zur Längen- oder Flächenbestimmung |  |
+| 1.1 | verkörperte Längenmaße, mechanische Messkluppen und mechanische Messschieber | nicht befristet |
+| 1.2 | Längenmessgeräte im Einzelhandel, die die Länge von länglichen Gebilden während einer Vorschubbewegung bestimmen | nicht befristet |
+| 1.3 | Messgeräte zur Bestimmung des Muskelfleischanteils an Schweineschlachtkörpern anhand der Dicke der Speck- oder Muskelschichten (Choirometer) | 1 |
+| 2. | Messgeräte zur Bestimmung der Masse |  |
+| 2.1 | Gewichtstücke |  |
+| 2.1.1 | Gewichtstücke | 4 |
+| 2.2 | Nichtselbsttätige Waagen |  |
+| 2.2.1 | nichtselbsttätige Waagen mit einer Höchstlast von 3 000 Kilogramm oder mehr mit Ausnahme der Baustoffwaagen | 3 |
+| 2.2.2 | nichtselbsteinspielende Fein- und Präzisionswaagen | 4 |
+| 2.2.3 | nichtselbsteinspielende Handelswaagen mit einer Höchstlast von weniger als 350 Kilogramm | 4 |
+| 2.2.4 | Waagen zum Wiegen von Personen einschließlich der Säuglingswaagen und der Waagen zur Feststellung des Geburtsgewichts mit Ausnahme der Bettenwaagen und Waagen nach Nummer 2.2.5 | 4 |
+| 2.2.5 | Waagen zum Verwiegen von Personen, soweit sie nicht in Krankenhäusern aufgestellt sind | nicht befristet |
+| 2.2.6 | Säuglingswaagen, Waagen zur Bestimmung des Geburtsgewichts | 4 |
+| 2.2.7 | Behälterwaagen für verflüssigte Gase mit fest mit der Waage verbundenem Druckgasbehälter, dem das Messgut stoßfrei zugeführt und entnommen wird | 4 |
+| 2.2.8 | Viehwaagen in landwirtschaftlichen Betrieben | 4 |
+| 2.3 | Selbsttätige Waagen |  |
+| 2.3.1 | selbsttätige Kontrollwaagen einschließlich der selbsttätigen Sortierwaagen | 1 |
+| 2.3.2 | selbsttätige Waagen mit Etikettendruckwerk, die zur Herstellung von Fertigpackungen ungleicher Füllmenge verwendet werden | 1 |
+| 2.3.3 | selbsttätige Gleiswaagen mit einer Höchstlast von 3 000 Kilogramm oder mehr | 3 |
+| 3. | Messgeräte zur Bestimmung der Temperatur |  |
+| 3.1 | Flüssigkeits-Glasthermometer mit Ausnahme der Thermometer nach Nummer 3.2 | 15 |
+| 3.2 | Thermometer für Messgeräte zur Bestimmung des Feuchtegehalts von Getreide oder Ölfrüchten | nicht befristet |
+| 3.3 | Messgeräte zur Bestimmung der Temperatur in Lagerbehältern oder Rohrleitungen mit Messwiderständen aus Platin oder Nickel, wenn der Isolationswiderstand und die Richtigkeit der Temperaturanzeige ohne Ausbau des Temperaturaufnehmers in zweijährigem Abstand von der zuständigen Behörde überprüft werden | 6 |
+| 4. | Messgeräte zur Bestimmung des Drucks |  |
+| 4.1 | Druckmessgeräte, die nicht Reifendruckmessgeräte für Kraftfahrzeugreifen sind, der Klassen 0,1 bis 0,6 | 1 |
+| 5. | Messgeräte zur Bestimmung des Volumens |  |
+| 5.1 | Hohlmaße für flüssige Messgüter |  |
+| 5.1.1 | Flüssigkeitsmaße | nicht befristet |
+| 5.1.2 | Ausschankmaße | nicht befristet |
+| 5.1.3 | Transport-Messbehälter | 9 |
+| 5.1.4 | Holzfässer und Kunststofffässer | 5 |
+| 5.1.5 | Metallfässer | 8 |
+| 5.1.6 | Fässer aus nicht rostendem Stahl Nummer 1.4301 nach DIN EN 10028-7, Ausgabe Februar 2008, oder aus einem gleichwertigen Werkstoff, mit oder ohne Kunststoffummantelung, die einen Innenüberdruck von 5 bar ohne bleibende Verformung aushalten | nicht befristet |
+| 5.2 | Hohlmaße für nichtflüssige Messgüter |  |
+| 5.2.1 | Messbehälter | nicht befristet |
+| 5.3 | Messgeräte für Flüssigkeiten in ruhendem Zustand |  |
+| 5.3.1 | Messwerkzeuge für Flüssigkeiten mit Ausnahme der Messwerkzeuge nach den Nummern 5.3.2 und 5.3.3 | 3 |
+| 5.3.2 | Messwerkzeuge für Flüssigkeiten mit festen Maßwänden, bei denen der Maßraum und die Maßraumeinstellung einsehbar sind | nicht befristet |
+| 5.3.3 | Volumenmessgeräte, bei denen die messwertbestimmenden Teile aus Glas sind mit Ausnahme der Einrichtungen nach Nummer 6.8 | nicht befristet |
+| 5.3.4 | Lagerbehälter und Lagergefäße, soweit sie nicht zu den Lagerbehältern nach Nummer 5.3.5 oder 5.3.6 gehören | 12 |
+| 5.3.5 | Lagergefäße, Haupt- und Zwischensammelgefäße nach dem Branntweinmonopolrecht | nicht befristet |
+| 5.3.6 | Lagerbehälter, bei denen die Messbeständigkeit des Maßraums durch eine vollständige Vermessung frühestens fünf Jahre nach der Konformitätsbewertung oder nach einer vorausgegangenen Eichung festgestellt ist und der Sumpf bei Behältern mit voll aufliegendem Boden nicht in den Maßraum einbezogen ist | nicht befristet |
+| 5.3.7 | Volumenmessgeräte für Laborzwecke | nicht befristet |
+| 5.4 | Messgeräte für strömende Flüssigkeiten außer Wasser |  |
+| 5.4.1 | Messgeräte für verflüssigte Gase | 1 |
+| 5.4.2 | Messgeräte für Milch, soweit sie nicht für die direkte Abgabe von Milch durch den Erzeuger an den Endverbraucher verwendet werden | 1 |
+| 5.4.3 | Messgeräte für Schmieröle mit Viskositäten größer als 20 mPa·s im Messzustand | 4 |
+| 5.4.4 | Ortsfeste Heizölzähler zur Versorgung einzelner Wohnungen | nicht befristet |
+| 5.5 | Messgeräte für strömendes Wasser |  |
+| 5.5.1 | Wasserzähler für Kaltwasser und ihre mechanischen Zusatzeinrichtungen mit Ausnahme der Einrichtungen nach Nummer 5.5.5 | 6 |
+| 5.5.2 | Wasserzähler für Warmwasser mit Ausnahme der Zähler nach Nummer 5.5.4 | 6 |
+| 5.5.3 | elektronische Zusatzeinrichtungen für Wasserzähler (Kalt- und Warmwasser), sofern diese netzbetrieben sind und bei batteriebetriebenen Geräten die Lebensdauer der Batterie mindestens für diesen Zeitraum ausreicht oder ein Batteriewechsel ohne Verletzung von Kennzeichen möglich ist mit Ausnahme der Einrichtungen nach Nummer 6.8 | 8 |
+| 5.5.4 | Kondensatwasserzähler | 8 |
+| 5.5.5 | Einrichtungen zur Messwertübertragung einschließlich der zugehörigen Messwertgeber an Wasserzählern | nicht befristet |
+| 5.6 | Messgeräte für strömende Gase |  |
+| 5.6.1 | Gaszähler, ausgenommen Wirkdruckgaszähler, soweit nicht unter den Nummern 5.6.2 bis 5.6.13 dieser Anlage etwas anderes festgelegt ist | 5 |
+| 5.6.2 | Balgengaszähler mit einem maximalen Durchfluss von 10 m³/h oder kleiner sowie Turbinenradgaszähler mit dauergeschmierten Lagern der Turbinenradwelle (ohne Schmierungseinrichtung) sowie Ultraschallgaszähler mit einem maximalen Durchfluss von mindestens 1 600 m³/h | 8 |
+| 5.6.3 | Balgengaszähler mit einem maximalen Durchfluss von über 10 m³/h und kleiner 25 m³/h, Turbinenradgaszähler mit Schmierungseinrichtung mit einem maximalen Durchfluss von 4 000 m³/h und kleiner sowie Wirbelgaszähler | 12 |
+| 5.6.4 | Balgen- und Drehkolbengaszähler mit einem maximalen Durchfluss von 25 m³/h bis 1 600 m³/h | 16 |
+| 5.6.5 | Turbinenradgaszähler mit Schmierungseinrichtung mit einem maximalen Durchfluss von über 4 000 m³/h bis kleiner 16 000 m³/h | 16 |
+| 5.6.6 | Drehkolbengaszähler mit einem maximalen Durchfluss von über 1 600 m³/h sowie Turbinenradgaszähler mit Schmierungseinrichtung mit einem maximalen Durchfluss von 16 000 m³/h und größer | nicht befristet |
+| 5.6.7 | Drehkolbengaszähler, Turbinenradgaszähler, Wirbelgaszähler und Ultraschallgaszähler im geschäftlichen Verkehr zwischen gleichbleibenden Partnern mit einem maximalen Durchfluss von mindestens 1 600 m³/h Gas im Betriebszustand, wenn ein Vergleichszähler eingebaut ist, der zu Vergleichsmessungen in Reihe geschaltet werden kann, oder wenn in Dauerreihenschaltung ein Vergleichszähler mit unterschiedlichen physikalischen Messverfahren eingebaut ist oder zwei Ultraschallgaszähler mit unterschiedlicher Reaktion auf Strömungseinflüsse eingebaut sind, unter der Voraussetzung, dass Vergleichsmessungen bei der ersten Inbetriebnahme und nachfolgend mindestens einmal jährlich ausgeführt werden, deren Ergebnisse keine Veränderungen der Abweichungen von mehr als der Hälfte der Eichfehlergrenzen gegenüber den bei der Inbetriebnahme festgestellten Abweichungen zeigen | nicht befristet |
+| 5.6.8 | Wirkdruckgaszähler, wenn ein Filter vorgeschaltet ist, das durch Differenzdruckmessung mit Maximumanzeige überwacht wird, oder Wirkdruckgaszähler ohne Filter, wenn die Blenden mindestens nach 2 Jahren von einer Eichbehörde oder einer staatlich anerkannten Prüfstelle überprüft werden und keine Beschädigungen oder Verschmutzungen aufweisen | 4 |
+| 5.6.9 | Temperatur-, Zustands- und Dichte-Mengenumwerter für Gase | 5 |
+| 5.6.10 | mechanische Zusatzeinrichtungen für Gasmessgeräte mit Ausnahme der Gebergeräte und der Schalteinrichtungen | 5 |
+| 5.6.11 | elektronische Zusatzeinrichtungen für Gasmessgeräte, sofern diese netzbetrieben sind und bei batteriebetriebenen Geräten die Lebensdauer der Batterie mindestens für diesen Zeitraum ausreicht oder ein Batteriewechsel ohne Verletzung von Kennzeichen möglich ist mit Ausnahme der Einrichtungen nach Nummer 6.8 | 8 |
+| 5.6.12 | Gebergeräte für Gasmessgeräte und für deren Zusatzeinrichtungen | nicht befristet |
+| 5.6.13 | Umschalt- und Zuschalteinrichtungen für Gaszähler | nicht befristet |
+| 6. | Messgeräte zur Bestimmung von Messgrößen bei der Lieferung von Elektrizität |  |
+| 6.1 | Elektrizitätszähler in der Ausführung als Einphasen- und Mehrphasen-Wechselstromzähler mit Induktionsmesswerk einschließlich Doppeltarifzähler, mit Ausnahme der Zähler nach Nummer 6.2 | 16 |
+| 6.2 | Elektrizitätszähler in der Ausführung als Einphasen- und Mehrphasen-Wechselstromzähler mit Induktionsmesswerk als Messwandlerzähler, als mechanische Mehrtarif-, Maximum- und Überverbrauchszähler sowie mechanische Zusatzeinrichtungen für Elektrizitätszähler | 12 |
+| 6.3 | Elektrizitätszähler in der Ausführung als Einphasen- und Mehrphasen-Wechselstromzähler mit elektronischem Messwerk für direkten Anschluss und Anschluss an Messwandler sowie eingebaute und getrennt angeordnete elektronische Zusatzeinrichtungen für Elektrizitätszähler, sofern diese netzbetrieben sind und bei batteriebetriebenen Geräten die Lebensdauer der Batterie mindestens für diesen Zeitraum ausreicht oder ein Batteriewechsel ohne Verletzung von Kennzeichen möglich ist mit Ausnahme der Einrichtungen nach Nummer 6.8 | 8 |
+| 6.4 | Elektrizitätszähler für Gleichstrom mit Ausnahme der Elektrizitätszähler nach der Nummer 6.5 | 4 |
+| 6.5 | Elektrizitätszähler für Gleichstrom mit elektronischem Messwerk | 8 |
+| 6.6 | Messwandler für Elektrizitätszähler | nicht befristet |
+| 6.7 | Messgeräte und Zusatzeinrichtungen bei der Lieferung von Elektrizität für Elektrofahrzeuge und an Ladepunkten mit Ausnahme der Einrichtungen nach Nummer 6.8 | 8 |
+| 6.8 | Smart-Meter-Gateways, die den technischen Vorgaben des Teils 2 Kapitel 3 des Messstellenbetriebsgesetzes entsprechen sowie Kommunikationsadapter zur Anbindung von Messgeräten und Messeinrichtungen nach § 2 Satz 1 Nummer 10 des Messstellenbetriebsgesetzes an ein Smart-Meter-Gateway | nicht befristet |
+| 7. | Messgeräte zur Bestimmung der Wärmemenge (Wärme und Kälte in Kreislaufsystemen) |  |
+| 7.1 | Wärmezähler und Kältezähler | 6 |
+| 7.2 | Warm- und Heißwasserzähler für Wärmetauscher-Kreislaufsysteme | 6 |
+| 7.3 | elektronische Zusatzeinrichtungen für Wärme- und Kältezähler, sofern diese netzbetrieben sind und bei batteriebetriebenen Geräten die Lebensdauer der Batterie mindestens für diesen Zeitraum ausreicht oder ein Batteriewechsel ohne Verletzung von Kennzeichen möglich ist mit Ausnahme der Einrichtungen nach Nummer 6.8 | 8 |
+| 8. | Messgeräte zur Bestimmung von Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von Flüssigkeiten |  |
+| 8.1 | Dichte- oder Gehaltsmessgeräte, bei denen die messwertbestimmenden Teile aus Glas hergestellt sind | nicht befristet |
+| 8.2 | hydrostatische Waagen, Tauchkörper und Pyknometer aus Metall | 4 |
+| 8.3 | Messgeräte zur Bestimmung des Fettgehalts von Milch und Milcherzeugnissen, bei denen die messwertbestimmenden Teile aus Glas hergestellt sind | nicht befristet |
+| 9. | Einzelne Messgeräte zur Bestimmung von Dichte oder Massenanteil oder Massenkonzentration oder Volumenkonzentration von anderen Medien als Flüssigkeiten |  |
+| 9.1 | Getreideprober | 4 |
+| 9.2 | Messgeräte zur Bestimmung des Feuchtegehalts von Getreide und Ölfrüchten, bei denen die Bestimmung des Feuchtegehalts über Infrarot-Spektralmesstechnik erfolgt | 1 |
+| 9.3 | Messgeräte zur Bestimmung des Atemalkoholgehalts | 6 Monate |
+| 9.4 | Messgeräte zur Bestimmung des Fettgehalts von Milcherzeugnissen, bei denen die messwertbestimmenden Teile aus Glas hergestellt sind | nicht befristet |
+| 9.5 | Messgeräte zur Bestimmung des Muskelfleischanteils von Schweineschlachtkörpern (Choirometer) | 1 |
+| 10. | Messgeräte zur Bestimmung von sonstigen Messgrößen bei der Lieferung von strömenden Flüssigkeiten oder strömenden Gasen |  |
+| 10.1 | Brennwertmessgeräte für Gase | 1 |
+| 10.2 | Brennwert-Mengenumwerter für Gase | 5 |
+| 10.3 | Gasdruckregelgeräte zur thermischen Gasabrechnung, wenn Geräte der Genauigkeitsklassen AC 2,5 und AC 5 mindestens einmal jährlich und Geräte der Genauigkeitsklassen AC 10 mindestens in Zeitabständen, die der Eichfrist der zugehörigen Gaszähler entsprechen, vom Versorgungsunternehmen nachgeprüft, gekennzeichnet und die Ergebnisse aufgezeichnet werden | nicht befristet |
+| 11. | Messgeräte zur Bestimmung des Schalldruckpegels und daraus abgeleitete Messgrößen |  |
+| 12. | Messgeräte zur Bestimmung von Messgrößen im öffentlichen Verkehr |  |
+| 12.1 | Radlastwaagen und Geschwindigkeitsmessgeräte für die amtliche Überwachung des öffentlichen Verkehrs | 1 |
+| 12.2 | mechanische Stoppuhren für die amtliche Überwachung des öffentlichen Verkehrs | 1 |
+| 12.3 | Taxameter einschließlich Wegstreckensignalgeber in Kraftfahrzeugen | 1 |
+| 13. | Messgeräte zur Bestimmung der Dosis ionisierender Strahlung |  |
+| 13.1 | Messgeräte zur Bestimmung der Dosis ionisierender Photonenstrahlung mit einer radioaktiven Kontrollvorrichtung, die die Kontrolle des gesamten Dosimeters (Detektor und Messwerterfassungs- und Anzeigesystem) gestattet und die über eine von der Physikalisch-Technischen Bundesanstalt ausgestellte Baumusterprüfbescheinigung verfügt und wenn der Verwender Kontrollmessungen entsprechend der für die Kontrollvorrichtung ausgestellten Baumusterprüfbescheinigung mindestens halbjährlich durchführt, die Ergebnisse aufzeichnet und mindestens sechs Jahre aufbewahrt | 6 |
+| 13.2 | Passive, integrierende Dosimeter, wenn sie nach § 29 Absatz 1 und 2 von einer Dosimetriestelle verwendet werden | nicht befristet |
+
+Sofern für Zusatzeinrichtungen keine besondere Regelung getroffen wird, gilt die Eichfrist des angeschlossenen Messgeräts auch für die Zusatzeinrichtung.
+
+### Anlage 8 — (zu § 38, § 50 Absatz 2 und 3, § 54 Absatz 3 Satz 2, § 55 Absatz 2 Satz 2) Kennzeichen
+
+(Fundstelle: BGBl. I 2014, 2069 - 2071; bzgl. der einzelnen Änderungen vgl. Fußnote))
 
 0. Vorgaben für alle Kennzeichen
 
@@ -1734,26 +2500,95 @@ Unterzeichnet für und im Namen von ……………….
 
 1. Kennzeichen der Eichbehörden (§ 38)
 
-1.1 Das Eichkennzeichen besteht im linken Teil aus einem gewundenen Band mit dem Buchstaben „D“. Oberhalb des Bandes ist die Kennung der jeweiligen Eichaufsichtsbehörde und unterhalb des Bandes ist ein sechsstrahliger Stern angebracht. Anstelle des Sterns kann auch die Kennung des prüfenden Eichamtes verwendet werden. Rechts neben dem Band steht in einem auf der Spitze stehenden Quadrat mit nach innen gewölbten Kanten die Jahresangabe, bestehend aus den beiden letzten Ziffern des Jahres, in dem die Eichfrist beginnt. Die Mindesthöhe des Eichkennzeichens beträgt 5 mm; in der Ausführung als Schlagstempel beträgt sie 2 mm. Beispiel: Wird das Eichkennzeichen als Marke verwendet, kann dieses in einer rechteckigen oder runden Form erfolgen. Die Marke kann den Namen der Eichbehörde enthalten. Die Hintergrundfarbe der Marke ist gelb, entsprechend der nachfolgenden Darstellung. Beispiel:
+1.1 Das Eichkennzeichen besteht im linken Teil aus einem gewundenen Band mit dem Buchstaben „D“. Oberhalb des Bandes ist die Kennung der jeweiligen Eichaufsichtsbehörde und unterhalb des Bandes ist ein sechsstrahliger Stern angebracht. Anstelle des Sterns kann auch die Kennung des prüfenden Eichamtes verwendet werden. Rechts neben dem Band steht in einem auf der Spitze stehenden Quadrat mit nach innen gewölbten Kanten die Jahresangabe, bestehend aus den beiden letzten Ziffern des Jahres, in dem die Eichfrist beginnt. Die Mindesthöhe des Eichkennzeichens beträgt 5 mm; in der Ausführung als Schlagstempel beträgt sie 2 mm.
 
-1.2 Beträgt die Eichfrist weniger als zwölf Monate, besteht die Kennzeichnung aus einer runden Klebemarke mit den Monatszahlen 1 bis 12 am Rand sowie dem Eichkennzeichen in der Mitte. Der Kalendermonat der Eichung ist auf der Klebemarke kenntlich zu machen. Die Kennzeichnung kann auch durch Kombination der runden Marke nach Nummer 1.1 mit einem Ringaufkleber erfolgen, der die Monatszahlen 1 bis 12 trägt. Beispiel:
+Beispiel:
 
-1.3 Das Zusatzzeichen zur Bezeichnung des Endes der Eichfrist hat eine der folgenden Formen. Beispiel:
+[Abbildung: siehe amtliche Fassung]
 
-1.4 Das Sicherungszeichen besteht aus dem ersten Teil des Eichkennzeichens nach Nummer 1.1; die Hintergrundfarbe ist orange, entsprechend der nachfolgenden Darstellung. Beispiel:
+Wird das Eichkennzeichen als Marke verwendet, kann dieses in einer rechteckigen oder runden Form erfolgen. Die Marke kann den Namen der Eichbehörde enthalten. Die Hintergrundfarbe der Marke ist gelb, entsprechend der nachfolgenden Darstellung.
 
-1.5 Das Entwertungszeichen besteht aus zwei sich tangierenden Halbkreisen in nachstehender Ausführung. Beispiel:
+Beispiel:
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |
+
+1.2 Beträgt die Eichfrist weniger als zwölf Monate, besteht die Kennzeichnung aus einer runden Klebemarke mit den Monatszahlen 1 bis 12 am Rand sowie dem Eichkennzeichen in der Mitte. Der Kalendermonat der Eichung ist auf der Klebemarke kenntlich zu machen. Die Kennzeichnung kann auch durch Kombination der runden Marke nach Nummer 1.1 mit einem Ringaufkleber erfolgen, der die Monatszahlen 1 bis 12 trägt.
+
+Beispiel:
+
+[Abbildung: siehe amtliche Fassung]
+
+1.3 Das Zusatzzeichen zur Bezeichnung des Endes der Eichfrist hat eine der folgenden Formen.
+
+Beispiel:
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |
+
+1.4 Das Sicherungszeichen besteht aus dem ersten Teil des Eichkennzeichens nach Nummer 1.1; die Hintergrundfarbe ist orange, entsprechend der nachfolgenden Darstellung.
+
+Beispiel:
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |
+
+1.5 Das Entwertungszeichen besteht aus zwei sich tangierenden Halbkreisen in nachstehender Ausführung.
+
+Beispiel:
+
+[Abbildung: siehe amtliche Fassung]
 
 2. Kennzeichen der staatlich anerkannten Prüfstellen (§ 50 Absatz 2 und 3)
 
-2.1 Das Eichkennzeichen der Prüfstellen trägt in der oberen Hälfte eines Kreises den Buchstaben E bei Messgeräten für Elektrizität, G bei Messgeräten für Gas, K bei Messgeräten für Wärme und W bei Messgeräten für Wasser, gefolgt von der Kennung der zuständigen Behörde. Darunter befindet sich die der Prüfstelle von der zuständigen Behörde zugeteilte Ordnungsnummer. Unterhalb des Kreises oder daneben steht die Jahresangabe, bestehend aus den letzten beiden Ziffern des Jahres, in dem die Eichfrist beginnt. Das Kennzeichen kann als Plombe ausgeführt werden. Auf Plomben darf die Jahresangabe auf der Rückseite angebracht werden. Bei der Ausführung als Klebemarke ist die Hintergrundfarbe des Eichkennzeichens gelb, entsprechend der nachfolgenden Darstellung. Beispiel: Erläuterung: Kennzeichen einer Prüfstelle für Elektrizitätsmessgeräte (E), zuständige Behörde Nordrhein-Westfalen (NW), zugeteilte Ordnungsnummer „3“, Jahr der Eichung 2015.
+2.1 Das Eichkennzeichen der Prüfstellen trägt in der oberen Hälfte eines Kreises den Buchstaben E bei Messgeräten für Elektrizität, G bei Messgeräten für Gas, K bei Messgeräten für Wärme und W bei Messgeräten für Wasser, gefolgt von der Kennung der zuständigen Behörde. Darunter befindet sich die der Prüfstelle von der zuständigen Behörde zugeteilte Ordnungsnummer. Unterhalb des Kreises oder daneben steht die Jahresangabe, bestehend aus den letzten beiden Ziffern des Jahres, in dem die Eichfrist beginnt. Das Kennzeichen kann als Plombe ausgeführt werden. Auf Plomben darf die Jahresangabe auf der Rückseite angebracht werden. Bei der Ausführung als Klebemarke ist die Hintergrundfarbe des Eichkennzeichens gelb, entsprechend der nachfolgenden Darstellung.
 
-2.2 Das Sicherungszeichen der staatlich anerkannten Prüfstelle entspricht dem oberen Teil des Eichkennzeichens nach Nummer 2.1. Es kann als Plombe ausgeführt werden. Bei Ausführung als Klebemarke ist die Hintergrundfarbe orange, entsprechend der nachfolgenden Darstellung. Beispiel:
+Beispiel:
+
+[Abbildung: siehe amtliche Fassung]
+
+Erläuterung: Kennzeichen einer Prüfstelle für Elektrizitätsmessgeräte (E), zuständige Behörde Nordrhein-Westfalen (NW), zugeteilte Ordnungsnummer „3“, Jahr der Eichung 2015.
+
+2.2 Das Sicherungszeichen der staatlich anerkannten Prüfstelle entspricht dem oberen Teil des Eichkennzeichens nach Nummer 2.1. Es kann als Plombe ausgeführt werden. Bei Ausführung als Klebemarke ist die Hintergrundfarbe orange, entsprechend der nachfolgenden Darstellung.
+
+Beispiel:
+
+[Abbildung: siehe amtliche Fassung]
 
 3. Kennzeichen des Instandsetzers (§ 54 Absatz 3 Satz 2, § 55 Absatz 2 Satz 2)
 
-3.1 Das Instandsetzerkennzeichen besteht aus einer dreieckigen Klebemarke mit einer Seitenlänge von 30 mm. Das Kennzeichen enthält im oberen Feld die Kennung der zuständigen Behörde, im mittleren Feld eine dem Instandsetzer von der zuständigen Behörde zugeteilte Nummer. Das untere Feld ist für die Angabe des Datums der Instandsetzung sowie des Namenskürzels des Mitarbeiters bestimmt, der die Instandsetzung vorgenommen hat. Die Hintergrundfarbe des Kennzeichens ist rot, entsprechend der nachfolgenden Darstellung. Beispiel:
+3.1 Das Instandsetzerkennzeichen besteht aus einer dreieckigen Klebemarke mit einer Seitenlänge von 30 mm.
 
-3.2 Das Sicherungszeichen des Instandsetzers besteht aus einer dreieckigen Klebemarke mit einer Seitenlänge von mindestens 7 mm. Die Rückseite des Sicherungszeichens in der Ausführung als Plombe darf mit einem Firmenzeichen versehen sein. Das Kennzeichen trägt im oberen Feld die Kennung der zuständigen Behörde, darunter die dem Instandsetzer von der zuständigen Behörde zugeteilte Nummer. Die Hintergrundfarbe des Kennzeichens ist rot, entsprechend der nachfolgenden Darstellung. Beispiel:
+Das Kennzeichen enthält im oberen Feld die Kennung der zuständigen Behörde, im mittleren Feld eine dem Instandsetzer von der zuständigen Behörde zugeteilte Nummer. Das untere Feld ist für die Angabe des Datums der Instandsetzung sowie des Namenskürzels des Mitarbeiters bestimmt, der die Instandsetzung vorgenommen hat. Die Hintergrundfarbe des Kennzeichens ist rot, entsprechend der nachfolgenden Darstellung.
 
-4. Kennungen der in den Ländern zuständigen Behörden: Tabelle 1 LandKennungBaden-WürttembergBWBayernBYBerlin/BrandenburgBBBremenHBHamburg/Schleswig-Holstein/Mecklenburg-VorpommernNOHessenHENiedersachsenNINordrhein-WestfalenNWRheinland-PfalzRPSaarlandSLSachsenSNSachsen-AnhaltSTThüringenTH
+Beispiel:
+
+[Abbildung: siehe amtliche Fassung]
+
+3.2 Das Sicherungszeichen des Instandsetzers besteht aus einer dreieckigen Klebemarke mit einer Seitenlänge von mindestens 7 mm. Die Rückseite des Sicherungszeichens in der Ausführung als Plombe darf mit einem Firmenzeichen versehen sein.
+
+Das Kennzeichen trägt im oberen Feld die Kennung der zuständigen Behörde, darunter die dem Instandsetzer von der zuständigen Behörde zugeteilte Nummer. Die Hintergrundfarbe des Kennzeichens ist rot, entsprechend der nachfolgenden Darstellung.
+
+Beispiel:
+
+[Abbildung: siehe amtliche Fassung]
+
+4. Kennungen der in den Ländern zuständigen Behörden:
+
+Tabelle 1
+
+| Land | Kennung |
+| --- | --- |
+| Baden-Württemberg | BW |
+| Bayern | BY |
+| Berlin/Brandenburg | BB |
+| Bremen | HB |
+| Hamburg/Schleswig-Holstein/Mecklenburg-Vorpommern | NO |
+| Hessen | HE |
+| Niedersachsen | NI |
+| Nordrhein-Westfalen | NW |
+| Rheinland-Pfalz | RP |
+| Saarland | SL |
+| Sachsen | SN |
+| Sachsen-Anhalt | ST |
+| Thüringen | TH |

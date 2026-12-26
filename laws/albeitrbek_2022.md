@@ -14,3 +14,5 @@ Auf Grund des § 68 Satz 1 bis 3 und des § 114 des Gesetzes über die Alterssic
 2. Der Beitrag in der Alterssicherung der Landwirte beträgt für das Beitrittsgebiet für das Kalenderjahr 2022 monatlich 260 Euro.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

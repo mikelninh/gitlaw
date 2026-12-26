@@ -1,5 +1,4 @@
-# Verordnung über Grundpfandrechte in ausländischer
-Währung und in Euro
+# Verordnung über Grundpfandrechte in ausländischer Währung und in Euro
 
 **Abkürzung:** GrPfREuroV
 **Ausfertigungsdatum:** 1997-10-30
@@ -10,8 +9,7 @@ Währung und in Euro
 
 Auf Grund des § 28 Satz 2 der Grundbuchordnung in der Fassung der Bekanntmachung vom 26. Mai 1994 (BGBl. I S. 1114) verordnet das Bundesministerium der Justiz im Einvernehmen mit dem Bundesministerium der Finanzen:
 
-### § 1 — Zulassung des Euro und ausländischer Währungen
-für Grundpfandrechte
+### § 1 — Zulassung des Euro und ausländischer Währungen für Grundpfandrechte
 
 Geldbeträge von Hypotheken, Grundschulden und Rentenschulden können auch in der Währung
 
@@ -23,8 +21,9 @@ Geldbeträge von Hypotheken, Grundschulden und Rentenschulden können auch in de
 
 4. der Vereinigten Staaten von Amerika
 
-### § 2 — Aufhebung der Zulassung ausländischer Währungen
-für Grundpfandrechte
+angegeben werden.
+
+### § 2 — Aufhebung der Zulassung ausländischer Währungen für Grundpfandrechte
 
 Von dem 1. Januar 2002 an können Grundpfandrechte nicht mehr in der Währung von Mitgliedstaaten der Europäischen Union, in denen der Euro an die Stelle der nationalen Währungseinheiten getreten ist, neu begründet oder in der Weise geändert werden, daß der aus ihnen zu zahlende Geldbetrag in einer solchen ausländischen Währung angegeben wird. Zu diesem Zeitpunkt bereits im Grundbuch eingetragene Rechte bleiben unberührt.
 

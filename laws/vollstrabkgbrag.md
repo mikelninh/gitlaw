@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vollstreckbarerklärung
-gerichtlicher Entscheidungen
+## Erster Abschnitt: Vollstreckbarerklärung gerichtlicher Entscheidungen
 
 ### § 1
 
@@ -35,11 +34,13 @@ Hängt die Vollstreckung nach dem Inhalt der gerichtlichen Entscheidung von eine
 
 (1) In dem Verfahren der Vollstreckbarerklärung einer gerichtlichen Entscheidung kann der Schuldner auch Einwendungen gegen den Anspruch selbst insoweit geltend machen, als die Gründe, auf denen sie beruhen, erst nach dem Erlaß der gerichtlichen Entscheidung entstanden sind.
 
-(2) Ist eine gerichtliche Entscheidung für vollstreckbar erklärt, so kann der Schuldner Einwendungen gegen den Anspruch selbst in einem Verfahren nach § 767 der Zivilprozeßordnung nur geltend machen, wenn die Gründe, auf denen sie beruhen, erst entstanden sind.
+(2) Ist eine gerichtliche Entscheidung für vollstreckbar erklärt, so kann der Schuldner Einwendungen gegen den Anspruch selbst in einem Verfahren nach § 767 der Zivilprozeßordnung nur geltend machen, wenn die Gründe, auf denen sie beruhen, erst
 
-1.
+1. nach Ablauf der Frist, innerhalb derer er Beschwerde hätte einlegen können, oder
 
-2.
+2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
+
+entstanden sind.
 
 ### § 5
 
@@ -51,8 +52,7 @@ Hängt die Vollstreckung nach dem Inhalt der gerichtlichen Entscheidung von eine
 
 Aus den für vollstreckbar erklärten gerichtlichen Entscheidungen findet die Zwangsvollstreckung statt, sofern die Entscheidung über die Vollstreckbarkeit rechtskräftig oder für vorläufig vollstreckbar erklärt ist.
 
-## Zweiter Abschnitt: Aufhebung oder Abänderung der
-Vollstreckbarerklärung
+## Zweiter Abschnitt: Aufhebung oder Abänderung der Vollstreckbarerklärung
 
 ### § 7
 
@@ -62,8 +62,7 @@ Vollstreckbarerklärung
 
 (3) Für die Einstellung der Zwangsvollstreckung und die Aufhebung bereits getroffener Vollstreckungsmaßregeln gelten §§ 769, 770 der Zivilprozeßordnung entsprechend. Die Aufhebung einer Vollstreckungsmaßregel ist auch ohne Sicherheitsleistung zulässig.
 
-## Dritter Abschnitt: Besondere Vorschriften für
-deutsche gerichtliche Entscheidungen
+## Dritter Abschnitt: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 8
 

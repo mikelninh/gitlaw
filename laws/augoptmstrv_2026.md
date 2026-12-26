@@ -2,7 +2,7 @@
 
 **Abkürzung:** AugOptMstrV 2026
 **Ausfertigungsdatum:** 2025-07-08
-**Stand:** Ersetzt V 7110-3-159 v. 29.8.2005 I 2610 (AugOptMstrV)
+**Hinweis:** Ersetzt V 7110-3-159 v. 29.8.2005 I 2610 (AugOptMstrV)
 
 ---
 
@@ -14,11 +14,33 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 Im Sinne dieser Verordnung ist
 
-1. eine augenoptische Anamnese das systematische Erfragen der für die Leistungserbringung im Augenoptiker-Handwerk relevanten Informationen, insbesondere für a)eine Refraktionsbestimmung,b)eine Korrektionsbestimmung,c)eine optometrische Untersuchung oderd)eine Versorgung mit Sehhilfen, eine Refraktionsbestimmung, eine Korrektionsbestimmung, eine optometrische Untersuchung oder eine Versorgung mit Sehhilfen,
+1. eine augenoptische Anamnese das systematische Erfragen der für die Leistungserbringung im Augenoptiker-Handwerk relevanten Informationen, insbesondere für
+
+a) eine Refraktionsbestimmung,
+
+b) eine Korrektionsbestimmung,
+
+c) eine optometrische Untersuchung oder
+
+d) eine Versorgung mit Sehhilfen,
 
 2. ein Eingangstest ein orientierender Test zur Prüfung visueller und okulärer Funktionen, insbesondere der Motilitätstest, der Cover-Uncover-Test, die Messung des Konvergenznahpunktes sowie der Pupillenreaktionstest,
 
-3. eine Refraktionsbestimmung die Grundlage für die Beurteilung der Sehleistung, bestehend aus a)der objektiven Refraktionsbestimmung,b)der subjektiven Refraktionsbestimmung,c)dem monokularen Feinabgleich unter binokularen Bedingungen,d)der Prüfung auf Refraktionsgleichgewicht,e)der Bestimmung des Visus mit der ermittelten refraktiven Korrektion,f)der Bestimmung des Nahzusatzes sowieg)dem Ableiten der Korrektionswerte für eine Sehhilfenverordnung, der objektiven Refraktionsbestimmung, der subjektiven Refraktionsbestimmung, dem monokularen Feinabgleich unter binokularen Bedingungen, der Prüfung auf Refraktionsgleichgewicht, der Bestimmung des Visus mit der ermittelten refraktiven Korrektion, der Bestimmung des Nahzusatzes sowie dem Ableiten der Korrektionswerte für eine Sehhilfenverordnung,
+3. eine Refraktionsbestimmung die Grundlage für die Beurteilung der Sehleistung, bestehend aus
+
+a) der objektiven Refraktionsbestimmung,
+
+b) der subjektiven Refraktionsbestimmung,
+
+c) dem monokularen Feinabgleich unter binokularen Bedingungen,
+
+d) der Prüfung auf Refraktionsgleichgewicht,
+
+e) der Bestimmung des Visus mit der ermittelten refraktiven Korrektion,
+
+f) der Bestimmung des Nahzusatzes sowie
+
+g) dem Ableiten der Korrektionswerte für eine Sehhilfenverordnung,
 
 4. ein Kostenträger eine natürliche oder juristische Person, welche die Kosten für die Leistungen der Augenoptikerin oder des Augenoptikers übernimmt.
 
@@ -26,7 +48,25 @@ Im Sinne dieser Verordnung ist
 
 In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende berufsbezogene Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Augenoptiker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Ausbildung sowie Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowiei)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Ausbildung sowie Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Augenoptiker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Ausbildung sowie Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie
+
+i) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Arbeits- und Geschäftsprozesse entwickeln und umsetzen,
 
@@ -34,11 +74,101 @@ In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prü
 
 4. Arbeits- und Geschäftsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen im Augenoptiker-Handwerk erbringen, insbesondere a)augenoptische Anamnesen, Sehschärfenbestimmungen sowie Eingangsteste durchführen, dokumentieren und beurteilen,b)Refraktionsbestimmungen sowie Binokularprüfungen, jeweils zur Feststellung und Korrektion optischer Ursachen von verminderter Sehleistung, auch bei verminderter Sehleistung trotz Korrektion, durchführen, dokumentieren und bewerten,c)augenoptische Teste und Untersuchungen des vorderen Augenabschnitts sowie des hinteren Augenabschnitts sowie des visuellen Systems, jeweils zur Feststellung von Auffälligkeiten durchführen, dokumentieren und im Hinblick auf die Handlungsempfehlungen nach Buchstabe f bewerten,d)Informationen über Risikofaktoren für Augenerkrankungen, auch als Vorsorgemaßnahmen, bereitstellen,e)Ergebnisse automatisierter optometrischer Verfahren analysieren, bewerten und in kundengerechter Sprache unter Berücksichtigung der rechtlichen Rahmenbedingungen kommunizieren,f)Handlungsempfehlungen für die weitere Vorgehensweise geben und dokumentieren, insbesondere im Hinblick auf aa)die Maßnahmen zur Korrektion von Refraktionsfehlern,bb)die Vermeidung, die Linderung oder die Abklärung von Sehstörungen sowiecc)die Empfehlung eines Arztbesuchs,g)Kundinnen und Kunden mit Korrektionsbrillen versorgen, dabei aa)Kundinnen und Kunden bezüglich Brillengläser sowie Brillenfassungen beraten,bb)Korrektionswerte sowie Zentrierdaten festlegen, dokumentieren und bewerten,cc)Brillen fertigen,dd)Endanpassungen vornehmen,ee)Funktionskontrollen durchführen,ff)Korrektionsbrillen abgeben,gg)Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowiehh)regelmäßige Funktionskontrollen durchführen,h)Kundinnen und Kunden mit Kontaktlinsen versorgen, dabei aa)Kundinnen und Kunden bezüglich Kontaktlinsen beraten,bb)den vorderen Augenabschnitt bewerten,cc)Korrektionswerte festlegen sowie dokumentieren,dd)Kontaktlinsenanpassungen vornehmen,ee)Funktionskontrollen der Kontaktlinsen durchführen und Ergebnisse daraus bewerten,ff)Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowiegg)regelmäßige Funktionskontrollen durchführen,i)Kundinnen und Kunden mit Sondersehhilfen versorgen, dabei aa)Kundinnen und Kunden bezüglich Sondersehhilfen beraten,bb)Korrektionswerte und Anpassparameter festlegen sowie dokumentieren,cc)Sondersehhilfen fertigen,dd)Endanpassungen vornehmen,ee)Funktionskontrollen durchführen,ff)Sondersehhilfen abgeben,gg)Kundinnen und Kunden beraten sowie in die Handhabung und Pflege einweisen sowiehh)regelmäßige Funktionskontrollen durchführen, augenoptische Anamnesen, Sehschärfenbestimmungen sowie Eingangsteste durchführen, dokumentieren und beurteilen, Refraktionsbestimmungen sowie Binokularprüfungen, jeweils zur Feststellung und Korrektion optischer Ursachen von verminderter Sehleistung, auch bei verminderter Sehleistung trotz Korrektion, durchführen, dokumentieren und bewerten, augenoptische Teste und Untersuchungen des vorderen Augenabschnitts sowie des hinteren Augenabschnitts sowie des visuellen Systems, jeweils zur Feststellung von Auffälligkeiten durchführen, dokumentieren und im Hinblick auf die Handlungsempfehlungen nach Buchstabe f bewerten, Informationen über Risikofaktoren für Augenerkrankungen, auch als Vorsorgemaßnahmen, bereitstellen, Ergebnisse automatisierter optometrischer Verfahren analysieren, bewerten und in kundengerechter Sprache unter Berücksichtigung der rechtlichen Rahmenbedingungen kommunizieren, Handlungsempfehlungen für die weitere Vorgehensweise geben und dokumentieren, insbesondere im Hinblick auf aa)die Maßnahmen zur Korrektion von Refraktionsfehlern,bb)die Vermeidung, die Linderung oder die Abklärung von Sehstörungen sowiecc)die Empfehlung eines Arztbesuchs, die Maßnahmen zur Korrektion von Refraktionsfehlern, die Vermeidung, die Linderung oder die Abklärung von Sehstörungen sowie die Empfehlung eines Arztbesuchs, Kundinnen und Kunden mit Korrektionsbrillen versorgen, dabei aa)Kundinnen und Kunden bezüglich Brillengläser sowie Brillenfassungen beraten,bb)Korrektionswerte sowie Zentrierdaten festlegen, dokumentieren und bewerten,cc)Brillen fertigen,dd)Endanpassungen vornehmen,ee)Funktionskontrollen durchführen,ff)Korrektionsbrillen abgeben,gg)Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowiehh)regelmäßige Funktionskontrollen durchführen, Kundinnen und Kunden bezüglich Brillengläser sowie Brillenfassungen beraten, Korrektionswerte sowie Zentrierdaten festlegen, dokumentieren und bewerten, Brillen fertigen, Endanpassungen vornehmen, Funktionskontrollen durchführen, Korrektionsbrillen abgeben, Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowie regelmäßige Funktionskontrollen durchführen, Kundinnen und Kunden mit Kontaktlinsen versorgen, dabei aa)Kundinnen und Kunden bezüglich Kontaktlinsen beraten,bb)den vorderen Augenabschnitt bewerten,cc)Korrektionswerte festlegen sowie dokumentieren,dd)Kontaktlinsenanpassungen vornehmen,ee)Funktionskontrollen der Kontaktlinsen durchführen und Ergebnisse daraus bewerten,ff)Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowiegg)regelmäßige Funktionskontrollen durchführen, Kundinnen und Kunden bezüglich Kontaktlinsen beraten, den vorderen Augenabschnitt bewerten, Korrektionswerte festlegen sowie dokumentieren, Kontaktlinsenanpassungen vornehmen, Funktionskontrollen der Kontaktlinsen durchführen und Ergebnisse daraus bewerten, Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowie regelmäßige Funktionskontrollen durchführen, Kundinnen und Kunden mit Sondersehhilfen versorgen, dabei aa)Kundinnen und Kunden bezüglich Sondersehhilfen beraten,bb)Korrektionswerte und Anpassparameter festlegen sowie dokumentieren,cc)Sondersehhilfen fertigen,dd)Endanpassungen vornehmen,ee)Funktionskontrollen durchführen,ff)Sondersehhilfen abgeben,gg)Kundinnen und Kunden beraten sowie in die Handhabung und Pflege einweisen sowiehh)regelmäßige Funktionskontrollen durchführen, Kundinnen und Kunden bezüglich Sondersehhilfen beraten, Korrektionswerte und Anpassparameter festlegen sowie dokumentieren, Sondersehhilfen fertigen, Endanpassungen vornehmen, Funktionskontrollen durchführen, Sondersehhilfen abgeben, Kundinnen und Kunden beraten sowie in die Handhabung und Pflege einweisen sowie regelmäßige Funktionskontrollen durchführen,
+5. Leistungen im Augenoptiker-Handwerk erbringen, insbesondere
 
-6. biomedizinische Gesichtspunkte, technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)anatomische Voraussetzungen und deren Auswirkungen auf das visuelle System,b)physiologische Voraussetzungen und deren Auswirkungen auf das visuelle System,c)Methoden zum Erkennen von Sehleistungsminderungen,d)Fertigungsgenauigkeit und Toleranzen,e)die berufsbezogenen Rechtsvorschriften und technischen Normen,f)den Stand der Technik,g)das einzusetzende Personal sowie die Materialien, Arbeitsmittel und Betriebsmittel sowieh)die Möglichkeiten zum Einsatz von Auszubildenden, anatomische Voraussetzungen und deren Auswirkungen auf das visuelle System, physiologische Voraussetzungen und deren Auswirkungen auf das visuelle System, Methoden zum Erkennen von Sehleistungsminderungen, Fertigungsgenauigkeit und Toleranzen, die berufsbezogenen Rechtsvorschriften und technischen Normen, den Stand der Technik, das einzusetzende Personal sowie die Materialien, Arbeitsmittel und Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) augenoptische Anamnesen, Sehschärfenbestimmungen sowie Eingangsteste durchführen, dokumentieren und beurteilen,
 
-7. Arten und Eigenschaften von a)zu bearbeitenden Materialien sowie zu bearbeitenden Produkten sowieb)zu verwendenden Materialien sowie zu verwendenden Produkten berücksichtigen, zu bearbeitenden Materialien sowie zu bearbeitenden Produkten sowie zu verwendenden Materialien sowie zu verwendenden Produkten berücksichtigen,
+b) Refraktionsbestimmungen sowie Binokularprüfungen, jeweils zur Feststellung und Korrektion optischer Ursachen von verminderter Sehleistung, auch bei verminderter Sehleistung trotz Korrektion, durchführen, dokumentieren und bewerten,
+
+c) augenoptische Teste und Untersuchungen des vorderen Augenabschnitts sowie des hinteren Augenabschnitts sowie des visuellen Systems, jeweils zur Feststellung von Auffälligkeiten durchführen, dokumentieren und im Hinblick auf die Handlungsempfehlungen nach Buchstabe f bewerten,
+
+d) Informationen über Risikofaktoren für Augenerkrankungen, auch als Vorsorgemaßnahmen, bereitstellen,
+
+e) Ergebnisse automatisierter optometrischer Verfahren analysieren, bewerten und in kundengerechter Sprache unter Berücksichtigung der rechtlichen Rahmenbedingungen kommunizieren,
+
+f) Handlungsempfehlungen für die weitere Vorgehensweise geben und dokumentieren, insbesondere im Hinblick auf
+
+aa) die Maßnahmen zur Korrektion von Refraktionsfehlern,
+
+bb) die Vermeidung, die Linderung oder die Abklärung von Sehstörungen sowie
+
+cc) die Empfehlung eines Arztbesuchs,
+
+g) Kundinnen und Kunden mit Korrektionsbrillen versorgen, dabei
+
+aa) Kundinnen und Kunden bezüglich Brillengläser sowie Brillenfassungen beraten,
+
+bb) Korrektionswerte sowie Zentrierdaten festlegen, dokumentieren und bewerten,
+
+cc) Brillen fertigen,
+
+dd) Endanpassungen vornehmen,
+
+ee) Funktionskontrollen durchführen,
+
+ff) Korrektionsbrillen abgeben,
+
+gg) Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowie
+
+hh) regelmäßige Funktionskontrollen durchführen,
+
+h) Kundinnen und Kunden mit Kontaktlinsen versorgen, dabei
+
+aa) Kundinnen und Kunden bezüglich Kontaktlinsen beraten,
+
+bb) den vorderen Augenabschnitt bewerten,
+
+cc) Korrektionswerte festlegen sowie dokumentieren,
+
+dd) Kontaktlinsenanpassungen vornehmen,
+
+ee) Funktionskontrollen der Kontaktlinsen durchführen und Ergebnisse daraus bewerten,
+
+ff) Kundinnen und Kunden beraten und in die Handhabung und Pflege einweisen sowie
+
+gg) regelmäßige Funktionskontrollen durchführen,
+
+i) Kundinnen und Kunden mit Sondersehhilfen versorgen, dabei
+
+aa) Kundinnen und Kunden bezüglich Sondersehhilfen beraten,
+
+bb) Korrektionswerte und Anpassparameter festlegen sowie dokumentieren,
+
+cc) Sondersehhilfen fertigen,
+
+dd) Endanpassungen vornehmen,
+
+ee) Funktionskontrollen durchführen,
+
+ff) Sondersehhilfen abgeben,
+
+gg) Kundinnen und Kunden beraten sowie in die Handhabung und Pflege einweisen sowie
+
+hh) regelmäßige Funktionskontrollen durchführen,
+
+6. biomedizinische Gesichtspunkte, technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) anatomische Voraussetzungen und deren Auswirkungen auf das visuelle System,
+
+b) physiologische Voraussetzungen und deren Auswirkungen auf das visuelle System,
+
+c) Methoden zum Erkennen von Sehleistungsminderungen,
+
+d) Fertigungsgenauigkeit und Toleranzen,
+
+e) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+f) den Stand der Technik,
+
+g) das einzusetzende Personal sowie die Materialien, Arbeitsmittel und Betriebsmittel sowie
+
+h) die Möglichkeiten zum Einsatz von Auszubildenden,
+
+7. Arten und Eigenschaften von
+
+a) zu bearbeitenden Materialien sowie zu bearbeitenden Produkten sowie
+
+b) zu verwendenden Materialien sowie zu verwendenden Produkten berücksichtigen,
 
 8. Unteraufträge kriteriengeleitet, insbesondere unter Berücksichtigung von Rechtsvorschriften und der Qualität der Leistungen, vergeben und deren Ausführung kontrollieren,
 
@@ -62,9 +192,21 @@ In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prü
 
 (2) Als Meisterprüfungsprojekt ist der gesamte Prozess der Versorgung mit Kontaktlinsen auszuführen:
 
-1. im Rahmen der Planungsarbeiten folgende Tätigkeiten durchführen und jeweilige Ergebnisse bewerten und dabei a)eine augenoptische Anamnese,b)eine Sehschärfenbestimmung,c)ein oder mehrere Eingangsteste sowied)eine Refraktionsbestimmung für die Ferne, einschließlich der Prüfung auf Refraktionsgleichgewicht und des monokularen Feinabgleichs unter binokularen Bedingungen, eine augenoptische Anamnese, eine Sehschärfenbestimmung, ein oder mehrere Eingangsteste sowie eine Refraktionsbestimmung für die Ferne, einschließlich der Prüfung auf Refraktionsgleichgewicht und des monokularen Feinabgleichs unter binokularen Bedingungen,
+1. im Rahmen der Planungsarbeiten folgende Tätigkeiten durchführen und jeweilige Ergebnisse bewerten und dabei
 
-2. im Rahmen der Durchführungsarbeiten den vorderen und hinteren Augenabschnitt inspizieren, die Ergebnisse beurteilen, die notwendigen Messwerte für eine Kontaktlinsenpassung ermitteln sowie die Anpassung der Kontaktlinsen vornehmen mit a)einer formstabilen Kontaktlinse sowie einer hydrophilen Kontaktlinse oderb)zwei formstabilen Kontaktlinsen, einer formstabilen Kontaktlinse sowie einer hydrophilen Kontaktlinse oder zwei formstabilen Kontaktlinsen,
+a) eine augenoptische Anamnese,
+
+b) eine Sehschärfenbestimmung,
+
+c) ein oder mehrere Eingangsteste sowie
+
+d) eine Refraktionsbestimmung für die Ferne, einschließlich der Prüfung auf Refraktionsgleichgewicht und des monokularen Feinabgleichs unter binokularen Bedingungen,
+
+2. im Rahmen der Durchführungsarbeiten den vorderen und hinteren Augenabschnitt inspizieren, die Ergebnisse beurteilen, die notwendigen Messwerte für eine Kontaktlinsenpassung ermitteln sowie die Anpassung der Kontaktlinsen vornehmen mit
+
+a) einer formstabilen Kontaktlinse sowie einer hydrophilen Kontaktlinse oder
+
+b) zwei formstabilen Kontaktlinsen,
 
 3. im Rahmen der Kontrollarbeiten und Dokumentationsarbeiten eine Kalkulation sowie eine Dokumentation erstellen.
 
@@ -102,9 +244,19 @@ In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prü
 
 1. Durchführen einer Binokularprüfung sowie einer Nahglasbestimmung, Ergebnisse bewerten und dokumentieren,
 
-2. Durchführen, Dokumentieren und Beurteilen von optometrischen Untersuchungen, bestehend aus a)einer automatischen Gesichtsfeldmessung oder einem Test zum Dämmerungssehen,b)einer Tonometrie oder einer Messung der Baulänge eines Auges sowiec)einem Test zum Kontrastsehen oder einem Test zum Farbensehen, einer automatischen Gesichtsfeldmessung oder einem Test zum Dämmerungssehen, einer Tonometrie oder einer Messung der Baulänge eines Auges sowie einem Test zum Kontrastsehen oder einem Test zum Farbensehen,
+2. Durchführen, Dokumentieren und Beurteilen von optometrischen Untersuchungen, bestehend aus
 
-3. im Rahmen der Organisation für die Fertigung einer Korrektionsbrille, einer Sondersehhilfe oder einer Bildschirmarbeitsplatzbrille: a)Festlegen und Dokumentieren der Korrektionswirkungen und Anpassparameter für eine Fertigungsanweisung sowieb)Überprüfen und Bewerten eines Fertigungsergebnisses. Festlegen und Dokumentieren der Korrektionswirkungen und Anpassparameter für eine Fertigungsanweisung sowie Überprüfen und Bewerten eines Fertigungsergebnisses.
+a) einer automatischen Gesichtsfeldmessung oder einem Test zum Dämmerungssehen,
+
+b) einer Tonometrie oder einer Messung der Baulänge eines Auges sowie
+
+c) einem Test zum Kontrastsehen oder einem Test zum Farbensehen,
+
+3. im Rahmen der Organisation für die Fertigung einer Korrektionsbrille, einer Sondersehhilfe oder einer Bildschirmarbeitsplatzbrille:
+
+a) Festlegen und Dokumentieren der Korrektionswirkungen und Anpassparameter für eine Fertigungsanweisung sowie
+
+b) Überprüfen und Bewerten eines Fertigungsergebnisses.
 
 (3) Für die Bearbeitung der Situationsaufgabe stehen dem Prüfling 1,5 Stunden zur Verfügung.
 
@@ -144,9 +296,67 @@ In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prü
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Augenoptiker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden berufsbezogenen Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine ergebnisorientierte Gesprächsführung,b)Beschreiben der Vorgehensweise zur Feststellung und Korrektion optischer Ursachen von verminderter Sehleistung bei aa)augenoptischen Anamnesen,bb)Sehschärfenbestimmungen,cc)Eingangstesten,dd)Refraktionsbestimmungen sowieee)Binokularprüfungen,c)Ergebnisse aus den Tätigkeiten nach Buchstabe b bewerten, jeweils auch bei verminderter Sehleistung trotz Korrektion,d)allgemeine Gegebenheiten, okuläre anatomische Gegebenheiten sowie physiologische Gegebenheiten beschreiben und bewerten,e)folgende Veränderungen am visuellen System und deren Auswirkungen beschreiben, aa)entwicklungsbedingte,bb)altersabhängige,cc)systemisch bedingte sowiedd)pathologische,f)augenoptische Teste und Untersuchungen des vorderen und des hinteren Augenabschnitts sowie des visuellen Systems, jeweils zur Feststellung von Auffälligkeiten, beschreiben und erläutern,g)Risikofaktoren für Augenerkrankungen beschreiben und erläutern,h)Ergebnisse der vorstehenden Handlungsschritte, insbesondere Ergebnisse automatisierter optometrischer Verfahren, dokumentieren, analysieren und bewerten, daraus Anforderungen für die Umsetzung ableiten sowie in kundengerechter Sprache unter Berücksichtigung der rechtlichen Rahmenbedingungen kommunizieren,i)Korrektionswerte festlegen sowiej)Notwendigkeit einer Verweisung an eine Ärztin oder einen Arzt beurteilen, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine ergebnisorientierte Gesprächsführung, Beschreiben der Vorgehensweise zur Feststellung und Korrektion optischer Ursachen von verminderter Sehleistung bei aa)augenoptischen Anamnesen,bb)Sehschärfenbestimmungen,cc)Eingangstesten,dd)Refraktionsbestimmungen sowieee)Binokularprüfungen, augenoptischen Anamnesen, Sehschärfenbestimmungen, Eingangstesten, Refraktionsbestimmungen sowie Binokularprüfungen, Ergebnisse aus den Tätigkeiten nach Buchstabe b bewerten, jeweils auch bei verminderter Sehleistung trotz Korrektion, allgemeine Gegebenheiten, okuläre anatomische Gegebenheiten sowie physiologische Gegebenheiten beschreiben und bewerten, folgende Veränderungen am visuellen System und deren Auswirkungen beschreiben, aa)entwicklungsbedingte,bb)altersabhängige,cc)systemisch bedingte sowiedd)pathologische, entwicklungsbedingte, altersabhängige, systemisch bedingte sowie pathologische, augenoptische Teste und Untersuchungen des vorderen und des hinteren Augenabschnitts sowie des visuellen Systems, jeweils zur Feststellung von Auffälligkeiten, beschreiben und erläutern, Risikofaktoren für Augenerkrankungen beschreiben und erläutern, Ergebnisse der vorstehenden Handlungsschritte, insbesondere Ergebnisse automatisierter optometrischer Verfahren, dokumentieren, analysieren und bewerten, daraus Anforderungen für die Umsetzung ableiten sowie in kundengerechter Sprache unter Berücksichtigung der rechtlichen Rahmenbedingungen kommunizieren, Korrektionswerte festlegen sowie Notwendigkeit einer Verweisung an eine Ärztin oder einen Arzt beurteilen,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen sowie Leistungen vereinbaren, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie des Stands der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Produkten, Maschinen, Werkzeugen, Geräten sowie Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Folgen ableiten,c)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung der Rechtsvorschriften und Qualität der Leistungen, darauf aufbauend Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten,d)Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie anatomische Gegebenheiten, gesundheitliche Gegebenheiten, ästhetische Gesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen,e)Handlungsempfehlungen für die weitere Vorgehensweise geben und dokumentieren, insbesondere im Hinblick auf aa)die Maßnahmen zur Korrektion von Refraktionsfehlern sowiebb)die Vermeidung, Linderung oder Abklärung von Sehstörungen,f)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und diese zu Angebotspaketen zusammenfassen, Angebotsunterlagen vorbereiten sowie Angebote erstellen,g)Dienstleistungspreise und Produktpreise erläutern sowieh)Leistungen unter Berücksichtigung vorab kalkulierter Preise vereinbaren. Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Produkten, Maschinen, Werkzeugen, Geräten sowie Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Folgen ableiten, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung der Rechtsvorschriften und Qualität der Leistungen, darauf aufbauend Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten, Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie anatomische Gegebenheiten, gesundheitliche Gegebenheiten, ästhetische Gesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen, Handlungsempfehlungen für die weitere Vorgehensweise geben und dokumentieren, insbesondere im Hinblick auf aa)die Maßnahmen zur Korrektion von Refraktionsfehlern sowiebb)die Vermeidung, Linderung oder Abklärung von Sehstörungen, die Maßnahmen zur Korrektion von Refraktionsfehlern sowie die Vermeidung, Linderung oder Abklärung von Sehstörungen, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und diese zu Angebotspaketen zusammenfassen, Angebotsunterlagen vorbereiten sowie Angebote erstellen, Dienstleistungspreise und Produktpreise erläutern sowie Leistungen unter Berücksichtigung vorab kalkulierter Preise vereinbaren.
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine ergebnisorientierte Gesprächsführung,
+
+b) Beschreiben der Vorgehensweise zur Feststellung und Korrektion optischer Ursachen von verminderter Sehleistung bei
+
+aa) augenoptischen Anamnesen,
+
+bb) Sehschärfenbestimmungen,
+
+cc) Eingangstesten,
+
+dd) Refraktionsbestimmungen sowie
+
+ee) Binokularprüfungen,
+
+c) Ergebnisse aus den Tätigkeiten nach Buchstabe b bewerten, jeweils auch bei verminderter Sehleistung trotz Korrektion,
+
+d) allgemeine Gegebenheiten, okuläre anatomische Gegebenheiten sowie physiologische Gegebenheiten beschreiben und bewerten,
+
+e) folgende Veränderungen am visuellen System und deren Auswirkungen beschreiben,
+
+aa) entwicklungsbedingte,
+
+bb) altersabhängige,
+
+cc) systemisch bedingte sowie
+
+dd) pathologische,
+
+f) augenoptische Teste und Untersuchungen des vorderen und des hinteren Augenabschnitts sowie des visuellen Systems, jeweils zur Feststellung von Auffälligkeiten, beschreiben und erläutern,
+
+g) Risikofaktoren für Augenerkrankungen beschreiben und erläutern,
+
+h) Ergebnisse der vorstehenden Handlungsschritte, insbesondere Ergebnisse automatisierter optometrischer Verfahren, dokumentieren, analysieren und bewerten, daraus Anforderungen für die Umsetzung ableiten sowie in kundengerechter Sprache unter Berücksichtigung der rechtlichen Rahmenbedingungen kommunizieren,
+
+i) Korrektionswerte festlegen sowie
+
+j) Notwendigkeit einer Verweisung an eine Ärztin oder einen Arzt beurteilen,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen sowie Leistungen vereinbaren, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie des Stands der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Produkten, Maschinen, Werkzeugen, Geräten sowie Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken sowie Haftungsrisiken bewerten und Folgen ableiten,
+
+c) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung der Rechtsvorschriften und Qualität der Leistungen, darauf aufbauend Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten,
+
+d) Vorteile und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie anatomische Gegebenheiten, gesundheitliche Gegebenheiten, ästhetische Gesichtspunkte, rechtliche Gesichtspunkte sowie sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen,
+
+e) Handlungsempfehlungen für die weitere Vorgehensweise geben und dokumentieren, insbesondere im Hinblick auf
+
+aa) die Maßnahmen zur Korrektion von Refraktionsfehlern sowie
+
+bb) die Vermeidung, Linderung oder Abklärung von Sehstörungen,
+
+f) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und diese zu Angebotspaketen zusammenfassen, Angebotsunterlagen vorbereiten sowie Angebote erstellen,
+
+g) Dienstleistungspreise und Produktpreise erläutern sowie
+
+h) Leistungen unter Berücksichtigung vorab kalkulierter Preise vereinbaren.
 
 ### § 11 — Handlungsfeld „Leistungen eines Betriebs im Augenoptiker-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -154,11 +364,79 @@ In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prü
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Augenoptiker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden berufsbezogenen Qualifikationen:
 
-1. die Leistungserbringung vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungsverfahren, Instandsetzungsverfahren, Messverfahren und Prüfverfahren, den Einsatz von Personal, Material, Produkten, Geräten, Maschinen und Werkzeugen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowiec)Handhabungshinweise und Informationen sowohl für Materialien als auch für Produkte leistungsbezogen auswerten und erläutern sowie Eigenschaften der Materialien erläutern, Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungsverfahren, Instandsetzungsverfahren, Messverfahren und Prüfverfahren, den Einsatz von Personal, Material, Produkten, Geräten, Maschinen und Werkzeugen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowie Handhabungshinweise und Informationen sowohl für Materialien als auch für Produkte leistungsbezogen auswerten und erläutern sowie Eigenschaften der Materialien erläutern,
+1. die Leistungserbringung vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie den Stand der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,c)Fehler und Mängel in der Leistungserbringung erkennen, erläutern sowie Maßnahmen zu deren Beseitigung ableiten,d)Wirkungsweise von Korrektionsmitteln erklären,e)Vorgehensweise zur Versorgung mit Korrektionsbrillen beschreiben, insbesondere in Bezug auf aa)die Sehschärfe,bb)die Korrektionswirkung,cc)die Zentrierdaten,dd)die Fertigungsgenauigkeit sowieee)die Toleranzen,f)Vorgehensweise bei der Durchführung der Funktionsprüfungen der Korrektionsbrille und die Bewertung der Funktionskontrollen beschreiben,g)Fertigungsverfahren der Korrektionsbrille sowie Vorgehensweise bei der Endanpassung beschreiben,h)Vorgehensweise zur Versorgung mit Kontaktlinsen beschreiben,i)Vorgehensweise bei der Kontaktlinsenanpassung beschreiben, insbesondere in Bezug auf aa)die Sehschärfe,bb)die Korrektionswirkung,cc)die anatomischen Gegebenheiten,dd)die physiologischen Gegebenheiten sowieee)die Messdaten,j)Vorgehensweise bei der Funktionskontrolle der Kontaktlinsen beschreiben,k)Abgabe der Kontaktlinsen und regelmäßige Funktionskontrollen beschreiben, dabei aa)die Nachbearbeitung von Kontaktlinsen berücksichtigen sowiebb)die Einweisung in Handhabung und Pflege sowie die Wirkungsweise von Kontaktlinsenpflegemitteln erläutern sowiel)Vorgehensweise zur Versorgung mit Sondersehhilfen erläutern, berufsbezogene Rechtsvorschriften und technische Normen sowie den Stand der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und zur Gefahrenbeseitigung erläutern sowie Folgen ableiten, Fehler und Mängel in der Leistungserbringung erkennen, erläutern sowie Maßnahmen zu deren Beseitigung ableiten, Wirkungsweise von Korrektionsmitteln erklären, Vorgehensweise zur Versorgung mit Korrektionsbrillen beschreiben, insbesondere in Bezug auf aa)die Sehschärfe,bb)die Korrektionswirkung,cc)die Zentrierdaten,dd)die Fertigungsgenauigkeit sowieee)die Toleranzen, die Sehschärfe, die Korrektionswirkung, die Zentrierdaten, die Fertigungsgenauigkeit sowie die Toleranzen, Vorgehensweise bei der Durchführung der Funktionsprüfungen der Korrektionsbrille und die Bewertung der Funktionskontrollen beschreiben, Fertigungsverfahren der Korrektionsbrille sowie Vorgehensweise bei der Endanpassung beschreiben, Vorgehensweise zur Versorgung mit Kontaktlinsen beschreiben, Vorgehensweise bei der Kontaktlinsenanpassung beschreiben, insbesondere in Bezug auf aa)die Sehschärfe,bb)die Korrektionswirkung,cc)die anatomischen Gegebenheiten,dd)die physiologischen Gegebenheiten sowieee)die Messdaten, die Sehschärfe, die Korrektionswirkung, die anatomischen Gegebenheiten, die physiologischen Gegebenheiten sowie die Messdaten, Vorgehensweise bei der Funktionskontrolle der Kontaktlinsen beschreiben, Abgabe der Kontaktlinsen und regelmäßige Funktionskontrollen beschreiben, dabei aa)die Nachbearbeitung von Kontaktlinsen berücksichtigen sowiebb)die Einweisung in Handhabung und Pflege sowie die Wirkungsweise von Kontaktlinsenpflegemitteln erläutern sowie die Nachbearbeitung von Kontaktlinsen berücksichtigen sowie die Einweisung in Handhabung und Pflege sowie die Wirkungsweise von Kontaktlinsenpflegemitteln erläutern sowie Vorgehensweise zur Versorgung mit Sondersehhilfen erläutern,
+a) Methoden der Arbeitsplanung und Arbeitsorganisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungsverfahren, Instandsetzungsverfahren, Messverfahren und Prüfverfahren, den Einsatz von Personal, Material, Produkten, Geräten, Maschinen und Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise bei Übergabe der Leistung und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern,e)Leistungen gegenüber der Kundin oder dem Kunden sowie anderen Kostenträgern abrechnen,f)Möglichkeiten des Aufbaus und Erhalts von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowieg)Serviceleistungen anlässlich der Übergabe, insbesondere laufende Funktionskontrollen, erläutern. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise bei Übergabe der Leistung und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern, Leistungen gegenüber der Kundin oder dem Kunden sowie anderen Kostenträgern abrechnen, Möglichkeiten des Aufbaus und Erhalts von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe, insbesondere laufende Funktionskontrollen, erläutern.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowie
+
+c) Handhabungshinweise und Informationen sowohl für Materialien als auch für Produkte leistungsbezogen auswerten und erläutern sowie Eigenschaften der Materialien erläutern,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie den Stand der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,
+
+c) Fehler und Mängel in der Leistungserbringung erkennen, erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+d) Wirkungsweise von Korrektionsmitteln erklären,
+
+e) Vorgehensweise zur Versorgung mit Korrektionsbrillen beschreiben, insbesondere in Bezug auf
+
+aa) die Sehschärfe,
+
+bb) die Korrektionswirkung,
+
+cc) die Zentrierdaten,
+
+dd) die Fertigungsgenauigkeit sowie
+
+ee) die Toleranzen,
+
+f) Vorgehensweise bei der Durchführung der Funktionsprüfungen der Korrektionsbrille und die Bewertung der Funktionskontrollen beschreiben,
+
+g) Fertigungsverfahren der Korrektionsbrille sowie Vorgehensweise bei der Endanpassung beschreiben,
+
+h) Vorgehensweise zur Versorgung mit Kontaktlinsen beschreiben,
+
+i) Vorgehensweise bei der Kontaktlinsenanpassung beschreiben, insbesondere in Bezug auf
+
+aa) die Sehschärfe,
+
+bb) die Korrektionswirkung,
+
+cc) die anatomischen Gegebenheiten,
+
+dd) die physiologischen Gegebenheiten sowie
+
+ee) die Messdaten,
+
+j) Vorgehensweise bei der Funktionskontrolle der Kontaktlinsen beschreiben,
+
+k) Abgabe der Kontaktlinsen und regelmäßige Funktionskontrollen beschreiben, dabei
+
+aa) die Nachbearbeitung von Kontaktlinsen berücksichtigen sowie
+
+bb) die Einweisung in Handhabung und Pflege sowie die Wirkungsweise von Kontaktlinsenpflegemitteln erläutern sowie
+
+l) Vorgehensweise zur Versorgung mit Sondersehhilfen erläutern,
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise bei Übergabe der Leistung und Information der Kundinnen und Kunden über Handhabung, Pflege und Wartung erläutern,
+
+e) Leistungen gegenüber der Kundin oder dem Kunden sowie anderen Kostenträgern abrechnen,
+
+f) Möglichkeiten des Aufbaus und Erhalts von Kundenzufriedenheit sowie der Kundenbindung erläutern und beurteilen sowie
+
+g) Serviceleistungen anlässlich der Übergabe, insbesondere laufende Funktionskontrollen, erläutern.
 
 ### § 12 — Handlungsfeld „Einen Betrieb im Augenoptiker-Handwerk führen und organisieren“
 
@@ -166,15 +444,71 @@ In den Teilen I und II der Meisterprüfung im Augenoptiker-Handwerk hat der Prü
 
 (2) Das Handlungsfeld „Einen Betrieb im Augenoptiker-Handwerk führen und organisieren“ besteht aus folgenden berufsbezogenen Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)Nachkalkulation durchführen und Konsequenzen daraus ableiten,c)betriebliche Kostenstrukturen überprüfen,d)betriebliche Kennzahlen ermitteln und vergleichen,e)Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten,f)Personalkosten, Materialkosten und Gerätekosten, jeweils für standardisierte Leistungen, kalkulieren sowieg)Preise für standardisierte Leistungen ermitteln und anpassen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, Nachkalkulation durchführen und Konsequenzen daraus ableiten, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten, Personalkosten, Materialkosten und Gerätekosten, jeweils für standardisierte Leistungen, kalkulieren sowie Preise für standardisierte Leistungen ermitteln und anpassen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und Kundenpflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,c)ein Betriebskonzept entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung und Gesichtspunkten der Qualitätssicherung,d)Informationen über Produkte des Betriebs sowie das Leistungsspektrum des Betriebs erstellen sowiee)Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln, ein Betriebskonzept entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung und Gesichtspunkten der Qualitätssicherung, Informationen über Produkte des Betriebs sowie das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)medizinproduktbezogene Vorgaben erläutern, insbesondere Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte und Materialien, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie medizinproduktbezogene Vorgaben erläutern, insbesondere Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte und Materialien,
+b) Nachkalkulation durchführen und Konsequenzen daraus ableiten,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln sowiee)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Augenoptiker-Handwerk, planen, Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln sowie Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Augenoptiker-Handwerk, planen,
+c) betriebliche Kostenstrukturen überprüfen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern sowie Konsequenzen aus dem Ergebnis ableiten,b)Ausstattung des Betriebs, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstofflagerung, ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte, logistischer Gesichtspunkte sowie hygienischer Gesichtspunkte, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie hygienischer Gesichtspunkte, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten sowie Maschinen planen,e)Betriebsabläufe, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten sowie Maschinen, planen sowie verbessern sowief)Lagerhaltung, insbesondere unter Berücksichtigung von Raumklima, Verfallsdaten sowie hygienischen Gesichtspunkten, planen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern sowie Konsequenzen aus dem Ergebnis ableiten, Ausstattung des Betriebs, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstofflagerung, ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte, logistischer Gesichtspunkte sowie hygienischer Gesichtspunkte, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie hygienischer Gesichtspunkte, planen und begründen, Instandhaltung von Werkzeugen, Geräten sowie Maschinen planen, Betriebsabläufe, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten sowie Maschinen, planen sowie verbessern sowie Lagerhaltung, insbesondere unter Berücksichtigung von Raumklima, Verfallsdaten sowie hygienischen Gesichtspunkten, planen.
+d) betriebliche Kennzahlen ermitteln und vergleichen,
+
+e) Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten,
+
+f) Personalkosten, Materialkosten und Gerätekosten, jeweils für standardisierte Leistungen, kalkulieren sowie
+
+g) Preise für standardisierte Leistungen ermitteln und anpassen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und Kundenpflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,
+
+c) ein Betriebskonzept entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung und Gesichtspunkten der Qualitätssicherung,
+
+d) Informationen über Produkte des Betriebs sowie das Leistungsspektrum des Betriebs erstellen sowie
+
+e) Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) medizinproduktbezogene Vorgaben erläutern, insbesondere Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte und Materialien,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln sowie
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Augenoptiker-Handwerk, planen,
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern sowie Konsequenzen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebs, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstofflagerung, ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte, logistischer Gesichtspunkte sowie hygienischer Gesichtspunkte, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie hygienischer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten sowie Maschinen planen,
+
+e) Betriebsabläufe, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten sowie Maschinen, planen sowie verbessern sowie
+
+f) Lagerhaltung, insbesondere unter Berücksichtigung von Raumklima, Verfallsdaten sowie hygienischen Gesichtspunkten, planen.
 
 ### § 13 — Gewichtung, Bestehen der Prüfung in Teil II
 

@@ -1,5 +1,4 @@
-# Verordnung über die pauschale Erstattung von Ausgaben der Träger der
-Rentenversicherung für Leistungen zur Rehabilitation
+# Verordnung über die pauschale Erstattung von Ausgaben der Träger der Rentenversicherung für Leistungen zur Rehabilitation
 
 **Abkürzung:** RehaErstV
 **Ausfertigungsdatum:** 1992-12-03
@@ -21,8 +20,7 @@ Auf Grund des § 226 Abs. 2 des Sechsten Buches Sozialgesetzbuch, der durch Arti
 
 (4) Der Zahlungsausgleich zwischen der Deutschen Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung und der allgemeinen Rentenversicherung wird von der Deutschen Rentenversicherung Bund durchgeführt.
 
-### § 2 — Aufteilung der Ausgaben für Leistungen zur
-Teilhabe
+### § 2 — Aufteilung der Ausgaben für Leistungen zur Teilhabe
 
 (1) Die auf die knappschaftliche Rentenversicherung und die allgemeine Rentenversicherung entfallenden Ausgaben für Leistungen zur Teilhabe werden nach den Anteilen an den Rentenanwartschaften der Versicherten aufgeteilt, die auf die knappschaftliche Rentenversicherung und die allgemeine Rentenversicherung entfallen.
 

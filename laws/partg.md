@@ -2,7 +2,8 @@
 
 **Abkürzung:** PartG
 **Ausfertigungsdatum:** 1967-07-24
-**Stand:** Neugefasst durch Bek. v. 31.1.1994 I 149;
+**Stand:** zuletzt geändert durch Art. 1 G v. 27.2.2024 I Nr. 70
+**Hinweis:** Neugefasst durch Bek. v. 31.1.1994 I 149;; Änderung durch Art 1 G v. 10.7.2018 I 1116 ist gem. BVerfGE v. 24.1.2023 I Nr. 43 - 2 BvF 2/18 - mit Art. 21 Abs. 1 Satz 1 GG unvereinbar und nichtig
 
 ---
 
@@ -94,6 +95,8 @@ Die Partei kann unter ihrem Namen klagen und verklagt werden. Das gleiche gilt f
 
 3. Auflösung der Partei oder eines Landesverbandes
 
+mitzuteilen. Änderungen zu Satz 1 Nr. 1 und 2 sind bis zum 31. Dezember des jeweiligen Kalenderjahres anzuzeigen. Die Unterlagen können beim Bundeswahlleiter von jedermann eingesehen werden. Abschriften dieser Unterlagen sind auf Anforderung gebührenfrei zu erteilen.
+
 (4) Bei Parteien, deren Organisation sich auf das Gebiet eines Landes beschränkt (Landesparteien), gelten die in diesem Gesetz für die Partei getroffenen Regelungen für den Landesverband.
 
 ### § 7 — Gliederung
@@ -120,6 +123,8 @@ Die Partei kann unter ihrem Namen klagen und verklagt werden. Das gleiche gilt f
 
 4. als hybride Versammlung, bei der mehrere Teilversammlungen an verschiedenen Versammlungsorten, an denen die Mitglieder physisch anwesend sind, virtuell miteinander verbunden werden.
 
+Die Form des Parteitags wird durch den Vorstand bestimmt, soweit die Satzung nichts anderes bestimmt.
+
 (2) Vorstandsmitglieder, Mitglieder anderer Organe des Gebietsverbandes sowie Angehörige des in § 11 Abs. 2 genannten Personenkreises können einer Vertreterversammlung kraft Satzung angehören, dürfen aber in diesem Fall nur bis zu einem Fünftel der satzungsmäßigen Gesamtzahl der Versammlungsmitglieder mit Stimmrecht ausgestattet sein.
 
 (3) Der Parteitag beschließt im Rahmen der Zuständigkeiten des Gebietsverbandes innerhalb der Partei über die Parteiprogramme, die Satzung, die Beitragsordnung, die Schiedsgerichtsordnung, die Auflösung sowie die Verschmelzung mit anderen Parteien.
@@ -141,6 +146,8 @@ Die Partei kann unter ihrem Namen klagen und verklagt werden. Das gleiche gilt f
 2. die Gründe, die zu Ordnungsmaßnahmen berechtigen,
 
 3. die Parteiorgane, die Ordnungsmaßnahmen anordnen können.
+
+Im Falle der Enthebung von Parteiämtern oder der Aberkennung der Fähigkeit zu ihrer Bekleidung ist der Beschluß zu begründen.
 
 (4) Ein Mitglied kann nur dann aus der Partei ausgeschlossen werden, wenn es vorsätzlich gegen die Satzung oder erheblich gegen Grundsätze oder Ordnung der Partei verstößt und ihr damit schweren Schaden zufügt.
 
@@ -190,6 +197,8 @@ Die Zusammensetzung einer Vertreterversammlung oder eines sonstigen Organs, das 
 
 2. welche Kommunikationsmittel dabei eingesetzt werden.
 
+Dies gilt nicht, soweit die Satzung etwas anderes bestimmt.
+
 (3) Das Antragsrecht ist so zu gestalten, daß eine demokratische Willensbildung gewährleistet bleibt, insbesondere auch Minderheiten ihre Vorschläge ausreichend zur Erörterung bringen können. In den Versammlungen höherer Gebietsverbände ist mindestens den Vertretern der Gebietsverbände der beiden nächstniedrigen Stufen ein Antragsrecht einzuräumen. Bei Wahlen und Abstimmungen ist eine Bindung an Beschlüsse anderer Organe unzulässig.
 
 ### § 16 — Maßnahmen gegen Gebietsverbände
@@ -225,6 +234,8 @@ Die Aufstellung von Bewerbern für Wahlen zu Volksvertretungen muß in geheimer 
 2. 0,83 Euro für jede für sie in einem Wahl- oder Stimmkreis abgegebene gültige Stimme, wenn in einem Land eine Liste für diese Partei nicht zugelassen war, und
 
 3. 0,45 Euro für jeden Euro, den sie als Zuwendung (eingezahlter Mitglieds- oder Mandatsträgerbeitrag oder rechtmäßig erlangte Spende) erhalten haben; dabei werden nur Zuwendungen bis zu 3 300 Euro je natürliche Person berücksichtigt.
+
+Die Parteien erhalten abweichend von den Nummern 1 und 2 für die von ihnen jeweils erzielten bis zu vier Millionen gültigen Stimmen 1 Euro je Stimme. Die in Satz 1 Nummer 1 und 2 sowie in Satz 2 genannten Beträge erhöhen sich ab dem Jahr 2017 entsprechend Absatz 2 Satz 2 bis 5.
 
 (4) Anspruch auf staatliche Mittel gemäß Absatz 3 Nr. 1 und 3 haben Parteien, die nach dem endgültigen Wahlergebnis der jeweils letzten Europa- oder Bundestagswahl mindestens 0,5 vom Hundert oder einer Landtagswahl 1,0 vom Hundert der für die Listen abgegebenen gültigen Stimmen erreicht haben; für Zahlungen nach Absatz 3 Satz 1 Nr. 1 und Satz 2 muss die Partei diese Voraussetzungen bei der jeweiligen Wahl erfüllen. Anspruch auf die staatlichen Mittel gemäß Absatz 3 Nr. 2 haben Parteien, die nach dem endgültigen Wahlergebnis 10 vom Hundert der in einem Wahl- oder Stimmkreis abgegebenen gültigen Stimmen erreicht haben. Die Sätze 1 und 2 gelten nicht für Parteien nationaler Minderheiten.
 
@@ -264,8 +275,7 @@ Die Aufstellung von Bewerbern für Wahlen zu Volksvertretungen muß in geheimer 
 
 (3) § 19a Abs. 6 gilt entsprechend.
 
-### § 21 — Bereitstellung von Bundesmitteln und Auszahlungsverfahren sowie
-Prüfung durch den Bundesrechnungshof
+### § 21 — Bereitstellung von Bundesmitteln und Auszahlungsverfahren sowie Prüfung durch den Bundesrechnungshof
 
 (1) Die Mittel nach den §§ 18 und 20 werden im Falle des § 19a Abs. 6 Satz 1 von den Ländern, im übrigen vom Bund durch den Präsidenten des Deutschen Bundestages an die Parteien ausgezahlt. Der Präsident des Deutschen Bundestages teilt den Ländern die auf die Landesverbände der Parteien entfallenden Beträge verbindlich mit.
 
@@ -349,7 +359,21 @@ Die Bundesverbände der Parteien haben für einen angemessenen Finanzausgleich f
 
 1. Personalausgaben,
 
-2. Sachausgabena)des laufenden Geschäftsbetriebes,b)für allgemeine politische Arbeit,c)für Wahlkämpfe,d)für die Vermögensverwaltung einschließlich sich hieraus ergebender Zinsen,e)sonstige Zinsen,f)Ausgaben im Rahmen einer Unternehmenstätigkeit,g)sonstige Ausgaben, des laufenden Geschäftsbetriebes, für allgemeine politische Arbeit, für Wahlkämpfe, für die Vermögensverwaltung einschließlich sich hieraus ergebender Zinsen, sonstige Zinsen, Ausgaben im Rahmen einer Unternehmenstätigkeit, sonstige Ausgaben,
+2. Sachausgaben
+
+a) des laufenden Geschäftsbetriebes,
+
+b) für allgemeine politische Arbeit,
+
+c) für Wahlkämpfe,
+
+d) für die Vermögensverwaltung einschließlich sich hieraus ergebender Zinsen,
+
+e) sonstige Zinsen,
+
+f) Ausgaben im Rahmen einer Unternehmenstätigkeit,
+
+g) sonstige Ausgaben,
 
 3. Zuschüsse an Gliederungen und
 
@@ -357,9 +381,55 @@ Die Bundesverbände der Parteien haben für einen angemessenen Finanzausgleich f
 
 (6) Die Vermögensbilanz umfasst:
 
-1. Besitzposten:A.Anlagevermögen:I.Sachanlagen:1.Haus- und Grundvermögen,2.Geschäftsstellenausstattung,II.Finanzanlagen:1.Beteiligungen an Unternehmen,2.sonstige Finanzanlagen;B.Umlaufvermögen:I.Forderungen an Gliederungen,II.Forderungen aus der staatlichen Teilfinanzierung,III.Geldbestände,IV.sonstige Vermögensgegenstände;C.Gesamtbesitzposten (Summe aus A und B); Anlagevermögen:I.Sachanlagen:1.Haus- und Grundvermögen,2.Geschäftsstellenausstattung,II.Finanzanlagen:1.Beteiligungen an Unternehmen,2.sonstige Finanzanlagen; Sachanlagen:1.Haus- und Grundvermögen,2.Geschäftsstellenausstattung, Haus- und Grundvermögen, Geschäftsstellenausstattung, Finanzanlagen:1.Beteiligungen an Unternehmen,2.sonstige Finanzanlagen; Beteiligungen an Unternehmen, sonstige Finanzanlagen; Umlaufvermögen:I.Forderungen an Gliederungen,II.Forderungen aus der staatlichen Teilfinanzierung,III.Geldbestände,IV.sonstige Vermögensgegenstände; Forderungen an Gliederungen, Forderungen aus der staatlichen Teilfinanzierung, Geldbestände, sonstige Vermögensgegenstände; Gesamtbesitzposten (Summe aus A und B);
+1. Besitzposten:
 
-2. Schuldposten:A.Rückstellungen:I.Pensionsverpflichtungen,II.sonstige Rückstellungen;B.Verbindlichkeiten:I.Verbindlichkeiten gegenüber Gliederungen,II.Rückzahlungsverpflichtungen aus der staatlichen Teilfinanzierung,III.Verbindlichkeiten gegenüber Kreditinstituten,IV.Verbindlichkeiten gegenüber sonstigen Darlehensgebern,V.sonstige Verbindlichkeiten;C.Gesamte Schuldposten (Summe von A und B); Rückstellungen:I.Pensionsverpflichtungen,II.sonstige Rückstellungen; Pensionsverpflichtungen, sonstige Rückstellungen; Verbindlichkeiten:I.Verbindlichkeiten gegenüber Gliederungen,II.Rückzahlungsverpflichtungen aus der staatlichen Teilfinanzierung,III.Verbindlichkeiten gegenüber Kreditinstituten,IV.Verbindlichkeiten gegenüber sonstigen Darlehensgebern,V.sonstige Verbindlichkeiten; Verbindlichkeiten gegenüber Gliederungen, Rückzahlungsverpflichtungen aus der staatlichen Teilfinanzierung, Verbindlichkeiten gegenüber Kreditinstituten, Verbindlichkeiten gegenüber sonstigen Darlehensgebern, sonstige Verbindlichkeiten; Gesamte Schuldposten (Summe von A und B);
+A. Anlagevermögen:
+
+I. Sachanlagen:
+
+1. Haus- und Grundvermögen,
+
+2. Geschäftsstellenausstattung,
+
+II. Finanzanlagen:
+
+1. Beteiligungen an Unternehmen,
+
+2. sonstige Finanzanlagen;
+
+B. Umlaufvermögen:
+
+I. Forderungen an Gliederungen,
+
+II. Forderungen aus der staatlichen Teilfinanzierung,
+
+III. Geldbestände,
+
+IV. sonstige Vermögensgegenstände;
+
+C. Gesamtbesitzposten (Summe aus A und B);
+
+2. Schuldposten:
+
+A. Rückstellungen:
+
+I. Pensionsverpflichtungen,
+
+II. sonstige Rückstellungen;
+
+B. Verbindlichkeiten:
+
+I. Verbindlichkeiten gegenüber Gliederungen,
+
+II. Rückzahlungsverpflichtungen aus der staatlichen Teilfinanzierung,
+
+III. Verbindlichkeiten gegenüber Kreditinstituten,
+
+IV. Verbindlichkeiten gegenüber sonstigen Darlehensgebern,
+
+V. sonstige Verbindlichkeiten;
+
+C. Gesamte Schuldposten (Summe von A und B);
 
 3. Reinvermögen (positiv oder negativ).
 
@@ -381,6 +451,8 @@ Die Bundesverbände der Parteien haben für einen angemessenen Finanzausgleich f
 
 3. der Art des Sponsorings
 
+zu verzeichnen.
+
 (9) Dem Rechenschaftsbericht ist eine Zusammenfassung voranzustellen:
 
 1. Einnahmen der Gesamtpartei gemäß Absatz 4 Nr. 1 bis 9 und deren Summe,
@@ -396,6 +468,8 @@ Die Bundesverbände der Parteien haben für einen angemessenen Finanzausgleich f
 6. Reinvermögen der Gesamtpartei (positiv oder negativ),
 
 7. Gesamteinnahmen, Gesamtausgaben, Überschüsse oder Defizite sowie Reinvermögen der drei Gliederungsebenen Bundesverband, Landesverbände und der ihnen nachgeordneten Gebietsverbände.
+
+Neben den absoluten Beträgen zu den Nummern 1 und 2 ist der Vomhundertsatz der Einnahmensumme nach Nummer 1 und der Ausgabensumme nach Nummer 2 auszuweisen. Zum Vergleich sind die Vorjahresbeträge anzugeben.
 
 (10) Die Anzahl der Mitglieder zum 31. Dezember des Rechnungsjahres ist zu verzeichnen.
 
@@ -413,7 +487,13 @@ Die Bundesverbände der Parteien haben für einen angemessenen Finanzausgleich f
 
 2. Spenden von politischen Stiftungen, Körperschaften, Personenvereinigungen und Vermögensmassen, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach der tatsächlichen Geschäftsführung ausschließlich und unmittelbar gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen (§§ 51 bis 68 der Abgabenordnung);
 
-3. Spenden von außerhalb des Geltungsbereiches dieses Gesetzes, es sei denn, dassa)diese Spenden aus dem Vermögen eines Deutschen im Sinne des Grundgesetzes, eines Bürgers der Europäischen Union oder eines Wirtschaftsunternehmens, dessen Anteile sich zu mehr als 50 vom Hundert im Eigentum von Deutschen im Sinne des Grundgesetzes oder eines Bürgers der Europäischen Union befinden oder dessen Hauptsitz in einem Mitgliedstaat der Europäischen Union ist, unmittelbar einer Partei zufließen,b)es sich um Spenden an Parteien nationaler Minderheiten in ihrer angestammten Heimat handelt, die diesen aus Staaten zugewendet werden, die an die Bundesrepublik Deutschland angrenzen und in denen Angehörige ihrer Volkszugehörigkeit leben oderc)es sich um eine Spende eines Ausländers von nicht mehr als 1 000 Euro handelt; diese Spenden aus dem Vermögen eines Deutschen im Sinne des Grundgesetzes, eines Bürgers der Europäischen Union oder eines Wirtschaftsunternehmens, dessen Anteile sich zu mehr als 50 vom Hundert im Eigentum von Deutschen im Sinne des Grundgesetzes oder eines Bürgers der Europäischen Union befinden oder dessen Hauptsitz in einem Mitgliedstaat der Europäischen Union ist, unmittelbar einer Partei zufließen, es sich um Spenden an Parteien nationaler Minderheiten in ihrer angestammten Heimat handelt, die diesen aus Staaten zugewendet werden, die an die Bundesrepublik Deutschland angrenzen und in denen Angehörige ihrer Volkszugehörigkeit leben oder es sich um eine Spende eines Ausländers von nicht mehr als 1 000 Euro handelt;
+3. Spenden von außerhalb des Geltungsbereiches dieses Gesetzes, es sei denn, dass
+
+a) diese Spenden aus dem Vermögen eines Deutschen im Sinne des Grundgesetzes, eines Bürgers der Europäischen Union oder eines Wirtschaftsunternehmens, dessen Anteile sich zu mehr als 50 vom Hundert im Eigentum von Deutschen im Sinne des Grundgesetzes oder eines Bürgers der Europäischen Union befinden oder dessen Hauptsitz in einem Mitgliedstaat der Europäischen Union ist, unmittelbar einer Partei zufließen,
+
+b) es sich um Spenden an Parteien nationaler Minderheiten in ihrer angestammten Heimat handelt, die diesen aus Staaten zugewendet werden, die an die Bundesrepublik Deutschland angrenzen und in denen Angehörige ihrer Volkszugehörigkeit leben oder
+
+c) es sich um eine Spende eines Ausländers von nicht mehr als 1 000 Euro handelt;
 
 4. Spenden von Berufsverbänden, die diesen mit der Maßgabe zugewandt wurden, sie an eine politische Partei weiterzuleiten;
 
@@ -551,6 +631,8 @@ Hat eine Partei Spenden unter Verstoß gegen § 25 Abs. 2 angenommen und nicht g
 
 3. entgegen § 25 Abs. 1 Satz 3 eine Spende nicht weiterleitet,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Nach Satz 1 wird nicht bestraft, wer unter den Voraussetzungen des § 23b Abs. 2 eine Selbstanzeige nach § 23b Abs. 1 für die Partei abgibt oder an der Abgabe mitwirkt.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer als Prüfer oder Gehilfe eines Prüfers über das Ergebnis der Prüfung eines Rechenschaftsberichts unrichtig berichtet, im Prüfungsbericht erhebliche Umstände verschweigt oder einen inhaltlich unrichtigen Bestätigungsvermerk erteilt. Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
 ### § 31e — Bußgeldvorschriften
@@ -565,8 +647,7 @@ Hat eine Partei Spenden unter Verstoß gegen § 25 Abs. 2 angenommen und nicht g
 
 (3) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist der Bundestagspräsident.
 
-## Siebter Abschnitt: Vollzug des Verbots
-verfassungswidriger Parteien
+## Siebter Abschnitt: Vollzug des Verbots verfassungswidriger Parteien
 
 ### § 32 — Vollstreckung
 

@@ -1,5 +1,4 @@
-# Zweites Gesetz zur Änderung
-des Heimgesetzes
+# Zweites Gesetz zur Änderung des Heimgesetzes
 
 **Abkürzung:** HeimGÄndG 2
 **Ausfertigungsdatum:** 1997-02-03

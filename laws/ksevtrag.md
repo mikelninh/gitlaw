@@ -1,5 +1,4 @@
-# Ausführungsgesetz zu dem Vertrag vom 19. November 1990 über
-konventionelle Streitkräfte in Europa (KSE-Vertrag)
+# Ausführungsgesetz zu dem Vertrag vom 19. November 1990 über konventionelle Streitkräfte in Europa (KSE-Vertrag)
 
 **Abkürzung:** KSEVtrAG
 **Ausfertigungsdatum:** 1992-01-24

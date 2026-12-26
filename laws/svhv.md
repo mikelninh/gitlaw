@@ -2,19 +2,21 @@
 
 **Abkürzung:** SVHV
 **Ausfertigungsdatum:** 1977-12-21
-**Stand:** Zuletzt geändert durch Art. 1 V v. 14.7.2021 I 2867
+**Stand:** Zuletzt geändert durch Art. 14 G v. 12.5.2026 I Nr. 137
 
 ---
 
 ### Eingangsformel
 
-Auf Grund des § 78 des Vierten Buches Sozialgesetzbuch (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) sowie, jeweils in Verbindung mit dem eingangs genannten § 78, auf Grund verordnet die Bundesregierung mit Zustimmung des Bundesrates:
+Auf Grund des § 78 des Vierten Buches Sozialgesetzbuch (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) sowie, jeweils in Verbindung mit dem eingangs genannten § 78, auf Grund
 
--
+- des § 368k Abs. 3 Satz 5 und des § 414 Abs. 4 Satz 4 der Reichsversicherungsordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 820-1, veröffentlichten bereinigten Fassung, die durch Artikel II § 1 Nr. 5 und 7 des eingangs genannten Gesetzes neu gefaßt worden sind,
 
--
+- des § 22 Abs. 5 Satz 3 des Gesetzes über eine Altershilfe für Landwirte in der Fassung der Bekanntmachung vom 14. September 1965 (BGBl. I S. 1448), der durch Artikel II § 4 Nr. 4 des eingangs genannten Gesetzes angefügt worden ist, und
 
--
+- des § 56 Abs. 1 Satz 4 des Gesetzes über die Krankenversicherung der Landwirte vom 10. August 1972 (BGBl. I S. 1433), der durch Artikel II § 5 Nr. 3 des eingangs genannten Gesetzes angefügt worden ist,
+
+verordnet die Bundesregierung mit Zustimmung des Bundesrates:
 
 ## Erster Abschnitt: Aufstellung des Haushaltsplans
 
@@ -44,11 +46,11 @@ Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung 
 
 (3) Darüber hinaus sind auf Verlangen der Selbstverwaltungsorgane dem Haushaltsplan insbesondere folgende Anlagen beizufügen:
 
-1.
+1. eine Darstellung der veranschlagten Einnahmen und Ausgaben in einer Gliederung nach Kontenklassen oder in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht)
 
-2.
+2. eine Übersicht über die veranschlagten Verpflichtungsermächtigungen
 
-3.
+3. eine Übersicht über die den Haushalt in Einnahmen und Ausgaben durchlaufenden Posten.
 
 ### § 5 — Bruttoveranschlagung, Vollständigkeit
 
@@ -56,13 +58,13 @@ Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung 
 
 (2) Als Einnahmen und Ausgaben gelten auch
 
-1.
+1. die erfolgsunwirksamen Einnahmen und Ausgaben im Zusammenhang mit dem Verwaltungsvermögen
 
-2.
+2. die erfolgsunwirksamen Einnahmen und Ausgaben im Zusammenhang mit dem Rücklagevermögen, soweit es in Grundstücken, Gebäuden und deren beweglicher Einrichtung angelegt ist
 
-3.
+3. die Einnahmen aus Schuldaufnahmen (Passivzugänge) und die Ausgaben zur Schuldentilgung (Passivabgänge)
 
-4.
+4. die Entnahmen aus dem Vermögen und die Zuführungen zum Vermögen.
 
 (2a) Die Unfallversicherungsträger müssen, sofern sie keinen Investitionshaushalt erstellen, die erfolgsunwirksamen Einnahmen und Ausgaben nach Absatz 2 in einem Soll-Anlagenspiegel veranschlagen. Über die in Absatz 2 genannten Positionen hinaus soll der Soll-Anlagenspiegel Erläuterungen zu den geplanten Investitionen oder deren Veränderungen enthalten.
 
@@ -76,11 +78,11 @@ Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung 
 
 (3) Einer Veranschlagung von Verpflichtungsermächtigungen bedarf es insbesondere nicht
 
-1.
+1. für das Eingehen von Verpflichtungen zur Leistung von Personalausgaben
 
-2.
+2. für den Abschluß von Tarifverträgen sowie Verträgen über die kassenärztliche Versorgung
 
-3.
+3. für die Übernahme von Hypotheken, Grund- und Rentenschulden unter Anrechnung auf den Kaufpreis von Grundstücken.
 
 ### § 7 — Erläuterungen
 
@@ -98,9 +100,13 @@ Ausgaben für Investitionen und Ausgaben aus zweckgebundenen Einnahmen sind übe
 
 (1) Deckungsfähig sind
 
-1.
+1. gegenseitig
 
-2.
+die Ausgaben für Bezüge der Beamten, der dienstordnungsmäßig Angestellten, Vergütungen der Angestellten und Löhne der Arbeiter
+
+2. einseitig
+
+die Ausgaben für Unterstützungen zugunsten der Ausgaben für Beihilfen.
 
 (2) Darüber hinaus können im Haushaltsplan Ausgaben und Verpflichtungsermächtigungen jeweils für gegenseitig oder einseitig deckungsfähig erklärt werden, wenn ein verwaltungsmäßiger oder sachlicher Zusammenhang besteht oder eine wirtschaftliche und sparsame Verwendung gefördert wird.
 
@@ -112,8 +118,7 @@ Ausgaben für Investitionen und Ausgaben aus zweckgebundenen Einnahmen sind übe
 
 (2) In Ausnahmefällen kann durch Sperrvermerk bestimmt werden, daß die Leistung von Ausgaben oder die Inanspruchnahme von Verpflichtungsermächtigungen der Einwilligung der Vertreterversammlung oder eines Ausschusses der Vertreterversammlung im Sinne des § 66 Abs. 1 des Vierten Buches Sozialgesetzbuch bedarf. Soweit im Bereich der gesetzlichen Krankenversicherung ein Verwaltungsrat besteht, tritt dieser an die Stelle der Vertreterversammlung.
 
-### § 11 — Baumaßnahmen, größere Beschaffungen, größere
-Entwicklungsvorhaben
+### § 11 — Baumaßnahmen, größere Beschaffungen, größere Entwicklungsvorhaben
 
 (1) Ausgaben und Verpflichtungsermächtigungen für Baumaßnahmen mit Ausnahme der Planungskosten dürfen erst veranschlagt werden, wenn Pläne, Kostenermittlungen und Erläuterungen vorliegen, aus denen die Art der Ausführung, die Kosten der Baumaßnahme, des Grunderwerbs und der Einrichtungen sowie die vorgesehene Finanzierung und ein Zeitplan ersichtlich sind. Den Unterlagen ist eine Schätzung der nach Fertigstellung der Maßnahmen entstehenden jährlichen Haushaltsbelastungen beizufügen.
 
@@ -167,10 +172,9 @@ Deckungsfähige Ausgaben dürfen, solange sie verfügbar sind, nach Maßgabe des
 
 (1) Ein Amt darf nur zusammen mit der Einweisung in eine besetzbare Planstelle für Beamtinnen und Beamte verliehen werden.
 
-(2) Wer als Beamtin oder Beamter befördert wird, kann mit Wirkung vom Ersten des Monats, in dem die Ernennung wirksam geworden ist, in die entsprechende, zu diesem Zeitpunkt besetzbare Planstelle eingewiesen werden.  Die Einweisung in eine besetzbare Planstelle kann mit Rückwirkung von höchstens drei Monaten zum Ersten eines Monats erfolgen, wenn die Beamtin oder der Beamte während dieser Zeit die Obliegenheiten dieses oder eines gleichwertigen Amtes wahrgenommen und die beamtenrechtlichen Voraussetzungen für die Beförderung erfüllt hat. Die Sätze 1 und 2 gelten nicht für landesunmittelbare Versicherungsträger, soweit für diese eine rückwirkende Einweisung in eine Planstelle nach den jeweils geltenden landesgesetzlichen Vorschriften unzulässig ist.
+(2) Wer als Beamtin oder Beamter befördert wird, kann mit Wirkung vom Ersten des Monats, in dem die Ernennung wirksam geworden ist, in die entsprechende, zu diesem Zeitpunkt besetzbare Planstelle eingewiesen werden. Die Einweisung in eine besetzbare Planstelle kann mit Rückwirkung von höchstens drei Monaten zum Ersten eines Monats erfolgen, wenn die Beamtin oder der Beamte während dieser Zeit die Obliegenheiten dieses oder eines gleichwertigen Amtes wahrgenommen und die beamtenrechtlichen Voraussetzungen für die Beförderung erfüllt hat. Die Sätze 1 und 2 gelten nicht für landesunmittelbare Versicherungsträger, soweit für diese eine rückwirkende Einweisung in eine Planstelle nach den jeweils geltenden landesgesetzlichen Vorschriften unzulässig ist.
 
-### § 21 — Baumaßnahmen, größere Beschaffungen, größere
-Entwicklungsvorhaben
+### § 21 — Baumaßnahmen, größere Beschaffungen, größere Entwicklungsvorhaben
 
 (1) Baumaßnahmen, die nach § 85 Abs. 2 des Vierten Buches Sozialgesetzbuch genehmigungspflichtig sind, dürfen nur begonnen werden, wenn ausführliche Entwurfszeichnungen und Kostenberechnungen vorliegen. Von den in § 11 bezeichneten Unterlagen darf nur insoweit abgewichen werden, als die Änderung nicht erheblich ist; weitergehende Ausnahmen können durch den Vorstand zugelassen werden. Das Genehmigungsverfahren nach § 85 des Vierten Buches Sozialgesetzbuch bleibt unberührt.
 
@@ -180,7 +184,9 @@ Entwicklungsvorhaben
 
 (1) Bei der Vergabe öffentlicher Aufträge und dem Abschluss von Rahmenvereinbarungen unterhalb der jeweiligen EU-Schwellenwerte ist zu verfahren nach einheitlichen Richtlinien entsprechend der Unterschwellenvergabeordnung in der Fassung der Bekanntmachung vom 2. Februar 2017 (BAnz AT 07.02.2017 B1) oder Teil A der Vergabe- und Vertragsordnung für Bauleistungen in der Fassung der Bekanntmachung vom 31. Januar 2019 (BAnz AT 19.02.2019 B2). Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentliche Ausschreibung oder eine Beschränkte Ausschreibung mit Teilnahmewettbewerb vorausgehen, sofern nicht die Natur des Geschäfts oder besondere Umstände eine Ausnahme rechtfertigen. Die Pflicht zur Ausschreibung nach Satz 2 gilt nicht für Verträge, die unmittelbar der Erbringung gesetzlicher oder satzungsmäßiger Versicherungsleistungen dienen.
 
-(2) Teil 4 des Gesetzes gegen Wettbewerbsbeschränkungen, die Vergabeverordnung sowie die besonderen Regelungen des Sozialgesetzbuches zum Abschluss von Verträgen durch die Versicherungsträger und ihre Verbände sind zu beachten.
+(2) Leistungen bis zu einem voraussichtlichen Auftragswert von 50 000 Euro ohne Umsatzsteuer können unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit abweichend von Absatz 1 und entsprechend § 55 der Bundeshaushaltsordnung ohne die Durchführung eines Vergabeverfahrens beschafft werden (Direktauftrag). Der Auftraggeber soll zwischen den beauftragten Unternehmen wechseln.
+
+(3) Teil 4 des Gesetzes gegen Wettbewerbsbeschränkungen, die Vergabeverordnung sowie die besonderen Regelungen des Sozialgesetzbuches zum Abschluss von Verträgen durch die Versicherungsträger und ihre Verbände sind zu beachten.
 
 ### § 23 — Vorleistungen
 
@@ -200,28 +206,27 @@ Vorleistungen dürfen nur vereinbart oder bewirkt werden, wenn dies allgemein ü
 
 (1) Der Versicherungsträger soll sich an der Gründung eines Unternehmens in einer Rechtsform des privaten Rechts oder an einem bestehenden Unternehmen in einer solchen Rechtsform nur beteiligen, wenn
 
-1.
+1. der Versicherungsträger einen angemessenen Einfluß, insbesondere im Aufsichtsrat oder in einem entsprechenden Überwachungsorgan erhält
 
-2.
+2. gewährleistet ist, dass der Jahresabschluss und der Lagebericht, soweit nicht weitergehende gesetzliche Vorschriften gelten oder andere gesetzliche Vorschriften entgegenstehen, in entsprechender Anwendung der Vorschriften des Dritten Buches des Handelsgesetzbuches für große Kapitalgesellschaften aufgestellt und geprüft werden.
 
 (2) Gehören dem Versicherungsträger Anteile eines solchen Unternehmens, so soll er darauf hinwirken, daß das Unternehmen
 
-1.
+1. im Rahmen der Abschlußprüfung auch die Ordnungsmäßigkeit der Geschäftsführung prüfen läßt
 
-2.
+2. die Abschlußprüfer beauftragt, in ihrem Bericht auch darzustellen
 
-a)
+a) die Entwicklung der Vermögens- und Ertragslage sowie die Liquidität und Rentabilität der Gesellschaft
 
-b)
+b) bedeutsame verlustbringende Geschäfte sowie die Ursachen dieser Verluste
 
-c)
+c) die Ursachen eines in der Gewinn- und Verlustrechnung ausgewiesenen Jahresfehlbetrags
 
-3.
+3. ihm den Prüfbericht der Abschlußprüfer sowie gegebenenfalls auch den der Konzernabschlußprüfer unverzüglich nach Eingang übersendet.
 
 (3) Der Versicherungsträger soll darauf hinwirken, daß die auf seine Veranlassung gewählten oder entsandten Mitglieder der Aufsichtsorgane der Unternehmen bei ihrer Tätigkeit auch die besonderen Interessen des Versicherungsträgers berücksichtigen.
 
-## Dritter Abschnitt: Zahlungen, Buchführung,
-Rechnungslegung, interne Rechnungsprüfung und Entlastung
+## Dritter Abschnitt: Zahlungen, Buchführung, Rechnungslegung, interne Rechnungsprüfung und Entlastung
 
 ### § 26 — Weitergelten von Vorschriften
 
@@ -249,47 +254,47 @@ Eigenbetriebe, die nach § 12 einen Wirtschaftsplan aufstellen, haben nach den R
 
 (2) Stellt der Versicherungsträger eine Bilanz auf, tritt diese an die Stelle der Vermögensrechnung. Die wesentlichen Veränderungen während des Haushaltsjahrs sind nicht nachzuweisen, solange dies einen erheblichen verwaltungsmäßigen Mehraufwand erfordert.
 
-### § 29a — Anhang zur
+### § 29a — Anhang zur Jahresrechnung der Krankenversicherung
 
 (1) Die Krankenversicherungsträger und ihre Verbände haben als Teil der Jahresrechnung einen Anhang zu erstellen.
 
 (2) In den Anhang sind diejenigen Angaben aufzunehmen, die zur Erläuterung der Jahresrechnung erforderlich sind, um eine realistische Beurteilung der Vermögens-, Finanz- und Ertragslage zu ermöglichen. Der Anhang ist neben allgemeinen Angaben zum Krankenversicherungsträger oder Verband nach folgenden Abschnitten untergliedert:
 
-1.
+1. Angaben zu den Bilanzierungs- und Bewertungsmethoden, insbesondere
 
-a)
+a) die angewandten Bilanzierungs- und Bewertungsmethoden;
 
-b)
+b) Abweichungen von vorgeschriebenen oder Änderungen von angewandten Bilanzierungs- und Bewertungsmethoden; Abweichungen und Änderungen sind zu begründen; die sich daraus ergebenden finanziellen Wirkungen sind gesondert darzustellen;
 
-c)
+c) Änderungen der Darstellungsweise in der Jahresrechnung;
 
-2.
+2. Erläuterungen zur Jahresrechnung
 
-a)
+a) die Begründetheit von Forderungen, soweit sie nicht bereits auf Grund der Kontenbezeichnung naheliegt, sowie von Forderungen jeweils getrennt nach Laufzeiten bis zu einem Jahr und von mehr als einem Jahr und eventuelle Ausfallrisiken mit Beschreibung vorgenommener Wertberichtigungen;
 
-b)
+b) die Darstellung der Werte und die Entwicklung des Anlagevermögens in einem Anlagengitter sowie die angewandten Abschreibungssätze;
 
-c)
+c) aufgenommene Darlehen;
 
-d)
+d) der Gesamtbetrag der Verbindlichkeiten, getrennt nach Laufzeiten bis zu einem Jahr und von mehr als einem Jahr;
 
-e)
+e) der Anteil von Verbindlichkeiten bis zu einem Jahr Laufzeit an den Gesamtverbindlichkeiten; gegebenenfalls der stufenweise Aufbau des Anteils von Verbindlichkeiten bis zu einem Jahr Laufzeit für die Geschäftsjahre 2011 bis 2014;
 
-f)
+f) die Rückstellungen für Altersversorgungsverpflichtungen, das angewandte versicherungsmathematische Berechnungsverfahren sowie die grundlegenden Annahmen der Berechnung und der abweichende Barwert der Altersversorgungsverpflichtungen, sofern der in der Vermögensrechnung ausgewiesene Betrag am Stichtag für die Jahresrechnung vom Barwert der Altersversorgungsverpflichtungen abweicht;
 
-g)
+g) der Aufbau der Rückstellungen auf Grund von Altersteilzeit- und Wertguthabenvereinbarungen sowie die Maßnahmen für die durchgeführte Insolvenzsicherung beziehungsweise die schrittweise durchgeführte Insolvenzsicherung der Wertguthaben aus Altersteilzeitvereinbarungen;
 
-h)
+h) Erläuterungen zu solchen Positionen, die aus Gründen der Klarheit und Übersichtlichkeit in der Vermögensrechnung zusammengefasst worden sind;
 
-i)
+i) sonstige Haftungsverhältnisse, deren Gründe sowie eine Beurteilung des Risikos der Inanspruchnahme;
 
-j)
+j) außerordentliche Erträge und Aufwendungen;
 
-3.
+3. Sonstige Angaben
 
-a)
+a) nicht bilanzierungspflichtige Sachverhalte, um eine realistische Beurteilung der Vermögens-, Finanz- und Ertragslage zu ermöglichen; hierzu zählen auch haftungslose Darlehen; dies gilt auch, wenn spätestens bei der Aufstellung der Jahresrechnung Sachverhalte bekannt werden, die Risiken und Verluste für künftige Geschäftsjahre vorhersehen lassen;
 
-b)
+b) Beteiligungen an anderen Gesellschaften und Unternehmen mit Angabe der Höhe der Beteiligung.
 
 (3) Die nähere technische Ausgestaltung des Anhangs wird im Kontenrahmen nach § 25 Absatz 2 Nummer 1 der Allgemeinen Verwaltungsvorschrift über das Rechnungswesen in der Sozialversicherung geregelt.
 

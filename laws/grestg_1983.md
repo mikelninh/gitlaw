@@ -2,7 +2,8 @@
 
 **Abkürzung:** GrEStG 1983
 **Ausfertigungsdatum:** 1982-12-17
-**Stand:** Neugefasst durch Bek. v. 26.2.1997 I 418, 1804;
+**Stand:** zuletzt geändert durch Art. 9 G v. 29.6.2026 I Nr. 197
+**Hinweis:** Neugefasst durch Bek. v. 26.2.1997 I 418, 1804;; Mittelbare Änderung durch Art. 10 G v. 29.6.2026 I Nr. 197 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -16,7 +17,13 @@
 
 2. die Auflassung, wenn kein Rechtsgeschäft vorausgegangen ist, das den Anspruch auf Übereignung begründet;
 
-3. der Übergang des Eigentums, wenn kein den Anspruch auf Übereignung begründendes Rechtsgeschäft vorausgegangen ist und es auch keiner Auflassung bedarf. Ausgenommen sinda)der Übergang des Eigentums durch die Abfindung in Land und die unentgeltliche Zuteilung von Land für gemeinschaftliche Anlagen im Flurbereinigungsverfahren sowie durch die entsprechenden Rechtsvorgänge im beschleunigten Zusammenlegungsverfahren und im Landtauschverfahren nach dem Flurbereinigungsgesetz in seiner jeweils geltenden Fassung bis zur Höhe des Sollanspruchs, wenn der neue Eigentümer in diesem Verfahren als Eigentümer eines im Flurbereinigungsgebiet gelegenen Grundstücks Beteiligter ist; in diesen Fällen ist auch der den Sollanspruch auf Zuteilung übersteigende Teil der Zuteilung (Mehrzuteilung) ausgenommen, wenn der Wert des dem neuen Eigentümer zugeteilten Grundstücks seinen sich aus dem Wert des eingebrachten Grundstücks ergebenden Sollanspruch auf Zuteilung nicht um mehr als 20 vom Hundert übersteigt,b)der Übergang des Eigentums im Umlegungsverfahren nach dem Bundesbaugesetz in seiner jeweils geltenden Fassung bis zur Höhe des Sollanspruchs, wenn der neue Eigentümer in diesem Verfahren als Eigentümer eines im Umlegungsgebiet gelegenen Grundstücks Beteiligter ist; in diesen Fällen ist auch der den Sollanspruch auf Zuteilung übersteigende Teil der Zuteilung (Mehrzuteilung) ausgenommen, wenn der Wert des dem neuen Eigentümer zugeteilten Grundstücks seinen sich aus dem Wert des eingebrachten Grundstücks ergebenden Sollanspruch auf Zuteilung nicht um mehr als 20 vom Hundert übersteigt,c)der Übergang des Eigentums im Zwangsversteigerungsverfahren; der Übergang des Eigentums durch die Abfindung in Land und die unentgeltliche Zuteilung von Land für gemeinschaftliche Anlagen im Flurbereinigungsverfahren sowie durch die entsprechenden Rechtsvorgänge im beschleunigten Zusammenlegungsverfahren und im Landtauschverfahren nach dem Flurbereinigungsgesetz in seiner jeweils geltenden Fassung bis zur Höhe des Sollanspruchs, wenn der neue Eigentümer in diesem Verfahren als Eigentümer eines im Flurbereinigungsgebiet gelegenen Grundstücks Beteiligter ist; in diesen Fällen ist auch der den Sollanspruch auf Zuteilung übersteigende Teil der Zuteilung (Mehrzuteilung) ausgenommen, wenn der Wert des dem neuen Eigentümer zugeteilten Grundstücks seinen sich aus dem Wert des eingebrachten Grundstücks ergebenden Sollanspruch auf Zuteilung nicht um mehr als 20 vom Hundert übersteigt, der Übergang des Eigentums im Umlegungsverfahren nach dem Bundesbaugesetz in seiner jeweils geltenden Fassung bis zur Höhe des Sollanspruchs, wenn der neue Eigentümer in diesem Verfahren als Eigentümer eines im Umlegungsgebiet gelegenen Grundstücks Beteiligter ist; in diesen Fällen ist auch der den Sollanspruch auf Zuteilung übersteigende Teil der Zuteilung (Mehrzuteilung) ausgenommen, wenn der Wert des dem neuen Eigentümer zugeteilten Grundstücks seinen sich aus dem Wert des eingebrachten Grundstücks ergebenden Sollanspruch auf Zuteilung nicht um mehr als 20 vom Hundert übersteigt, der Übergang des Eigentums im Zwangsversteigerungsverfahren;
+3. der Übergang des Eigentums, wenn kein den Anspruch auf Übereignung begründendes Rechtsgeschäft vorausgegangen ist und es auch keiner Auflassung bedarf. Ausgenommen sind
+
+a) der Übergang des Eigentums durch die Abfindung in Land und die unentgeltliche Zuteilung von Land für gemeinschaftliche Anlagen im Flurbereinigungsverfahren sowie durch die entsprechenden Rechtsvorgänge im beschleunigten Zusammenlegungsverfahren und im Landtauschverfahren nach dem Flurbereinigungsgesetz in seiner jeweils geltenden Fassung bis zur Höhe des Sollanspruchs, wenn der neue Eigentümer in diesem Verfahren als Eigentümer eines im Flurbereinigungsgebiet gelegenen Grundstücks Beteiligter ist; in diesen Fällen ist auch der den Sollanspruch auf Zuteilung übersteigende Teil der Zuteilung (Mehrzuteilung) ausgenommen, wenn der Wert des dem neuen Eigentümer zugeteilten Grundstücks seinen sich aus dem Wert des eingebrachten Grundstücks ergebenden Sollanspruch auf Zuteilung nicht um mehr als 20 vom Hundert übersteigt,
+
+b) der Übergang des Eigentums im Umlegungsverfahren nach dem Bundesbaugesetz in seiner jeweils geltenden Fassung bis zur Höhe des Sollanspruchs, wenn der neue Eigentümer in diesem Verfahren als Eigentümer eines im Umlegungsgebiet gelegenen Grundstücks Beteiligter ist; in diesen Fällen ist auch der den Sollanspruch auf Zuteilung übersteigende Teil der Zuteilung (Mehrzuteilung) ausgenommen, wenn der Wert des dem neuen Eigentümer zugeteilten Grundstücks seinen sich aus dem Wert des eingebrachten Grundstücks ergebenden Sollanspruch auf Zuteilung nicht um mehr als 20 vom Hundert übersteigt,
+
+c) der Übergang des Eigentums im Zwangsversteigerungsverfahren;
 
 4. das Meistgebot im Zwangsversteigerungsverfahren;
 
@@ -34,7 +41,7 @@
 
 (2c) Bei der Ermittlung des Vomhundertsatzes im Sinne von Absatz 2a Satz 1 und Absatz 2b Satz 1 bleiben Übergänge von Anteilen an Kapitalgesellschaften außer Betracht, die zum Handel an einem im Inland, in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum betriebenen organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes oder einem Drittlandhandelsplatz, der gemäß Artikel 25 Absatz 4 Buchstabe a der Richtlinie 2014/65/EU von der Europäischen Kommission als gleichwertig erklärt wurde, zugelassen sind, soweit der Anteilsübergang auf Grund eines Geschäfts an diesem Markt oder Drittlandhandelsplatz oder einem multilateralen Handelssystem im Sinne des Artikels 2 Absatz 1 Nummer 14 der Verordnung (EU) Nr. 600/2014 erfolgt.
 
-(3) Gehört zum Vermögen einer Gesellschaft ein inländisches Grundstück, so unterliegen der Steuer, soweit eine Besteuerung nach den Absätzen 2a und 2b nicht in Betracht kommt, außerdem:
+(3) Gehört zum Vermögen einer Gesellschaft ein inländisches Grundstück, so unterliegen der Steuer:
 
 1. ein Rechtsgeschäft, das den Anspruch auf Übertragung eines oder mehrerer Anteile der Gesellschaft begründet, wenn durch die Übertragung unmittelbar oder mittelbar mindestens 90 vom Hundert der Anteile der Gesellschaft in der Hand des Erwerbers oder in der Hand von herrschenden und abhängigen Unternehmen oder abhängigen Personen oder in der Hand von abhängigen Unternehmen oder abhängigen Personen allein vereinigt werden würden;
 
@@ -44,7 +51,9 @@
 
 4. der Übergang unmittelbar oder mittelbar von mindestens 90 vom Hundert der Anteile der Gesellschaft auf einen anderen, wenn kein schuldrechtliches Geschäft im Sinne der Nummer 3 vorausgegangen ist.
 
-(3a) Soweit eine Besteuerung nach den Absätzen 2a, 2b und 3 nicht in Betracht kommt, gilt als Rechtsvorgang im Sinne des Absatzes 3 auch ein solcher, aufgrund dessen ein Rechtsträger unmittelbar oder mittelbar oder teils unmittelbar, teils mittelbar eine wirtschaftliche Beteiligung in Höhe von mindestens 90 vom Hundert an einer Gesellschaft, zu deren Vermögen ein inländisches Grundstück gehört, innehat. Die wirtschaftliche Beteiligung ergibt sich aus der Summe der unmittelbaren und mittelbaren Beteiligungen am Kapital oder am Vermögen der Gesellschaft. Für die Ermittlung der mittelbaren Beteiligungen sind die Vomhundertsätze am Kapital oder am Vermögen der Gesellschaften zu multiplizieren.
+(3a) Soweit ein Rechtsvorgang nicht nach Absatz 3 der Steuer unterliegt, gilt als Rechtsvorgang im Sinne des Absatzes 3 auch ein solcher, aufgrund dessen ein Rechtsträger unmittelbar oder mittelbar oder teils unmittelbar, teils mittelbar eine wirtschaftliche Beteiligung in Höhe von mindestens 90 vom Hundert an einer Gesellschaft, zu deren Vermögen ein inländisches Grundstück gehört, innehat. Die wirtschaftliche Beteiligung ergibt sich aus der Summe der unmittelbaren und mittelbaren Beteiligungen am Kapital oder am Vermögen der Gesellschaft. Für die Ermittlung der mittelbaren Beteiligungen sind die Vomhundertsätze am Kapital oder am Vermögen der Gesellschaften zu multiplizieren.
+
+(3b) Absatz 2a oder Absatz 2b gilt nicht, soweit Anteile in Erfüllung eines Rechtsgeschäfts im Sinne des Absatzes 3 Nummer 1 oder Nummer 3 oder des Absatzes 3a nach Abschluss dieses Rechtsgeschäfts übergehen oder die Anteile nach Absatz 3 Nummer 2 oder Nummer 4 oder nach Absatz 3a übergehen.
 
 (4) Im Sinne des Absatzes 3 gelten als abhängig
 
@@ -188,25 +197,41 @@ Für einen nach § 1 Absatz 1 Nummer 3 Satz 1, Absatz 2 bis 3 oder Absatz 3a ste
 
 4. wenn zwischen den an einer Umwandlung beteiligten Rechtsträgern innerhalb des Rückwirkungszeitraums im Sinne der §§ 2, 20 Absatz 6 oder § 24 Absatz 4 des Umwandlungssteuergesetzes ein Erwerbsvorgang nach § 1 Absatz 1 Nummer 1 verwirklicht wird, der Wert der Gegenleistung geringer ist als der Grundbesitzwert nach § 151 Absatz 1 Satz 1 Nummer 1 in Verbindung mit § 157 Absatz 1 bis 3 des Bewertungsgesetzes und die Umwandlung ohne diesen Erwerbsvorgang eine Besteuerung nach § 1 Absatz 1 Nummer 3, Absatz 3 oder Absatz 3a ausgelöst hätte.
 
+Erstreckt sich der Erwerbsvorgang im Sinne des § 1 Absatz 1, 2, 3 oder 3a auf ein noch zu errichtendes Gebäude, ist der Wert des Grundstücks abweichend von § 157 Absatz 1 Satz 1 des Bewertungsgesetzes nach den tatsächlichen Verhältnissen im Zeitpunkt der Fertigstellung des Gebäudes maßgebend. Dies gilt ebenso, wenn die Änderung des Gesellschafterbestandes im Sinne des § 1 Absatz 2a oder 2b oder das Rechtsgeschäft oder der Anteilsübergang im Sinne des § 1 Absatz 3 oder 3a auf einem vorgefassten Plan zur Bebauung eines Grundstücks beruht.
+
 > (+++ § 8: Zur Anwendung vgl. § 23 +++)
 
 ### § 9 — Gegenleistung
 
 (1) Als Gegenleistung gelten
 
-1. bei einem Kauf: der Kaufpreis einschließlich der vom Käufer übernommenen sonstigen Leistungen und der dem Verkäufer vorbehaltenen Nutzungen;
+1. bei einem Kauf:
 
-2. bei einem Tausch: die Tauschleistung des anderen Vertragsteils einschließlich einer vereinbarten zusätzlichen Leistung;
+der Kaufpreis einschließlich der vom Käufer übernommenen sonstigen Leistungen und der dem Verkäufer vorbehaltenen Nutzungen;
 
-3. bei einer Leistung an Erfüllungs Statt: der Wert, zu dem die Leistung an Erfüllungs Statt angenommen wird;
+2. bei einem Tausch:
 
-4. beim Meistgebot im Zwangsversteigerungsverfahren: das Meistgebot einschließlich der Rechte, die nach den Versteigerungsbedingungen bestehen bleiben;
+die Tauschleistung des anderen Vertragsteils einschließlich einer vereinbarten zusätzlichen Leistung;
 
-5. bei der Abtretung der Rechte aus dem Meistgebot: die Übernahme der Verpflichtung aus dem Meistgebot. Zusätzliche Leistungen, zu denen sich der Erwerber gegenüber dem Meistbietenden verpflichtet, sind dem Meistgebot hinzuzurechnen. Leistungen, die der Meistbietende dem Erwerber gegenüber übernimmt, sind abzusetzen;
+3. bei einer Leistung an Erfüllungs Statt:
 
-6. bei der Abtretung des Übereignungsanspruchs: die Übernahme der Verpflichtung aus dem Rechtsgeschäft, das den Übereignungsanspruch begründet hat, einschließlich der besonderen Leistungen, zu denen sich der Übernehmer dem Abtretenden gegenüber verpflichtet. Leistungen, die der Abtretende dem Übernehmer gegenüber übernimmt, sind abzusetzen;
+der Wert, zu dem die Leistung an Erfüllungs Statt angenommen wird;
 
-7. bei der Enteignung: die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Grundstücken eine wirtschaftliche Einheit bildet, so gehört die besondere Entschädigung für eine Wertminderung der nicht enteigneten Grundstücke nicht zur Gegenleistung; dies gilt auch dann, wenn ein Grundstück zur Vermeidung der Enteignung freiwillig veräußert wird.
+4. beim Meistgebot im Zwangsversteigerungsverfahren:
+
+das Meistgebot einschließlich der Rechte, die nach den Versteigerungsbedingungen bestehen bleiben;
+
+5. bei der Abtretung der Rechte aus dem Meistgebot:
+
+die Übernahme der Verpflichtung aus dem Meistgebot. Zusätzliche Leistungen, zu denen sich der Erwerber gegenüber dem Meistbietenden verpflichtet, sind dem Meistgebot hinzuzurechnen. Leistungen, die der Meistbietende dem Erwerber gegenüber übernimmt, sind abzusetzen;
+
+6. bei der Abtretung des Übereignungsanspruchs:
+
+die Übernahme der Verpflichtung aus dem Rechtsgeschäft, das den Übereignungsanspruch begründet hat, einschließlich der besonderen Leistungen, zu denen sich der Übernehmer dem Abtretenden gegenüber verpflichtet. Leistungen, die der Abtretende dem Übernehmer gegenüber übernimmt, sind abzusetzen;
+
+7. bei der Enteignung:
+
+die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Grundstücken eine wirtschaftliche Einheit bildet, so gehört die besondere Entschädigung für eine Wertminderung der nicht enteigneten Grundstücke nicht zur Gegenleistung; dies gilt auch dann, wenn ein Grundstück zur Vermeidung der Enteignung freiwillig veräußert wird.
 
 8. (weggefallen)
 
@@ -244,21 +269,45 @@ Das Finanzamt kann im Einvernehmen mit dem Steuerpflichtigen von der genauen Erm
 
 Steuerschuldner sind
 
-1. regelmäßig: die an einem Erwerbsvorgang als Vertragsteile beteiligten Personen;
+1. regelmäßig:
 
-2. beim Erwerb kraft Gesetzes: der bisherige Eigentümer und der Erwerber;
+die an einem Erwerbsvorgang als Vertragsteile beteiligten Personen;
 
-3. beim Erwerb im Enteignungsverfahren: der Erwerber;
+2. beim Erwerb kraft Gesetzes:
 
-4. beim Meistgebot im Zwangsversteigerungsverfahren: der Meistbietende;
+der bisherige Eigentümer und der Erwerber;
 
-5. bei der Vereinigung von mindestens 90 vom Hundert der Anteile an einer Gesellschaft in der Handa)des Erwerbers:der Erwerber;b)mehrerer Unternehmen oder Personen:diese Beteiligten; des Erwerbers: der Erwerber; mehrerer Unternehmen oder Personen: diese Beteiligten;
+3. beim Erwerb im Enteignungsverfahren:
 
-6. bei Änderung des Gesellschafterbestandes einer Personengesellschaft: die Personengesellschaft;
+der Erwerber;
+
+4. beim Meistgebot im Zwangsversteigerungsverfahren:
+
+der Meistbietende;
+
+5. a) bei der Vereinigung von mindestens 90 vom Hundert der Anteile an einer Gesellschaft in der Hand
+
+aa) des Erwerbers:
+
+der Erwerber und die Gesellschaft, der das Grundstück gehört;
+
+bb) mehrerer Unternehmen oder Personen:
+
+diese Beteiligten und die Gesellschaft, der das Grundstück gehört;
+
+b) bei der Übertragung vereinigter Anteile von mindestens 90 vom Hundert an einer Gesellschaft:
+
+die an dem Erwerbsvorgang als Vertragsteile beteiligten Personen und die Gesellschaft, der das Grundstück gehört;
+
+6. bei Änderung des Gesellschafterbestandes einer Personengesellschaft:
+
+die Personengesellschaft;
 
 7. bei Änderung des Gesellschafterbestandes einer Kapitalgesellschaft: die Kapitalgesellschaft;
 
-8. bei der wirtschaftlichen Beteiligung von mindestens 90 vom Hundert an einer Gesellschaft: der Rechtsträger, der die wirtschaftliche Beteiligung innehat.
+8. bei der wirtschaftlichen Beteiligung von mindestens 90 vom Hundert an einer Gesellschaft:
+
+der Rechtsträger, der die wirtschaftliche Beteiligung innehat, und die Gesellschaft, der das Grundstück gehört.
 
 > (+++ § 13: Zur Anwendung vgl. § 23 +++)
 
@@ -274,8 +323,7 @@ Die Steuer entsteht,
 
 Die Steuer wird einen Monat nach der Bekanntgabe des Steuerbescheids fällig. Das Finanzamt darf eine längere Zahlungsfrist setzen.
 
-## Sechster Abschnitt: Nichtfestsetzung der Steuer,
-Aufhebung oder Änderung der Steuerfestsetzung
+## Sechster Abschnitt: Nichtfestsetzung der Steuer, Aufhebung oder Änderung der Steuerfestsetzung
 
 ### § 16
 
@@ -301,15 +349,13 @@ Aufhebung oder Änderung der Steuerfestsetzung
 
 (4) Tritt ein Ereignis ein, das nach den Absätzen 1 bis 3 die Aufhebung oder Änderung einer Steuerfestsetzung begründet, endet die Festsetzungsfrist (§§ 169 bis 171 der Abgabenordnung) insoweit nicht vor Ablauf eines Jahres nach dem Eintritt des Ereignisses.
 
-(4a) Wenn die Anteile in Erfüllung eines Rechtsgeschäfts im Sinne des § 1 Absatz 3 Nummer 1 oder Nummer 3 oder des § 1 Absatz 3a nach Abschluss dieses Rechtsgeschäfts übergehen und dadurch der Tatbestand des § 1 Absatz 2a oder Absatz 2b verwirklicht wird, so wird auf Antrag die Festsetzung nach § 1 Absatz 3 Nummer 1 oder Nummer 3 oder § 1 Absatz 3a aufgehoben oder geändert. In den Fällen des Satzes 1 endet die Festsetzungsfrist für den aufgrund des Übergangs der Anteile erfüllten Tatbestand nach § 1 Absatz 2a oder Absatz 2b nicht vor Ablauf der Festsetzungsfrist der aufzuhebenden oder zu ändernden Festsetzung nach § 1 Absatz 3 Nummer 1 oder Nummer 3 oder nach § 1 Absatz 3a.
+(4a) (weggefallen)
 
-(5) Die Vorschriften der Absätze 1 bis 4 gelten nicht, wenn einer der in § 1 Absatz 2 bis 3a bezeichneten Erwerbsvorgänge rückgängig gemacht wird, der nicht fristgerecht und in allen Teilen vollständig angezeigt (§§ 18 bis 20) war. Die Vorschrift des Absatzes 4a gilt nicht, wenn einer der in § 1 Absatz 3 Nummer 1 oder Nummer 3 oder in § 1 Absatz 3a oder in § 1 Absatz 2a oder Absatz 2b bezeichneten Erwerbsvorgänge nicht fristgerecht und in allen Teilen vollständig angezeigt (§§ 18 bis 20) war.
+(5) Die Vorschriften der Absätze 1 bis 4 gelten nicht, wenn einer der in § 1 Absatz 2 bis 3a bezeichneten Erwerbsvorgänge rückgängig gemacht wird, der nicht fristgerecht und in allen Teilen vollständig angezeigt (§§ 18 bis 20) war.
 
 > (+++ § 16: Zur Anwendung vgl. § 23 Abs. 3, 6, 7, 11 +++)
 
-## Siebenter Abschnitt: Örtliche Zuständigkeit,
-Feststellung von Besteuerungsgrundlagen, Anzeigepflichten und
-Erteilung der Unbedenklichkeitsbescheinigung
+## Siebenter Abschnitt: Örtliche Zuständigkeit, Feststellung von Besteuerungsgrundlagen, Anzeigepflichten und Erteilung der Unbedenklichkeitsbescheinigung
 
 ### § 17 — Örtliche Zuständigkeit, Feststellung von Besteuerungsgrundlagen
 
@@ -323,6 +369,8 @@ Erteilung der Unbedenklichkeitsbescheinigung
 
 2. in den Fällen des § 1 Absatz 2a bis 3a durch das Finanzamt, in dessen Bezirk sich die Geschäftsleitung der Gesellschaft befindet,
 
+gesondert festgestellt, wenn ein außerhalb des Bezirks dieser Finanzämter liegendes Grundstück oder ein auf das Gebiet eines anderen Landes sich erstreckender Teil eines im Bezirk dieser Finanzämter liegenden Grundstücks betroffen wird. Befindet sich die Geschäftsleitung nicht im Geltungsbereich des Gesetzes und werden in verschiedenen Finanzamtsbezirken liegende Grundstücke oder in verschiedenen Ländern liegende Grundstücksteile betroffen, so stellt das nach Absatz 2 zuständige Finanzamt die Besteuerungsgrundlagen gesondert fest.
+
 (3a) In die gesonderte Feststellung nach Absatz 2 und 3 sind nicht die Grundbesitzwerte im Sinne des § 151 Absatz 1 Satz 1 Nummer 1 in Verbindung mit § 157 Absatz 1 bis 3 des Bewertungsgesetzes aufzunehmen, wenn die Steuer nach § 8 Absatz 2 zu bemessen ist.
 
 (4) Von der gesonderten Feststellung kann abgesehen werden, wenn
@@ -331,25 +379,29 @@ Erteilung der Unbedenklichkeitsbescheinigung
 
 2. die anteilige Besteuerungsgrundlage für den Erwerb des in einem anderen Land liegenden Grundstücksteils 2.500 Euro nicht übersteigt.
 
+Wird von der gesonderten Feststellung abgesehen, so ist in den Fällen der Nummer 2 die anteilige Besteuerungsgrundlage denen der anderen für die Besteuerung zuständigen Finanzämter nach dem Verhältnis ihrer Anteile hinzuzurechnen.
+
 > (+++ § 17: Zur Anwendung vgl. § 23 +++)
 
 ### § 18 — Anzeigepflicht der Gerichte, Behörden und Notare
 
-(1) Gerichte, Behörden und Notare haben dem zuständigen Finanzamt schriftlich Anzeige nach amtlich vorgeschriebenem Vordruck zu erstatten über
+(1) Gerichte und Behörden haben dem zuständigen Finanzamt schriftlich Anzeige nach amtlich vorgeschriebenem Vordruck zu erstatten über
 
-1. Rechtsvorgänge, die sie beurkundet oder über die sie eine Urkunde entworfen und darauf eine Unterschrift beglaubigt haben, wenn die Rechtsvorgänge ein Grundstück im Geltungsbereich dieses Gesetzes betreffen;
+1. Rechtsvorgänge, die sie beurkundet haben oder über die sie eine Urkunde entworfen und darauf eine Unterschrift beglaubigt haben, wenn die Rechtsvorgänge ein Grundstück im Geltungsbereich dieses Gesetzes betreffen;
 
-2. Anträge auf Berichtigung des Grundbuchs, die sie beurkundet oder über die sie eine Urkunde entworfen und darauf eine Unterschrift beglaubigt haben, wenn der Antrag darauf gestützt wird, daß der Grundstückseigentümer gewechselt hat;
+2. Anträge auf Berichtigung des Grundbuchs, die sie beurkundet haben oder über die sie eine Urkunde entworfen und darauf eine Unterschrift beglaubigt haben, wenn der Antrag darauf gestützt wird, dass der Grundstückseigentümer gewechselt hat;
 
-3. Zuschlagsbeschlüsse im Zwangsversteigerungsverfahren, Enteignungsbeschlüsse und andere Entscheidungen, durch die ein Wechsel im Grundstückseigentum bewirkt wird. Die Anzeigepflicht der Gerichte besteht auch beim Wechsel im Grundstückseigentum auf Grund einer Eintragung im Handels-, Genossenschafts- oder Vereinsregister;
+3. Zuschlagsbeschlüsse im Zwangsversteigerungsverfahren, Enteignungsbeschlüsse und andere Entscheidungen, durch die ein Wechsel im Grundstückseigentum bewirkt wird; die Anzeigepflicht der Gerichte besteht auch beim Wechsel im Grundstückseigentum auf Grund einer Eintragung im Handels-, Genossenschafts- oder Vereinsregister;
 
-4. nachträgliche Änderungen oder Berichtigungen eines der unter Nummern 1 bis 3 aufgeführten Vorgänge.
+4. nachträgliche Änderungen oder Berichtigungen eines der unter den Nummern 1 bis 3 aufgeführten Vorgänge.
+
+Notare haben die Anzeige in den Fällen des Satzes 1 elektronisch nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle nach Maßgabe des § 22a dieses Gesetzes und des § 93c der Abgabenordnung zu erstatten. Der Anzeige ist eine Abschrift der Urkunde über den Rechtsvorgang, den Antrag, den Beschluss oder die Entscheidung beizufügen.
 
 (2) Die Anzeigepflicht bezieht sich auch auf Vorgänge, die ein Erbbaurecht oder ein Gebäude auf fremdem Boden betreffen. Sie gilt außerdem für Vorgänge, die die Übertragung von Anteilen an einer Kapitalgesellschaft, einer Personenhandelsgesellschaft oder einer Gesellschaft des bürgerlichen Rechts betreffen, wenn zum Vermögen der Gesellschaft ein im Geltungsbereich dieses Gesetzes liegendes Grundstück gehört.
 
-(3) Die Anzeigen sind innerhalb von zwei Wochen nach der Beurkundung oder der Unterschriftsbeglaubigung oder der Bekanntgabe der Entscheidung zu erstatten, und zwar auch dann, wenn die Wirksamkeit des Rechtsvorgangs vom Eintritt einer Bedingung, vom Ablauf einer Frist oder von einer Genehmigung abhängig ist. Sie sind auch dann zu erstatten, wenn der Rechtsvorgang von der Besteuerung ausgenommen ist.
+(3) Die Anzeigen sind innerhalb von zwei Wochen nach der Beurkundung oder der Unterschriftsbeglaubigung oder der Bekanntgabe der Entscheidung zu erstatten, und zwar auch dann, wenn die Wirksamkeit des Rechtsvorgangs vom Eintritt einer Bedingung, vom Ablauf einer Frist oder von einer Genehmigung abhängig ist. Sie sind auch dann zu erstatten, wenn der Rechtsvorgang von der Besteuerung ausgenommen ist. In begründeten Ausnahmefällen kann die Frist nach Satz 1 verlängert werden.
 
-(4) Die Absendung der Anzeige ist auf der Urschrift der Urkunde, in den Fällen, in denen eine Urkunde entworfen und darauf eine Unterschrift beglaubigt worden ist, auf der zurückbehaltenen beglaubigten Abschrift zu vermerken.
+(4) Die Absendung der Anzeige ist von den Gerichten und Behörden auf der Urschrift der Urkunde und in den Fällen, in denen eine Urkunde entworfen und darauf eine Unterschrift beglaubigt worden ist, auf der zurückbehaltenen beglaubigten Abschrift zu vermerken. Notare vermerken die Absendung der Anzeige im Urkundenverzeichnis.
 
 (5) Die Anzeigen sind an das für die Besteuerung, in den Fällen des § 17 Abs. 2 und 3 an das für die gesonderte Feststellung zuständige Finanzamt zu richten.
 
@@ -383,6 +435,8 @@ Erteilung der Unbedenklichkeitsbescheinigung
 
 9. Umwandlungen, wenn innerhalb des Rückwirkungszeitraums im Sinne der §§ 2, 20 Absatz 6 oder § 24 Absatz 4 des Umwandlungssteuergesetzes ein Erwerbsvorgang nach § 1 Absatz 1 Nummer 1 verwirklicht wird und die Umwandlung ohne diesen Erwerbsvorgang eine Besteuerung nach § 1 Absatz 1 Nummer 3, Absatz 3 oder 3a ausgelöst hätte.
 
+Sie haben auch alle Erwerbsvorgänge anzuzeigen, über die ein Gericht, eine Behörde oder ein Notar eine Anzeige nach § 18 nicht zu erstatten hat.
+
 (2) Die in Absatz 1 bezeichneten Personen haben außerdem in allen Fällen Anzeige zu erstatten über
 
 1. jede Erhöhung der Gegenleistung des Erwerbers durch Gewährung von zusätzlichen Leistungen neben der beim Erwerbsvorgang vereinbarten Gegenleistung;
@@ -397,7 +451,7 @@ Erteilung der Unbedenklichkeitsbescheinigung
 
 5. Änderungen in der Nutzung oder den Verzicht auf Rückübertragung, wenn der Grundstückserwerb nach § 4 Nummer 5 von der Besteuerung ausgenommen war.
 
-(3) Die Anzeigepflichtigen haben innerhalb von zwei Wochen, nachdem sie von dem anzeigepflichtigen Vorgang Kenntnis erhalten haben, den Vorgang anzuzeigen, und zwar auch dann, wenn der Vorgang von der Besteuerung ausgenommen ist. Die Frist nach Satz 1 verlängert sich auf einen Monat für den Steuerschuldner, der eine natürliche Person ohne Wohnsitz oder gewöhnlichen Aufenthalt im Inland, eine Kapitalgesellschaft ohne Geschäftsleitung oder Sitz im Inland oder eine Personengesellschaft ohne Ort der Geschäftsführung im Inland ist.
+(3) Die Anzeigepflichtigen haben innerhalb von einem Monat, nachdem sie von dem anzeigepflichtigen Vorgang Kenntnis erhalten haben, den Vorgang anzuzeigen, und zwar auch dann, wenn der Vorgang von der Besteuerung ausgenommen ist.
 
 (4) Die Anzeigen sind an das für die Besteuerung, in den Fällen des § 17 Abs. 2 und 3 an das für die gesonderte Feststellung zuständige Finanzamt zu richten. Ist über den anzeigepflichtigen Vorgang eine privatschriftliche Urkunde aufgenommen worden, so ist der Anzeige eine Abschrift der Urkunde beizufügen.
 
@@ -449,9 +503,15 @@ Die Gerichte, Behörden und Notare dürfen Urkunden, die einen anzeigepflichtige
 
 ## Achter Abschnitt: Durchführung
 
-### § 22a — Ermächtigung
+### § 22a — Elektronisches Verfahren zur Übermittlung; Verordnungsermächtigung
 
-Zur Vereinfachung des Besteuerungsverfahrens wird das Bundesministerium der Finanzen ermächtigt, im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat und mit Zustimmung des Bundesrates durch Rechtsverordnung ein Verfahren zur elektronischen Übermittlung der Anzeige und der Abschrift der Urkunde im Sinne des § 18 näher zu bestimmen. Die Authentifizierung des Datenübermittlers sowie die Vertraulichkeit und Integrität des übermittelten elektronischen Dokuments sind sicherzustellen.
+(1) Die elektronische Erstattung der Anzeige durch die Notare nach § 18 Absatz 1 Satz 2 und die Übersendung der Abschrift der Urkunde nach § 18 Absatz 1 Satz 3 erfolgt über ein sicheres Verfahren nach § 87a Absatz 6 der Abgabenordnung.
+
+(2) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz sowie mit Zustimmung des Bundesrates für Anzeigen nach § 18 Absatz 1 Satz 2, für die Abschrift der Urkunde nach § 18 Absatz 1 Satz 3 und für elektronisch zu erteilende Bescheinigungen nach § 22 Absatz 2 Satz 5 in der ab dem 1. Januar 2028 geltenden Fassung durch Rechtsverordnung
+
+1. Einzelheiten der Datenübermittlung und Datenbereitstellung zu regeln sowie Dateiformate und Anforderungen an die Barrierefreiheit für die zu übermittelnden und bereitzustellenden Dokumente festzulegen und
+
+2. zu bestimmen, dass Notare und Finanzämter neben dem elektronischen Dokument oder in diesem elektronischen Dokument die dort enthaltenen Angaben vollständig oder teilweise in strukturierter maschinenlesbarer Form übermitteln oder bereitstellen müssen.
 
 ## Neunter Abschnitt: Übergangs- und Schlußvorschriften
 
@@ -487,7 +547,7 @@ Zur Vereinfachung des Besteuerungsverfahrens wird das Bundesministerium der Fina
 
 (15) § 19 Absatz 3 Satz 2 in der am 23. Juli 2016 geltenden Fassung ist auf Erwerbsvorgänge anzuwenden, die nach dem 22. Juli 2016 verwirklicht werden.
 
-(16) § 1 Absatz 4 und § 18 Absatz 2 Satz 2 in der am 15. Dezember 2018 geltenden Fassung sind auf Erwerbsvorgänge anzuwenden, die nach dem 14. Dezember 2018 verwirklicht werden. Der Zeitpunkt der erstmaligen Anwendung des § 20 in der am 15. Dezember 2018 geltenden Fassung wird durch die Rechtsverordnung im Sinne des § 22a Satz 1 bestimmt.
+(16) § 1 Absatz 4 und § 18 Absatz 2 Satz 2 in der am 15. Dezember 2018 geltenden Fassung sind auf Erwerbsvorgänge anzuwenden, die nach dem 14. Dezember 2018 verwirklicht werden.
 
 (17) § 1 Absatz 1 Nummer 3 Satz 2 Buchstabe a und b und § 19 Absatz 6 in der Fassung des Artikels 32 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) sind erstmals auf Erwerbsvorgänge anzuwenden, die nach dem 28. Dezember 2020 verwirklicht werden.
 
@@ -510,6 +570,10 @@ Zur Vereinfachung des Besteuerungsverfahrens wird das Bundesministerium der Fina
 (26) § 4 Nummer 7 in der Fassung des Artikels 33 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) ist auf Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 2021 verwirklicht werden.
 
 (27) § 5 Absatz 3 Satz 1, § 6 Absatz 3 Satz 2 und § 19 Absatz 2 Nummer 4 in der bis zum 31. Dezember 2026 geltenden Fassung sind bis zum Ablauf der in § 5 Absatz 3 Satz 1 und § 6 Absatz 3 Satz 2 genannten Fristen für verwirklichte Übergänge nach § 5 Absatz 1 und 2 und § 6 Absatz 3 Satz 1 in der bis zum 31. Dezember 2026 geltenden Fassung mit der Maßgabe weiter anzuwenden, dass anstelle des Vermögens der Gesamthand das Gesellschaftsvermögen tritt.
+
+(28) § 1 Absatz 2a bis 3b, § 8 Absatz 2 Satz 2 und 3, § 13 Nummer 5 und 8, § 19 Absatz 3 in der Fassung des Artikels 8 des Gesetzes vom 29. Juni 2026 (BGBl. 2026 I Nr. 197) sind erstmals auf Erwerbsvorgänge anzuwenden, die nach dem 2. Juli 2026 verwirklicht werden.
+
+(29) Für Erwerbsvorgänge, bei denen die Anteile in Erfüllung eines vor dem 3. Juli 2026 abgeschlossenen Rechtsgeschäfts im Sinne des § 1 Absatz 3 Nummer 1 oder Nummer 3 oder des § 1 Absatz 3a nach dem 2. Juli 2026 übergehen, erfolgt eine Besteuerung ausschließlich nach § 1 Absatz 3 und 3a in der Fassung vom 2. Juli 2026; die Anwendung des § 16 Absatz 4a ist ausgeschlossen.
 
 ### § 24 — Rechtsfähige Personengesellschaften
 

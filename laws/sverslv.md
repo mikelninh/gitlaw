@@ -2,7 +2,8 @@
 
 **Abkürzung:** SVersLV
 **Ausfertigungsdatum:** 1992-06-26
-**Stand:** Neugefasst durch Bek. v. 19.8.1998 I 2366;
+**Stand:** geändert durch Art. 8 G v. 19.6.2006 I 1305
+**Hinweis:** Neugefasst durch Bek. v. 19.8.1998 I 2366;
 
 ---
 
@@ -34,8 +35,16 @@ Diese Verordnung gilt für die nicht in die Rentenversicherung überführten Lei
 
 ### § 5 — Anrechnungsfreibetrag
 
-Anrechnungsfrei sind folgende Vomhundertsätze des Nettoeinkommens: 
-	 mindestens jedoch der Betrag, der bei Anspruch auf diese Leistung nach § 11 Abs. 7 des Anspruchs- und Anwartschaftsüberführungsgesetzes am 1. Januar 1992 anrechnungsfrei war oder gewesen wäre.
+Anrechnungsfrei sind folgende Vomhundertsätze des Nettoeinkommens:
+
+| - | Übergangsrente | 77,5 vom Hundert, |
+| --- | --- | --- |
+| - | befristete erweiterte Versorgung | 30 vom Hundert, |
+| - | Vorruhestandsgeld | 30 vom Hundert, |
+| - | Invalidenrente bei Erreichen besonderer Altersgrenzen | 25 vom Hundert, |
+| - | Invalidenteilrente | 45 vom Hundert, |
+
+mindestens jedoch der Betrag, der bei Anspruch auf diese Leistung nach § 11 Abs. 7 des Anspruchs- und Anwartschaftsüberführungsgesetzes am 1. Januar 1992 anrechnungsfrei war oder gewesen wäre.
 
 ### § 6 — Ruhen der Versorgungsleistung
 

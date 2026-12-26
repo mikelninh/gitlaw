@@ -40,6 +40,8 @@ Anträge müssen schriftlich eingereicht werden und den Namen und die Anschrift 
 
 4. notwendige Nachweise
 
+und veröffentlicht diese auf seiner Internetseite.
+
 (2) Das Bundesamt bestimmt das Verfahren zur Erteilung von Zertifikaten und Anerkennungen nach dieser Verordnung und veröffentlicht hierzu Verfahrensbeschreibungen auf seiner Internetseite.
 
 (3) Das Bundesamt sieht von der Veröffentlichung nach den Absätzen 1 und 2 ab, wenn durch die Veröffentlichung die öffentliche Sicherheit gefährdet würde. Das Bundesamt kann von der Veröffentlichung absehen, wenn durch die Veröffentlichung öffentliche Interessen oder die Sicherheit bestimmter Produkte, Komponenten, Produktkategorien oder Systeme beeinträchtigt würden oder die Prüfkriterien oder Verfahrensbeschreibungen als Verschlusssache eingestuft sind. Das Bundesamt gibt nicht veröffentlichte Prüfkriterien, Geltungsbereiche und Verfahrensbeschreibungen denjenigen, die als Antragsteller in Betracht kommen, bekannt, wenn diese gegenüber dem Bundesamt ein berechtigtes Interesse nachweisen und sich verpflichten, die notwendigen Sicherheitsvorkehrungen einzuhalten.
@@ -161,6 +163,8 @@ Anträge müssen schriftlich eingereicht werden und den Namen und die Anschrift 
 5. Ausstellungsort und -datum des Sicherheitszertifikats sowie
 
 6. die Geltungsdauer des Sicherheitszertifikats.
+
+Dem Sicherheitszertifikat wird ein Zertifizierungsbericht beigefügt.
 
 (4) Das Zertifikat für informationstechnische Produkte oder Komponenten enthält zusätzlich zu Absatz 3 folgende Angaben:
 

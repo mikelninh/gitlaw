@@ -8,6 +8,27 @@
 
 ### Inhaltsübersicht
 
+| Kapitel 1 | Allgemeine Vorschriften | §§ 1 bis 17 |  |  |
+| --- | --- | --- | --- | --- |
+|  | Abschnitt 1 | Anwendungsbereich | §§ 1 bis 3 |  |
+|  | Abschnitt 2 | Begriffsbestimmungen | §§ 4 und 5 |  |
+|  | Abschnitt 3 | Grundsätze | §§ 6 bis 17 |  |
+|  |  | Unterabschnitt 1 | Durchführung der Schuldrechtsanpassung | §§ 6 und 7 |
+|  |  | Unterabschnitt 2 | Rechtsgeschäfte mit anderen Vertragschließenden | §§ 8 bis 10 |
+|  |  | Unterabschnitt 3 | Beendigung des Vertragsverhältnisses | §§ 11 bis 17 |
+| Kapitel 2 | Vertragliche Nutzungen zu anderen persönlichen Zwecken als Wohnzwecken | §§ 18 bis 33 |  |  |
+|  | Abschnitt 1 | Allgemeine Vorschriften | §§ 18 bis 28 |  |
+|  | Abschnitt 2 | Besondere Bestimmungen für Ferienhaus- und Wochenendhaussiedlungen sowie andere Gemeinschaften | §§ 29 bis 33 |  |
+| Kapitel 3 | Überlassungsverträge | §§ 34 bis 42 |  |  |
+|  | Abschnitt 1 | Überlassungsverträge zu Wohnzwecken | §§ 34 bis 41 |  |
+|  | Abschnitt 2 | Andere Überlassungsverträge | § 42 |  |
+| Kapitel 4 | Errichtung von Gebäuden aufgrund eines Miet-, Pacht- oder sonstigen Nutzungsvertrages | §§ 43 bis 54 |  |  |
+|  | Abschnitt 1 | Grundsätze | §§ 43 und 44 |  |
+|  | Abschnitt 2 | Gewerblich genutzte Grundstücke | §§ 45 bis 49 |  |
+|  | Abschnitt 3 | Zu Wohnzwecken genutzte Grundstücke | §§ 50 bis 54 |  |
+| Kapitel 5 | Verfahrensvorschriften | §§ 55 und 56 |  |  |
+| Kapitel 6 | Vorkaufsrecht | § 57 |  |  |
+
 ## Abschnitt 1: Anwendungsbereich
 
 ### § 1 — Betroffene Rechtsverhältnisse
@@ -19,6 +40,8 @@
 2. eines Überlassungsvertrages im Sinne des Artikels 232 § 1a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu Wohnzwecken oder zu gewerblichen Zwecken übergeben oder
 
 3. eines Miet-, Pacht- oder sonstigen Nutzungsvertrages von einem anderen als dem Grundstückseigentümer bis zum Ablauf des 2. Oktober 1990 mit Billigung staatlicher Stellen mit einem Wohn- oder gewerblichen Zwecken dienenden Bauwerk bebaut
+
+worden sind.
 
 (2) Wurde das Grundstück einem anderen als dem unmittelbar Nutzungsberechtigten (Zwischenpächter) zum Zwecke der vertraglichen Überlassung an Dritte übergeben, sind die Bestimmungen dieses Gesetzes auch auf diesen Vertrag anzuwenden.
 
@@ -204,6 +227,8 @@ Auf Verträge über die Nutzung von Grundstücken zu anderen persönlichen Zweck
 
 2. alsbald der im Bebauungsplan festgesetzten anderen Nutzung zuführen oder alsbald für diese Nutzung vorbereiten will.
 
+In den Fällen des Satzes 1 Nr. 2 ist die Kündigung auch vor Rechtsverbindlichkeit des Bebauungsplans zulässig, wenn die Gemeinde seine Aufstellung, Änderung oder Ergänzung beschlossen hat, nach dem Stand der Planungsarbeiten anzunehmen ist, daß die beabsichtigte andere Nutzung festgesetzt wird, und dringende Gründe des öffentlichen Interesses die Vorbereitung oder die Verwirklichung der anderen Nutzung vor Rechtsverbindlichkeit des Bebauungsplans erfordern.
+
 (3) Vom 1. Januar 2005 an kann der Grundstückseigentümer den Vertrag auch dann kündigen, wenn er das Grundstück
 
 1. zur Errichtung eines Ein- oder Zweifamilienhauses als Wohnung für sich, die zu seinem Hausstand gehörenden Personen oder seine Familienangehörigen benötigt oder
@@ -221,6 +246,8 @@ Auf Verträge über die Nutzung von Grundstücken zu anderen persönlichen Zweck
 1. er als Wohnungsunternehmen gemäß § 4 Abs. 5 Nr. 1 und § 5 Abs. 1 des Altschuldenhilfe-Gesetzes auf dem Grundstück gelegene Wohnungen an deren Mieter veräußern will und
 
 2. der Nutzer der Garage nicht Mieter einer auf dem Grundstück gelegenen Wohnung ist.
+
+Der Nutzer kann der Kündigung widersprechen und die Fortsetzung des Vertragsverhältnisses verlangen, wenn dessen Beendigung für ihn eine Härte bedeuten würde, die auch unter Würdigung der berechtigten Interessen des Grundstückseigentümers nicht zu rechtfertigen ist.
 
 ### § 23a — Teilkündigung
 
@@ -272,8 +299,7 @@ Nach Beendigung des Vertrages hat der Grundstückseigentümer dem Nutzer neben d
 
 Ist die Nutzungsbefugnis am Grundstück durch einen Überlassungsvertrag im Sinne des Artikels 232 § 1a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche eingeräumt worden, richtet sich die Verpflichtung des Nutzers zur Tragung der öffentlichen Lasten des Grundstücks nach § 36. Die Ansprüche des Nutzers auf Auskehr des bei Vertragsabschluß hinterlegten Betrages und auf Erstattung der Beträge, die vom staatlichen Verwalter zur Ablösung von Verbindlichkeiten des Grundstückseigentümers verwandt wurden, bestimmen sich nach § 37.
 
-## Abschnitt 2: Besondere Bestimmungen für Ferienhaus- und Wochenendhaussiedlungen
-sowie andere Gemeinschaften
+## Abschnitt 2: Besondere Bestimmungen für Ferienhaus- und Wochenendhaussiedlungen sowie andere Gemeinschaften
 
 ### § 29 — Begriffsbestimmung
 
@@ -361,8 +387,7 @@ Der Grundstückseigentümer ist berechtigt, eine Kündigung des Mietvertrages f�
 
 ## Abschnitt 2: Andere Überlassungsverträge
 
-### § 42 — Überlassungsverträge für gewerbliche und andere
-Zwecke
+### § 42 — Überlassungsverträge für gewerbliche und andere Zwecke
 
 (1) Überlassungsverträge über gewerblich oder zu anderen als den in den §§ 18 und 34 genannten Zwecken genutzte Grundstücke werden als unbefristete Miet- oder Pachtverträge fortgesetzt.
 
@@ -404,6 +429,8 @@ Der Nutzer ist ohne Erlaubnis des Grundstückseigentümers berechtigt, Grundstü
 
 3. in den darauf folgenden zwei Jahren auf drei Viertel
 
+des sich aus Absatz 1 ergebenden Betrages (Eingangsphase). Die Eingangsphase beginnt mit dem Eintritt der Zahlungspflicht nach diesem Gesetz, spätestens am 1. Juli 1995. Satz 1 ist nicht anzuwenden, wenn die Beteiligten ein höheres Nutzungsentgelt vereinbart haben.
+
 (3) Nach Ablauf der Eingangsphase kann jede Vertragspartei bis zum Ablauf der Kündigungsschutzfrist eine Anpassung des Nutzungsentgelts verlangen, wenn seit der letzten Zinsanpassung drei Jahre vergangen sind und der ortsübliche Zins sich seit der letzten Anpassung um mehr als zehn vom Hundert verändert hat. Das Anpassungsverlangen ist gegenüber dem anderen Teil in Textform geltend zu machen und zu begründen. Das angepaßte Entgelt wird vom Beginn des dritten Kalendermonats an geschuldet, der auf den Zugang des Anpassungsverlangens folgt.
 
 ### § 48 — Zustimmung zu baulichen Investitionen
@@ -420,7 +447,13 @@ Der Nutzer ist ohne Erlaubnis des Grundstückseigentümers berechtigt, Grundstü
 
 1. auf die eigene Nutzung des Grundstücks für Wohn- oder betriebliche Zwecke angewiesen ist oder
 
-2. Inhaber eines Unternehmens ist unda)das Gebäude oder die bauliche Anlage auf dem Betriebsgrundstück steht und die betriebliche Nutzung des Grundstücks erheblich beeinträchtigt oder b)das Gebäude, die bauliche Anlage oder die Funktionsfläche für betriebliche Erweiterungen in Anspruch genommen werden soll und der Grundstückseigentümer die in § 3 Abs. 1 Nr. 1 des Investitionsvorranggesetzes vom 14. Juli 1992 (BGBl. I S. 1268) bezeichneten Zwecke verfolgt oder der Nutzer keine Gewähr für eine Fortsetzung der betrieblichen Nutzung des Wirtschaftsgebäudes bietet. das Gebäude oder die bauliche Anlage auf dem Betriebsgrundstück steht und die betriebliche Nutzung des Grundstücks erheblich beeinträchtigt oder das Gebäude, die bauliche Anlage oder die Funktionsfläche für betriebliche Erweiterungen in Anspruch genommen werden soll und der Grundstückseigentümer die in § 3 Abs. 1 Nr. 1 des Investitionsvorranggesetzes vom 14. Juli 1992 (BGBl. I S. 1268) bezeichneten Zwecke verfolgt oder der Nutzer keine Gewähr für eine Fortsetzung der betrieblichen Nutzung des Wirtschaftsgebäudes bietet.
+2. Inhaber eines Unternehmens ist und
+
+a) das Gebäude oder die bauliche Anlage auf dem Betriebsgrundstück steht und die betriebliche Nutzung des Grundstücks erheblich beeinträchtigt oder
+
+b) das Gebäude, die bauliche Anlage oder die Funktionsfläche für betriebliche Erweiterungen in Anspruch genommen werden soll und der Grundstückseigentümer die in § 3 Abs. 1 Nr. 1 des Investitionsvorranggesetzes vom 14. Juli 1992 (BGBl. I S. 1268) bezeichneten Zwecke verfolgt oder der Nutzer keine Gewähr für eine Fortsetzung der betrieblichen Nutzung des Wirtschaftsgebäudes bietet.
+
+Satz 1 ist nicht anzuwenden, wenn den betrieblichen Belangen des Nutzers eine erheblich höhere Bedeutung zukommt als den betrieblichen Zwecken nach Nummer 1 oder den investiven Interessen des Grundstückseigentümers nach Nummer 2 Buchstabe b. Die in Satz 1 bestimmte Frist verlängert sich um die Restnutzungsdauer des vom Nutzer errichteten Gebäudes, längstens bis zum 31. Dezember 2020.
 
 ## Abschnitt 3: Zu Wohnzwecken genutzte Grundstücke
 

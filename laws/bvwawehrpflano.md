@@ -1,6 +1,4 @@
-# Anordnung über die Wahrnehmung von Aufgaben durch das
-Bundesverwaltungsamt bei der Ermittlung von Wehrpflichtigen, die sich der
-Erfassung entziehen
+# Anordnung über die Wahrnehmung von Aufgaben durch das Bundesverwaltungsamt bei der Ermittlung von Wehrpflichtigen, die sich der Erfassung entziehen
 
 **Abkürzung:** BVwAWehrpflAnO
 **Ausfertigungsdatum:** 1960-02-12
@@ -20,3 +18,5 @@ Das im Einvernehmen mit dem Bundesminister für Verteidigung und den Innenminist
 Diese Anordnung tritt am Tage nach ihrer Verkündung im Bundesanzeiger in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister des Innern

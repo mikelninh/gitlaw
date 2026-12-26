@@ -17,6 +17,10 @@ Der Bundesminister der Justiz
 
 ### Anlage 1
 
+(Fundstelle: BGBl. I 1975, 2912)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 2
 
 -

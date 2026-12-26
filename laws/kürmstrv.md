@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Kürschner-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Kürschner-Handwerk
 
 **Abkürzung:** KürMstrV
 **Ausfertigungsdatum:** 1994-11-17
@@ -68,11 +66,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 18. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen
-I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -114,13 +110,33 @@ Prüfung (Teil I)
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1. Fachzeichnen und Fachrechnen:a)Anfertigen von Skizzen, Schnittmustern, Schnitt- und Entwurfszeichnungen für Modelle, b)Berechnen von Material, Mustern und Schnittanlagen, c)Proportionslehre; Anfertigen von Skizzen, Schnittmustern, Schnitt- und Entwurfszeichnungen für Modelle, Berechnen von Material, Mustern und Schnittanlagen, Proportionslehre;
+1. Fachzeichnen und Fachrechnen:
 
-2. Fachtechnologie:a)Be- und Verarbeitung von Pelz und Leder, b)berufsbezogene Moderichtungen und -linien, c)Pflege und Aufbewahrung von Pelz- und Lederbekleidung, d)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, e)Werkzeug-, Geräte- und Maschinenkunde; Be- und Verarbeitung von Pelz und Leder, berufsbezogene Moderichtungen und -linien, Pflege und Aufbewahrung von Pelz- und Lederbekleidung, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, Werkzeug-, Geräte- und Maschinenkunde;
+a) Anfertigen von Skizzen, Schnittmustern, Schnitt- und Entwurfszeichnungen für Modelle,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Handels- und zoologische Bezeichnung, Herkunft, Lagerung, Veredlung und Verarbeitung der Werk- und Hilfsstoffe sowie Bestimmungen des Artenschutzes;
+b) Berechnen von Material, Mustern und Schnittanlagen,
 
-4. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+c) Proportionslehre;
+
+2. Fachtechnologie:
+
+a) Be- und Verarbeitung von Pelz und Leder,
+
+b) berufsbezogene Moderichtungen und -linien,
+
+c) Pflege und Aufbewahrung von Pelz- und Lederbekleidung,
+
+d) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+e) Werkzeug-, Geräte- und Maschinenkunde;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Handels- und zoologische Bezeichnung, Herkunft, Lagerung, Veredlung und Verarbeitung der Werk- und Hilfsstoffe sowie Bestimmungen des Artenschutzes;
+
+4. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

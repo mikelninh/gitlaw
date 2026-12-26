@@ -78,6 +78,8 @@
 
 2. unmittelbar nachdem sich die Fluggäste vor dem Start an Bord des Luftfahrzeuges begeben haben und sobald keine Fluggäste mehr an Bord kommen oder von Bord gehen können.
 
+Sind zu einem Fluggast im Zeitpunkt der Übermittlung nach Satz 1 Nummer 1 keine Fluggastdaten vorhanden, so hat das Luftfahrtunternehmen die Fluggastdaten dieses Fluggastes der Fluggastdatenzentralstelle spätestens zwei Stunden vor der geplanten Abflugzeit nachzumelden, sofern diese Daten dem Luftfahrtunternehmen bis zu diesem Zeitpunkt vorliegen; Satz 1 Nummer 2 bleibt unberührt. Die Übermittlung der Daten nach Satz 1 Nummer 2 kann auf eine Aktualisierung der übermittelten Daten nach Satz 1 Nummer 1 beschränkt werden.
+
 (6) Zusätzlich zu den in Absatz 5 genannten Zeitpunkten sind in Einzelfällen die Fluggastdaten auf Anforderung der Fluggastdatenzentralstelle unverzüglich zu übermitteln, wenn tatsächliche Anhaltspunkte dafür vorliegen, dass die Begehung einer Straftat nach § 4 Absatz 1 unmittelbar bevorsteht und dies zur Erfüllung der in § 6 Absatz 1 Satz 1 und Absatz 2 Satz 1 genannten Aufgaben erforderlich ist. Satz 1 gilt bei Ersuchen nach § 7 Absatz 3 Satz 1 Nummer 3 entsprechend.
 
 (7) Die Fluggastdaten werden elektronisch übermittelt. Bei der Übermittlung zu verwenden sind die gemeinsamen Protokolle und die unterstützten Datenformate, die jeweils festgelegt worden sind durch Durchführungsrechtsakte der Europäischen Kommission nach Artikel 16 Absatz 3 der Richtlinie (EU) 2016/681 des Europäischen Parlaments und des Rates vom 27. April 2016 über die Verwendung von Fluggastdatensätzen (PNR-Daten) zur Verhütung, Aufdeckung, Ermittlung und Verfolgung von terroristischen Straftaten und schwerer Kriminalität (ABl. L 119 vom 4.5.2016, S. 132). Die Luftfahrtunternehmen teilen der Fluggastdatenzentralstelle mit, welches konkrete Protokoll und Datenformat für die Übermittlung der Fluggastdaten verwendet wird. Bei technischen Störungen erfolgt die Übermittlung der Fluggastdaten in Abstimmung mit der Fluggastdatenzentralstelle ausnahmsweise auf andere geeignete Weise, die ein angemessenes Datensicherheitsniveau gewährleistet.
@@ -114,6 +116,8 @@ Für den Fall, dass andere Unternehmen, die an der Reservierung oder Buchung von
 
 2. mit Mustern
 
+(vorzeitiger Abgleich). Treffer, die aus einem vorzeitigen Abgleich resultieren, werden von der Fluggastdatenzentralstelle individuell überprüft.
+
 (3) Die Muster für den Abgleich nach Absatz 2 Satz 1 Nummer 2 werden von der Fluggastdatenzentralstelle unter Einbeziehung der oder des Datenschutzbeauftragten der Fluggastdatenzentralstelle erstellt und in Zusammenarbeit mit den in § 6 Absatz 1 Satz 1 und Absatz 2 Satz 1 genannten Behörden sowie mit der oder dem Datenschutzbeauftragten der Fluggastdatenzentralstelle regelmäßig, mindestens alle sechs Monate, überprüft. Die Muster enthalten verdachtsbegründende und verdachtsentlastende Prüfungsmerkmale. Verdachtsbegründende Prüfungsmerkmale beruhen auf den Tatsachen zu bestimmten Straftaten, die den in § 6 Absatz 1 Satz 1 oder Absatz 2 Satz 1 genannten Behörden vorliegen. Sie müssen geeignet sein, Personen zu identifizieren, die für die Verhütung oder Verfolgung der in Absatz 1 genannten Straftaten bedeutsame Prüfungsmerkmale erfüllen. Verdachtsentlastende Prüfungsmerkmale dienen dazu, Personen, die unter verdachtsbegründende Prüfungsmerkmale fallen, als Nichtverdächtige auszuschließen. Bei den Mustern sind verdachtsbegründende Prüfungsmerkmale mit verdachtsentlastenden Prüfungsmerkmalen so zu kombinieren, dass die Zahl der unter ein Muster fallenden Personen möglichst gering ist. Angaben zur rassischen oder ethnischen Herkunft, zu den politischen Meinungen, zu den religiösen oder weltanschaulichen Überzeugungen, zur Mitgliedschaft in einer Gewerkschaft, zum Gesundheitszustand, zum Sexualleben oder zur sexuellen Orientierung einer Person dürfen nicht Gegenstand eines Prüfungsmerkmals sein. Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit kontrolliert die Erstellung und Anwendung der Muster mindestens alle zwei Jahre. Sie oder er erstattet der Bundesregierung alle zwei Jahre Bericht.
 
 (4) Die Fluggastdatenzentralstelle kann Fluggastdaten analysieren, um Muster für den vorzeitigen Abgleich zu erstellen oder zu aktualisieren.
@@ -142,6 +146,10 @@ Für den Fall, dass andere Unternehmen, die an der Reservierung oder Buchung von
 
 2. auf Antrag der Leitung der Fluggastdatenzentralstelle oder deren Vertretung gerichtlich genehmigt worden ist.
 
+Bei Gefahr im Verzug kann die Präsidentin oder der Präsident des Bundeskriminalamtes oder ihre oder seine Vertretung die Genehmigung erteilen. Die gerichtliche Entscheidung ist unverzüglich nachzuholen. Die Sätze 1 bis 3 gelten mit Blick auf die in § 6 Absatz 2 Satz 1 genannten Behörden entsprechend mit der Maßgabe, dass die Aufhebung im Fall eines Abgleichs nach § 4 Absatz 5 Satz 2 zur Erfüllung von deren Aufgaben im Zusammenhang mit Straftaten nach § 4 Absatz 1 erforderlich ist.
+
+> (+++ § 5 Abs. 2: Zur Anwendung vgl. § 7 Abs. 3 +++) (+++ § 5 Abs. 2: Zur Anwendung vgl. § 9 +++) (+++ § 5 Abs. 2: Zur Anwendung vgl. § 10 Abs. 1 +++)
+
 ## Abschnitt 4: Übermittlung von Fluggastdaten durch die Fluggastdatenzentralstelle
 
 ### § 6 — Datenübermittlung an die zuständigen Behörden im Inland
@@ -156,6 +164,8 @@ Für den Fall, dass andere Unternehmen, die an der Reservierung oder Buchung von
 
 4. die Bundespolizei.
 
+Die Übermittlung von Daten, die aus einem Abgleich nach § 4 Absatz 5 resultieren, an eine andere als an die ersuchende Behörde erfolgt nur im Einvernehmen mit der ersuchenden Behörde.
+
 (2) Soweit dies zur Erfüllung von deren Aufgaben im Zusammenhang mit Straftaten nach § 4 Absatz 1 erforderlich ist, kann die Fluggastdatenzentralstelle die aus einem Abgleich nach § 4 Absatz 2 oder Absatz 5 resultierenden Fluggastdaten und die Ergebnisse der Verarbeitung dieser Daten zudem übermitteln an
 
 1. das Bundesamt für Verfassungsschutz und die Verfassungsschutzbehörden der Länder,
@@ -163,6 +173,8 @@ Für den Fall, dass andere Unternehmen, die an der Reservierung oder Buchung von
 2. den Militärischen Abschirmdienst sowie
 
 3. den Bundesnachrichtendienst.
+
+Absatz 1 Satz 2 gilt entsprechend.
 
 (3) Die in Absatz 1 Satz 1 und Absatz 2 Satz 1 genannten Behörden dürfen die übermittelten Daten nur zu den Zwecken, zu denen sie ihnen übermittelt worden sind, verarbeiten.
 
@@ -178,6 +190,12 @@ Für den Fall, dass andere Unternehmen, die an der Reservierung oder Buchung von
 
 2. Anforderung von Fluggastdaten bei Luftfahrtunternehmen und Übermittlung dieser Daten, soweit dies zur Verhütung einer unmittelbar bevorstehenden Straftat nach § 4 Absatz 1 erforderlich ist.
 
+Ein begründetes Ersuchen nach Satz 1 Nummer 1 kann bei Gefahr im Verzug auch durch eine Behörde nach § 6 Absatz 1 Satz 1 gestellt werden. Die Fluggastdatenzentralstelle ist nachrichtlich zu beteiligen. Die Sätze 1 bis 3 gelten mit Blick auf die in § 6 Absatz 2 Satz 1 genannten Behörden entsprechend mit der Maßgabe, dass
+
+1. die Übermittlung zur Erfüllung von deren Aufgaben im Zusammenhang mit Straftaten nach § 4 Absatz 1 erforderlich ist und
+
+2. im Fall des Satzes 1 Nummer 2 die Begehung einer Straftat nach § 4 Absatz 1 unmittelbar bevorsteht.
+
 (3) Die Fluggastdatenzentralstelle kann Fluggastdaten und die Ergebnisse der Verarbeitung dieser Daten an die Fluggastdatenzentralstellen anderer Mitgliedstaaten übermitteln, wenn
 
 1. sich durch einen Abgleich nach § 4 Absatz 2 oder Absatz 5 oder durch eine Analyse von Fluggastdaten nach § 4 Absatz 4 herausstellt, dass die Daten zur Erfüllung der Aufgaben von Behörden anderer Mitgliedstaaten zur Verhütung oder Verfolgung von terroristischen Straftaten oder schwerer Kriminalität erforderlich sind,
@@ -186,11 +204,15 @@ Für den Fall, dass andere Unternehmen, die an der Reservierung oder Buchung von
 
 3. ein Ersuchen der Fluggastdatenzentralstelle eines anderen Mitgliedstaates vorliegt, das auf Anforderung von Fluggastdaten bei Luftfahrtunternehmen und Übermittlung dieser Daten gerichtet ist und sich aus dem Ersuchen tatsächliche Anhaltspunkte dafür ergeben, dass die Übermittlung der Daten zur Verhütung einer unmittelbar bevorstehenden terroristischen Straftat oder einer unmittelbar bevorstehenden Straftat der schweren Kriminalität erforderlich ist.
 
+Die Übermittlung von Daten nach Satz 1 Nummer 1, die aus einem Abgleich nach § 4 Absatz 5 resultieren, erfolgt nur im Einvernehmen mit der um den Abgleich ersuchenden Behörde. In den Fällen des Satzes 1 Nummer 2 kann bei Gefahr im Verzug das Ersuchen auch durch eine zuständige Behörde eines anderen Mitgliedstaates gestellt werden, sofern sie nach Artikel 7 Absatz 3 der Richtlinie (EU) 2016/681 gegenüber der Europäischen Kommission benannt worden ist und diese Mitteilung durch die Europäische Kommission im Amtsblatt der Europäischen Union veröffentlicht wurde. Bei der Übermittlung von Daten aufgrund eines Ersuchens nach Satz 1 Nummer 2 gilt § 5 Absatz 2 entsprechend.
+
 (4) Die Fluggastdatenzentralstelle kann Fluggastdaten und die Ergebnisse der Verarbeitung dieser Daten, die ihr von den Fluggastdatenzentralstellen anderer Mitgliedstaaten übermittelt werden, verarbeiten und an die in § 6 Absatz 1 Satz 1 genannten Behörden übermitteln, wenn
 
 1. sich nach einer individuellen Überprüfung herausstellt, dass die Daten zur Erfüllung der Aufgaben dieser Behörden zur Verhütung oder Verfolgung von Straftaten nach § 4 Absatz 1 erforderlich sind oder
 
 2. die Daten mittels eines begründeten Ersuchens nach Absatz 2 Satz 1 oder Satz 2 angefordert wurden und zur Erfüllung der Aufgaben dieser Behörden erforderlich sind.
+
+Die Übermittlung von Daten nach Satz 1 Nummer 2 an eine andere als an die ersuchende Behörde erfolgt nur im Einvernehmen mit der ersuchenden Behörde. Die Sätze 1 und 2 gelten mit Blick auf die in § 6 Absatz 2 Satz 1 genannten Behörden entsprechend mit der Maßgabe, dass die Übermittlung der Daten zur Erfüllung von deren Aufgaben im Zusammenhang mit Straftaten nach § 4 Absatz 1 erforderlich ist.
 
 (5) Die Vorschriften über die internationale Rechtshilfe in strafrechtlichen Angelegenheiten bleiben unberührt.
 
@@ -210,11 +232,15 @@ Die Fluggastdatenzentralstelle kann Fluggastdaten und die Ergebnisse der Verarbe
 
 2. sich diese Behörden verpflichten, die Daten nur dann an die Behörden eines anderen Drittstaates zu übermitteln, wenn dies zur Verhütung oder Verfolgung von terroristischen Straftaten oder schwerer Kriminalität erforderlich ist, und vor der Weiterübermittlung die Einwilligung der Fluggastdatenzentralstelle eingeholt wird.
 
+§ 5 Absatz 2 gilt entsprechend. Die Vorschriften über die internationale Rechtshilfe in strafrechtlichen Angelegenheiten bleiben unberührt.
+
 (2) Die Fluggastdatenzentralstelle kann die Fluggastdaten eines anderen Mitgliedstaates unter den Voraussetzungen des Absatzes 1 an die Behörden von Drittstaaten übermitteln, wenn die Fluggastdatenzentralstelle dieses Mitgliedstaates in die Übermittlung einwilligt. Liegt keine Einwilligung vor, ist die Übermittlung nur dann zulässig, wenn
 
 1. die Übermittlung erforderlich ist, um eine gegenwärtige Gefahr durch terroristische Straftaten oder schwere Kriminalität in einem Mitgliedstaat oder einem Drittstaat abzuwehren und
 
 2. die Einwilligung nicht rechtzeitig eingeholt werden kann.
+
+Die für die Einwilligung nach Satz 2 zuständige Fluggastdatenzentralstelle ist unverzüglich zu unterrichten.
 
 (3) Die Fluggastdatenzentralstelle unterrichtet die Datenschutzbeauftragte oder den Datenschutzbeauftragten der Fluggastdatenzentralstelle über jede Datenübermittlung nach den Absätzen 1 und 2. Die Datenübermittlung nach Absatz 2 Satz 2 ist nachträglich durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten der Fluggastdatenzentralstelle zu überprüfen.
 
@@ -258,7 +284,15 @@ Die Aufgaben der nationalen Kontrollstelle für den Datenschutz nimmt die oder d
 
 1. den Namen und die Kontaktdaten der Fluggastdatenzentralstelle und der Mitarbeiterinnen und Mitarbeiter der Fluggastdatenzentralstelle, die mit der Verarbeitung der Fluggastdaten beauftragt sind, und die verschiedenen Ebenen der Zugangsberechtigungen,
 
-2. die Ersuchen von a)in § 6 Absatz 1 Satz 1 und Absatz 2 Satz 1 genannten Behörden,b)nach Artikel 7 Absatz 3 der Richtlinie (EU) 2016/681 benannten Behörden anderer Mitgliedstaaten,c)Fluggastdatenzentralstellen anderer Mitgliedstaaten undd)Europol sowie in § 6 Absatz 1 Satz 1 und Absatz 2 Satz 1 genannten Behörden, nach Artikel 7 Absatz 3 der Richtlinie (EU) 2016/681 benannten Behörden anderer Mitgliedstaaten, Fluggastdatenzentralstellen anderer Mitgliedstaaten und Europol sowie
+2. die Ersuchen von
+
+a) in § 6 Absatz 1 Satz 1 und Absatz 2 Satz 1 genannten Behörden,
+
+b) nach Artikel 7 Absatz 3 der Richtlinie (EU) 2016/681 benannten Behörden anderer Mitgliedstaaten,
+
+c) Fluggastdatenzentralstellen anderer Mitgliedstaaten und
+
+d) Europol sowie
 
 3. die Ersuchen von Behörden von Drittstaaten und jede Übermittlung von Fluggastdaten an Behörden von Drittstaaten.
 

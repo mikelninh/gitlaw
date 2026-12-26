@@ -1,5 +1,4 @@
-# Gesetz zur Anpassung des Umsatzsteuergesetzes und anderer
-Rechtsvorschriften an den EG-Binnenmarkt
+# Gesetz zur Anpassung des Umsatzsteuergesetzes und anderer Rechtsvorschriften an den EG-Binnenmarkt
 
 **Abkürzung:** UStBMG
 **Ausfertigungsdatum:** 1992-08-25

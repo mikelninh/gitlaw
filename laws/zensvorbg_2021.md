@@ -34,6 +34,8 @@ Dieses Gesetz regelt den Aufbau der für die Vorbereitung des registergestützte
 
 4. dem Bestand an Angaben zu den Auskunftspflichtigen für die Gebäude- und Wohnungszählung nach § 7.
 
+Die Bestände des Steuerungsregisters sind über Ordnungsnummern miteinander verknüpft.
+
 (3) Der Datenbestand des Steuerungsregisters dient
 
 1. als Grundgesamtheit der für die Gebäude- und Wohnungszählung relevanten Anschriften,
@@ -116,6 +118,8 @@ Zur Überprüfung der Daten zu den Auskunftspflichtigen für die Gebäude- und W
 
 2. Geburtsdatum.
 
+Die hierzu nach § 9 Absatz 1 Nummer 4 übermittelten Daten werden zum frühestmöglichen Zeitpunkt nach Abschluss der Überprüfung der zur Ermittlung der Auskunftspflichtigen für die Gebäude- und Wohnungszählung übermittelten Daten, spätestens jedoch zum 31. Dezember 2020 gelöscht.
+
 ### § 8 — Übermittlung von Daten durch die Vermessungsbehörden
 
 (1) Das Bundesamt für Kartographie und Geodäsie übermittelt dem Statistischen Bundesamt für den Aufbau und die Aktualisierung des Steuerungsregisters in den Jahren 2017 bis 2023 jeweils zum 1. November den jeweils aktuellen Datenbestand „Georeferenzierte Adressdaten“.
@@ -150,7 +154,7 @@ Zur Überprüfung der Daten zu den Auskunftspflichtigen für die Gebäude- und W
 
 (2) Die statistischen Ämter der Länder überprüfen die Daten nach Absatz 1 auf Vollständigkeit und Vollzähligkeit und übermitteln dem Statistischen Bundesamt die vollständigen und vollzähligen Angaben spätestens acht Wochen nach dem jeweiligen Stichtag der Datenübermittlungen.
 
-### § 9a — Datenübermittlung,
+### § 9a — Datenübermittlung, Qualitätsprüfung und Programmentwicklung
 
 (1) Zur Prüfung der Übermittlungswege und der Qualität der zum Zensus 2022 zu übermittelnden Daten aus den Melderegistern sowie zum Test und zur Weiterentwicklung der Programme für die Durchführung des Zensus 2022 übermitteln die nach Landesrecht für das Meldewesen zuständigen Stellen den statistischen Ämtern der Länder zum Stichtag 13. Januar 2019 elektronisch die Daten nach Absatz 2 bis 4 innerhalb der auf den Stichtag folgenden vier Wochen. Umfasst sind die Daten
 
@@ -280,6 +284,8 @@ Für Zwecke dieses Gesetzes dürfen die statistischen Ämter des Bundes und der 
 
 2. die Angaben aus dem Bestand an Steuerungs- und Klassifizierungsmerkmalen nach § 5 mit Ausnahme der zu § 12 Absatz 1 Nummer 3 übermittelten Angaben.
 
+Soweit es für methodische Untersuchungen, Analysen oder Auswertungen notwendig ist, ist den statistischen Ämtern der Länder bei Zustimmung der beteiligten Länder ein Zugriff über den jeweiligen Zuständigkeitsbereich hinaus zu gewähren.
+
 (2) Der Anschriftenbestand nach § 4 darf verwendet werden, um das dauerhafte Anschriftenregister nach § 13 Absatz 2 des Bundesstatistikgesetzes zu aktualisieren.
 
 ### § 16 — Löschung
@@ -303,6 +309,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 3. eine zusätzliche Übermittlung nach § 8 Absatz 3 anzuordnen,
 
 4. eine zusätzliche Übermittlung nach § 12 Absatz 3 anzuordnen,
+
+soweit dies erforderlich ist, um in Abhängigkeit von einer Verschiebung des Zensusstichtags durch Rechtsverordnung nach § 36a Nummer 1 des Zensusgesetzes 2022 eine ordnungsgemäße Durchführung des Zensus 2022 zu erreichen.
 
 ### § 17 — Inkrafttreten
 

@@ -60,15 +60,53 @@ Liegt eine in Zusammenarbeit mit den zuständigen Behörden durch das Bundesfors
 
 (1) Das Befördern, das Inverkehrbringen, das innergemeinschaftliche Verbringen, die Einfuhr und die Ausfuhr von Schadorganismen und Befallsgegenständen kann
 
-1. zum Schutz gegen die Gefahr a)der Einschleppung oder Ansiedlung von Schadorganismen in die beziehungsweise in den Mitgliedstaaten oderb)der Verschleppung von Schadorganismen innerhalb der Europäischen Union oder in ein Drittland oder der Einschleppung oder Ansiedlung von Schadorganismen in die beziehungsweise in den Mitgliedstaaten oder der Verschleppung von Schadorganismen innerhalb der Europäischen Union oder in ein Drittland oder
+1. zum Schutz gegen die Gefahr
+
+a) der Einschleppung oder Ansiedlung von Schadorganismen in die beziehungsweise in den Mitgliedstaaten oder
+
+b) der Verschleppung von Schadorganismen innerhalb der Europäischen Union oder in ein Drittland oder
 
 2. zum Schutz bestimmter Gebiete vor Schadorganismen und Befallsgegenständen
 
+verboten oder beschränkt werden.
+
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es für die Schutzzwecke nach Absatz 1 erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates entsprechende Regelungen zu erlassen. Es kann dabei insbesondere
 
-1. das Befördern, das Inverkehrbringen, das innergemeinschaftliche Verbringen, die Einfuhr und die Ausfuhr von Schadorganismen und Befallsgegenständen abhängig machen a)von einer Genehmigung oder Anzeige,b)von einer Untersuchung oder vom Nachweis einer durchgeführten Entseuchung, Entwesung oder anderen Behandlung,c)von der Begleitung durch bestimmte Bescheinigungen,d)von einer bestimmten Verpackung oder Kennzeichnung unde)von einer Zulassung oder Registrierung des Betriebes, der die Pflanzen erzeugt oder angebaut hat oder der die Pflanzen, Pflanzenerzeugnisse, Kultursubstrate oder andere Befallsgegenstände in den Verkehr bringt, einführt oder lagert, und von einer Genehmigung oder Anzeige, von einer Untersuchung oder vom Nachweis einer durchgeführten Entseuchung, Entwesung oder anderen Behandlung, von der Begleitung durch bestimmte Bescheinigungen, von einer bestimmten Verpackung oder Kennzeichnung und von einer Zulassung oder Registrierung des Betriebes, der die Pflanzen erzeugt oder angebaut hat oder der die Pflanzen, Pflanzenerzeugnisse, Kultursubstrate oder andere Befallsgegenstände in den Verkehr bringt, einführt oder lagert, und
+1. das Befördern, das Inverkehrbringen, das innergemeinschaftliche Verbringen, die Einfuhr und die Ausfuhr von Schadorganismen und Befallsgegenständen abhängig machen
 
-2. Vorschriften erlassen über a)die Durchführung von Untersuchungen einschließlich der Probenahme,b)die Beobachtung, Verwendung oder Behandlung einschließlich der Vernichtung der Befallsgegenstände, sowie die Untersuchung von technischen Vorrichtungen zur Behandlung von Befallsgegenständen und die Übertragung dieser Untersuchungen auf Sachverständige,c)die Verpflichtung zu Aufzeichnungen, insbesondere über durchgeführte Untersuchungen, über das Auftreten von Schadorganismen, über deren Bekämpfung sowie über den Verbleib von Befallsgegenständen,d)Inhalt, Form und Ausstellung der Bescheinigungen nach Nummer 1 Buchstabe c,e)die Schließung von Packungen und Behältnissen sowie die Verschlusssicherung,f)die Aufbewahrung von Bescheinigungen und Aufzeichnungen sowie deren Vorlage bei der zuständigen Behörde,g)die Voraussetzungen für Betriebe für deren Zulassung oder Registrierung nach Nummer 1 Buchstabe e,h)die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe e einschließlich des Ruhens, des Entzugs oder der Löschung der Zulassung oder Registrierung, von Beschränkungen für zugelassene oder registrierte Betriebe bei der Pflanzenerzeugung, beim Pflanzenanbau und beim Befördern, Inverkehrbringen oder Lagern von Befallsgegenständen sowie der Verarbeitung der in dem Verfahren erhobenen Daten,i)die Voraussetzungen für Einrichtungen für deren Zulassung als Einrichtung, die Pflanzen, Pflanzenerzeugnisse und Kultursubstrate auf den Befall mit Schadorganismen untersucht,j)die Voraussetzungen für Einrichtungen für deren Anerkennung als nationales Referenzlabor undk)die Voraussetzungen und das Verfahren für die Zulassung von Einrichtungen, die Pflanzen, Pflanzenerzeugnisse oder Kultursubstrate auf den Befall mit Schadorganismen untersuchen, einschließlich der Voraussetzungen für die Anerkennung einer Einrichtung als nationales Referenzlabor und der Mindestanforderungen für diese Einrichtungen, des Ruhens der Zulassung oder von Beschränkungen der Untersuchungstätigkeit sowie der Verarbeitung der in dem Verfahren erhobenen Daten. die Durchführung von Untersuchungen einschließlich der Probenahme, die Beobachtung, Verwendung oder Behandlung einschließlich der Vernichtung der Befallsgegenstände, sowie die Untersuchung von technischen Vorrichtungen zur Behandlung von Befallsgegenständen und die Übertragung dieser Untersuchungen auf Sachverständige, die Verpflichtung zu Aufzeichnungen, insbesondere über durchgeführte Untersuchungen, über das Auftreten von Schadorganismen, über deren Bekämpfung sowie über den Verbleib von Befallsgegenständen, Inhalt, Form und Ausstellung der Bescheinigungen nach Nummer 1 Buchstabe c, die Schließung von Packungen und Behältnissen sowie die Verschlusssicherung, die Aufbewahrung von Bescheinigungen und Aufzeichnungen sowie deren Vorlage bei der zuständigen Behörde, die Voraussetzungen für Betriebe für deren Zulassung oder Registrierung nach Nummer 1 Buchstabe e, die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe e einschließlich des Ruhens, des Entzugs oder der Löschung der Zulassung oder Registrierung, von Beschränkungen für zugelassene oder registrierte Betriebe bei der Pflanzenerzeugung, beim Pflanzenanbau und beim Befördern, Inverkehrbringen oder Lagern von Befallsgegenständen sowie der Verarbeitung der in dem Verfahren erhobenen Daten, die Voraussetzungen für Einrichtungen für deren Zulassung als Einrichtung, die Pflanzen, Pflanzenerzeugnisse und Kultursubstrate auf den Befall mit Schadorganismen untersucht, die Voraussetzungen für Einrichtungen für deren Anerkennung als nationales Referenzlabor und die Voraussetzungen und das Verfahren für die Zulassung von Einrichtungen, die Pflanzen, Pflanzenerzeugnisse oder Kultursubstrate auf den Befall mit Schadorganismen untersuchen, einschließlich der Voraussetzungen für die Anerkennung einer Einrichtung als nationales Referenzlabor und der Mindestanforderungen für diese Einrichtungen, des Ruhens der Zulassung oder von Beschränkungen der Untersuchungstätigkeit sowie der Verarbeitung der in dem Verfahren erhobenen Daten.
+a) von einer Genehmigung oder Anzeige,
+
+b) von einer Untersuchung oder vom Nachweis einer durchgeführten Entseuchung, Entwesung oder anderen Behandlung,
+
+c) von der Begleitung durch bestimmte Bescheinigungen,
+
+d) von einer bestimmten Verpackung oder Kennzeichnung und
+
+e) von einer Zulassung oder Registrierung des Betriebes, der die Pflanzen erzeugt oder angebaut hat oder der die Pflanzen, Pflanzenerzeugnisse, Kultursubstrate oder andere Befallsgegenstände in den Verkehr bringt, einführt oder lagert, und
+
+2. Vorschriften erlassen über
+
+a) die Durchführung von Untersuchungen einschließlich der Probenahme,
+
+b) die Beobachtung, Verwendung oder Behandlung einschließlich der Vernichtung der Befallsgegenstände, sowie die Untersuchung von technischen Vorrichtungen zur Behandlung von Befallsgegenständen und die Übertragung dieser Untersuchungen auf Sachverständige,
+
+c) die Verpflichtung zu Aufzeichnungen, insbesondere über durchgeführte Untersuchungen, über das Auftreten von Schadorganismen, über deren Bekämpfung sowie über den Verbleib von Befallsgegenständen,
+
+d) Inhalt, Form und Ausstellung der Bescheinigungen nach Nummer 1 Buchstabe c,
+
+e) die Schließung von Packungen und Behältnissen sowie die Verschlusssicherung,
+
+f) die Aufbewahrung von Bescheinigungen und Aufzeichnungen sowie deren Vorlage bei der zuständigen Behörde,
+
+g) die Voraussetzungen für Betriebe für deren Zulassung oder Registrierung nach Nummer 1 Buchstabe e,
+
+h) die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe e einschließlich des Ruhens, des Entzugs oder der Löschung der Zulassung oder Registrierung, von Beschränkungen für zugelassene oder registrierte Betriebe bei der Pflanzenerzeugung, beim Pflanzenanbau und beim Befördern, Inverkehrbringen oder Lagern von Befallsgegenständen sowie der Verarbeitung der in dem Verfahren erhobenen Daten,
+
+i) die Voraussetzungen für Einrichtungen für deren Zulassung als Einrichtung, die Pflanzen, Pflanzenerzeugnisse und Kultursubstrate auf den Befall mit Schadorganismen untersucht,
+
+j) die Voraussetzungen für Einrichtungen für deren Anerkennung als nationales Referenzlabor und
+
+k) die Voraussetzungen und das Verfahren für die Zulassung von Einrichtungen, die Pflanzen, Pflanzenerzeugnisse oder Kultursubstrate auf den Befall mit Schadorganismen untersuchen, einschließlich der Voraussetzungen für die Anerkennung einer Einrichtung als nationales Referenzlabor und der Mindestanforderungen für diese Einrichtungen, des Ruhens der Zulassung oder von Beschränkungen der Untersuchungstätigkeit sowie der Verarbeitung der in dem Verfahren erhobenen Daten.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
@@ -114,6 +152,8 @@ Im Anwendungsbereich dieses Gesetzes ist das Julius Kühn-Institut
 
 3. Verbindungsstelle im Bereich der Pflanzengesundheit nach Artikel 103 Absatz 1 der Verordnung (EU) 2017/625.
 
+Zuständigkeitsregelungen aus anderen Rechtsvorschriften bleiben unberührt.
+
 ### § 9 — Durchführung in den Ländern
 
 (1) Im Anwendungsbereich dieses Gesetzes haben die als Pflanzenschutzdienst zuständigen Behörden insbesondere folgende Aufgaben:
@@ -129,6 +169,8 @@ Im Anwendungsbereich dieses Gesetzes ist das Julius Kühn-Institut
 5. die Mitwirkung an der Erstellung und die Umsetzung von Notfallplänen nach den Artikeln 25 und 26 der Verordnung (EU) 2016/2031 sowie
 
 6. die Auskunft auf berechtigte Anfragen nach Artikel 68 Absatz 2 der Verordnung (EU) 2016/2031.
+
+Zuständigkeitsregelungen aus anderen Rechtsvorschriften bleiben unberührt.
 
 (2) Die Landesregierungen werden ermächtigt, die Durchführung von Untersuchungen auf Befall mit einem Schadorganismus auf Einrichtungen zu übertragen, wenn diese die Voraussetzungen einer nach § 4 Absatz 2 Satz 2 Nummer 2 Buchstabe k erlassenen Rechtsverordnung erfüllen.
 
@@ -148,6 +190,8 @@ Die zuständige Behörde kann im Einzelfall die Anordnungen treffen, die zur Bes
 
 3. in den Fällen der Nummer 2 anordnen, dass die Sendungen der in Nummer 1 genannten Art auf Kosten und auf Gefahr des Verfügungsberechtigten der zuständigen Behörde vorgeführt werden.
 
+Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird nach Maßgabe des Absatzes 1 und 2 eingeschränkt.
+
 ### § 12 — Grenzkontrollstellen mit zugeordneten Zollbehörden
 
 Das Bundesministerium für Ernährung und Landwirtschaft gibt im Einvernehmen mit dem Bundesministerium der Finanzen die Grenzkontrollstellen mit den zugeordneten Zollbehörden nach Artikel 60 der Verordnung (EU) 2017/625 bekannt, bei denen Sendungen von Schadorganismen sowie Befallsgegenständen zur Einfuhr, zur Durchfuhr oder zur Ausfuhr abgefertigt werden, wenn die Einfuhr oder Ausfuhr durch die Verordnung (EU) 2017/625 oder durch Rechtsverordnung nach § 4 geregelt ist. Das Bundesministerium der Finanzen kann die Erteilung des Einvernehmens nach Satz 1 auf die Generalzolldirektion übertragen.
@@ -156,6 +200,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft gibt im Einvernehmen mi
 
 ### § 13 — Auskunftspflichten, Betretensrechte
 
+(1) Natürliche und juristische Personen und nichtrechtsfähige Personenvereinigungen haben dem Julius Kühn-Institut oder der zuständigen Behörde nach § 9 Absatz 1 Satz 1 auf Verlangen die Auskünfte zu erteilen, die zur Durchführung der der zuständigen Behörde durch dieses Gesetz oder auf Grund dieses Gesetzes übertragenen Aufgaben erforderlich sind. Die zuständigen Behörden nach § 9 Absatz 1 Satz 1 sind berechtigt, die nach § 2 in Verbindung mit der Anlage des InVeKoS-Daten-Gesetzes vom 2. Dezember 2014 (BGBl. I S. 1928, 1931), das zuletzt durch Artikel 108 des Gesetzes vom 20. November 2019 (BGBl. I S. 1626) geändert worden ist, gespeicherten Daten auszulesen, soweit es im Einzelfall zur Überwachung der Einhaltung der Vorschriften dieses Gesetzes, insbesondere nach § 9 Absatz 1 Satz 1 Nummer 1, 2 und 5, sowie der nach diesem Gesetz erlassenen Rechtsverordnungen erforderlich ist. Darüber hinaus sind die zuständigen Behörden nach § 9 Absatz 1 Satz 1 berechtigt, die Daten nach Artikel 67 der Verordnung (EU) 2016/2031 des Unternehmerregisters zur Ermittlung der zu kontrollierenden Unternehmer zu verwenden, soweit es zur Überwachung der Einhaltung der Vorschriften dieses Gesetzes, der Rechtsakte der Europäischen Union im Anwendungsbereich dieses Gesetzes sowie der nach diesem Gesetz erlassenen Rechtsverordnungen erforderlich ist.
+
 (2) Personen, die von der zuständigen Behörde beauftragt sind, dürfen, soweit es im Rahmen ihrer Aufgaben erforderlich ist, Grundstücke, Geschäftsräume, Betriebsräume und Transportmittel des Auskunftspflichtigen während der Geschäfts- und Betriebszeit betreten und dort
 
 1. Besichtigungen sowie Untersuchungen auf Schadorganismen vornehmen,
@@ -163,6 +209,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft gibt im Einvernehmen mi
 2. Proben, insbesondere an und von Pflanzen oder Pflanzenerzeugnissen, ohne Entgelt gegen Empfangsbescheinigung entnehmen und
 
 3. geschäftliche Unterlagen einsehen;
+
+sie können dabei von Sachverständigen der Europäischen Kommission oder anderer Mitgliedstaaten begleitet werden. Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung dürfen die Grundstücke, Geschäftsräume, Betriebsräume und Transportmittel auch betreten werden, wenn sie zugleich Wohnzwecken des Auskunftspflichtigen dienen. Der Auskunftspflichtige hat die Maßnahmen zu dulden, die mit der Überwachung beauftragten Personen zu unterstützen und die geschäftlichen Unterlagen vorzulegen.
 
 (3) Die von der zuständigen Behörde nach § 9 Absatz 1 Satz 1 mit der Durchführung von Überwachungs- und Bekämpfungsmaßnahmen auf Grund dieses Gesetzes, nach § 6 Absatz 1 Nummer 4 des Pflanzenschutzgesetzes oder auf Grund von Rechtsakten der Europäischen Union, die in den Anwendungsbereich dieses Gesetzes fallen, beauftragten Personen dürfen im Rahmen ihres Auftrages tagsüber an Werktagen Grundstücke betreten und dort Überwachungs- und Bekämpfungsmaßnahmen durchführen. Der Verfügungsberechtigte oder Besitzer hat diese Maßnahmen zu dulden.
 
@@ -188,11 +236,23 @@ Der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europ
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nach a)§ 4 Absatz 2 Satz 2 Nummer 1 oder 2 Buchstabe a, b, e, g, i oder j oderb)§ 4 Absatz 2 Satz 2 Nummer 2 Buchstabe c, d oder foder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 4 Absatz 2 Satz 2 Nummer 1 oder 2 Buchstabe a, b, e, g, i oder j oder § 4 Absatz 2 Satz 2 Nummer 2 Buchstabe c, d oder f
+1. einer Rechtsverordnung nach
+
+a) § 4 Absatz 2 Satz 2 Nummer 1 oder 2 Buchstabe a, b, e, g, i oder j oder
+
+b) § 4 Absatz 2 Satz 2 Nummer 2 Buchstabe c, d oder f
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. einer vollziehbaren Anordnung nach § 5 zuwiderhandelt oder
 
-3. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in a)Nummer 1 Buchstabe a oderb)Nummer 1 Buchstabe bgenannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 5 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. Nummer 1 Buchstabe a oder Nummer 1 Buchstabe b
+3. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in
+
+a) Nummer 1 Buchstabe a oder
+
+b) Nummer 1 Buchstabe b
+
+genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 5 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates vom 26. Oktober 2016 über Maßnahmen zum Schutz vor Pflanzenschädlingen, zur Änderung der Verordnungen (EU) Nr. 228/2013, (EU) Nr. 652/2014 und (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/EG, 2000/29/EG, 2006/91/EG und 2007/33/EG des Rates (ABl. L 317 vom 23.11.2016, S. 4; L 137 vom 24.5.2017, S. 40; L 322 vom 18.12.2018, S. 85; L 35 vom 7.2.2020, S. 51), die zuletzt durch die Verordnung (EU) 2017/625 (ABl. L 95 vom 7.4.2017, S. 1) geändert worden ist, verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -252,7 +312,7 @@ Der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und der Europ
 
 28. ohne Ermächtigung nach Artikel 98 Absatz 2 eine Markierung anbringt oder Verpackungsmaterial repariert.
 
-(3) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig gegen die Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr.
+(3) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig gegen die Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 48 vom 21.2.2018, S. 44; L 322 vom 18.12.2018, S. 85; L 126 vom 15.5.2019, S. 73), die zuletzt durch die Delegierte Verordnung (EU) 2019/2127 (ABl. L 321 vom 12.12.2019, S. 111) geändert worden ist, verstößt, indem er
 
 1. entgegen Artikel 15 Absatz 1, auch in Verbindung mit Absatz 6, einen Zugang nicht oder nicht rechtzeitig ermöglicht,
 

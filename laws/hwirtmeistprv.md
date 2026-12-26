@@ -1,5 +1,4 @@
-# Verordnung über die Anforderungen in der Meisterprüfung für den
-Beruf Hauswirtschafter/Hauswirtschafterin
+# Verordnung über die Anforderungen in der Meisterprüfung für den Beruf Hauswirtschafter/Hauswirtschafterin
 
 **Abkürzung:** HWirtMeistPrV
 **Ausfertigungsdatum:** 2005-07-28
@@ -42,6 +41,8 @@ Auf Grund des § 53 Abs. 3 in Verbindung mit Abs. 1 und 2 des Berufsbildungsgese
 
 2. eine mindestens fünfjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis gemäß Absatz 1 Nr. 2 soll wesentliche Bezüge zu den in § 1 Abs. 1 beschriebenen Aufgaben eines Meisters der Hauswirtschaft/einer Meisterin der Hauswirtschaft haben.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass er Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben hat, die die Zulassung zur Prüfung rechtfertigen.
@@ -58,8 +59,7 @@ Auf Grund des § 53 Abs. 3 in Verbindung mit Abs. 1 und 2 des Berufsbildungsgese
 
 (2) Die Meisterprüfung ist gemäß den §§ 4 bis 6 durchzuführen.
 
-### § 4 — Prüfungsanforderungen im Teil "Hauswirtschaftliche Versorgungs- und
-Betreuungsleistungen"
+### § 4 — Prüfungsanforderungen im Teil "Hauswirtschaftliche Versorgungs- und Betreuungsleistungen"
 
 (1) Der Prüfling soll nachweisen, dass er hauswirtschaftliche Versorgungs- und Betreuungsleistungen in einem betrieblichen Kontext planen, diese umsetzen und steuern sowie die Ergebnisse beurteilen kann. Als Versorgungs- und Betreuungsleistungen kommen insbesondere die folgenden Bereiche in Betracht:
 
@@ -70,6 +70,8 @@ Betreuungsleistungen"
 3. Reinigen und Pflegen von Textilien,
 
 4. Strukturieren und Gestalten des Alltags von Personen und Personengruppen.
+
+Hierbei soll der Prüfling zeigen, dass er die entsprechenden Maßnahmen qualitätsorientiert und wirtschaftlich sowie unter Beachtung des Umweltschutzes, der Arbeitssicherheit, der Hygiene und berufsbezogener Rechtsvorschriften durchführen kann.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
@@ -127,21 +129,113 @@ Betreuungsleistungen"
 
 (2) Die Qualifikation nach Absatz 1 ist als Fähigkeit zum selbstständigen Planen, Durchführen und Kontrollieren in folgenden Handlungsfeldern nachzuweisen:
 
-1. Allgemeine Grundlagen:a)Gründe für die betriebliche Ausbildung, b)Einflussgrößen auf die Ausbildung, c)Rechtliche Rahmenbedingungen der Ausbildung, d)Beteiligte und Mitwirkende an der Ausbildung, e)Anforderungen an die Eignung der Ausbilder; Gründe für die betriebliche Ausbildung, Einflussgrößen auf die Ausbildung, Rechtliche Rahmenbedingungen der Ausbildung, Beteiligte und Mitwirkende an der Ausbildung, Anforderungen an die Eignung der Ausbilder;
+1. Allgemeine Grundlagen:
 
-2. Planung der Ausbildung:a)Ausbildungsberufe, b)Eignung des Ausbildungsbetriebes, c)Organisation der Ausbildung, d)Abstimmung mit der Berufsschule, e)Ausbildungsplan, f)Beurteilungssystem; Ausbildungsberufe, Eignung des Ausbildungsbetriebes, Organisation der Ausbildung, Abstimmung mit der Berufsschule, Ausbildungsplan, Beurteilungssystem;
+a) Gründe für die betriebliche Ausbildung,
 
-3. Mitwirkung bei der Einstellung von Auszubildenden:a)Auswahlkriterien, b)Einstellung, Ausbildungsvertrag, c)Eintragungen und Anmeldungen, d)Planen der Einführung, e)Planen des Ablaufs der Probezeit; Auswahlkriterien, Einstellung, Ausbildungsvertrag, Eintragungen und Anmeldungen, Planen der Einführung, Planen des Ablaufs der Probezeit;
+b) Einflussgrößen auf die Ausbildung,
 
-4. Ausbildung am Arbeitsplatz:a)Auswählen der Arbeitsplätze und Aufbereiten der Aufgabenstellung, b)Vorbereitung der Arbeitsorganisation, c)Praktische Anleitung, d)Fördern aktiven Lernens, e)Fördern von Handlungskompetenz, f)Lernerfolgskontrollen, g)Beurteilungsgespräche; Auswählen der Arbeitsplätze und Aufbereiten der Aufgabenstellung, Vorbereitung der Arbeitsorganisation, Praktische Anleitung, Fördern aktiven Lernens, Fördern von Handlungskompetenz, Lernerfolgskontrollen, Beurteilungsgespräche;
+c) Rechtliche Rahmenbedingungen der Ausbildung,
 
-5. Förderung des Lernprozesses:a)Anleiten zu Lern- und Arbeitstechniken, b)Sichern von Lernerfolgen, c)Auswerten der Zwischenprüfungen, d)Umgang mit Lernschwierigkeiten und Verhaltensauffälligkeiten, e)Berücksichtigen kultureller Unterschiede bei der Ausbildung, f)Kooperation mit externen Stellen; Anleiten zu Lern- und Arbeitstechniken, Sichern von Lernerfolgen, Auswerten der Zwischenprüfungen, Umgang mit Lernschwierigkeiten und Verhaltensauffälligkeiten, Berücksichtigen kultureller Unterschiede bei der Ausbildung, Kooperation mit externen Stellen;
+d) Beteiligte und Mitwirkende an der Ausbildung,
 
-6. Ausbildung in der Gruppe:a)Kurzvorträge, b)Lehrgespräche, c)Moderation, d)Auswahl und Einsatz von Medien, e)Lernen in der Gruppe, f)Ausbildung in Teams; Kurzvorträge, Lehrgespräche, Moderation, Auswahl und Einsatz von Medien, Lernen in der Gruppe, Ausbildung in Teams;
+e) Anforderungen an die Eignung der Ausbilder;
 
-7. Abschluss der Ausbildung:a)Vorbereitung auf Prüfungen, b)Anmelden zur Prüfung, c)Erstellen von Zeugnissen, d)Abschluss und Verlängerung der Ausbildung, e)Fortbildungsmöglichkeiten, f)Mitwirkung an Prüfungen; Vorbereitung auf Prüfungen, Anmelden zur Prüfung, Erstellen von Zeugnissen, Abschluss und Verlängerung der Ausbildung, Fortbildungsmöglichkeiten, Mitwirkung an Prüfungen;
+2. Planung der Ausbildung:
 
-8. Mitarbeiterführung und Zusammenarbeit im Betrieb:a)Grundlagen der Mitarbeiterführung, b)Einarbeiten, Anleiten und Beurteilen von Mitarbeitern, c)Soziale Zusammenhänge im Betrieb; Teamarbeit, d)Motivation, Förderung und Qualifizierung von Mitarbeitern, e)Konflikte und Konfliktbewältigung. Grundlagen der Mitarbeiterführung, Einarbeiten, Anleiten und Beurteilen von Mitarbeitern, Soziale Zusammenhänge im Betrieb; Teamarbeit, Motivation, Förderung und Qualifizierung von Mitarbeitern, Konflikte und Konfliktbewältigung.
+a) Ausbildungsberufe,
+
+b) Eignung des Ausbildungsbetriebes,
+
+c) Organisation der Ausbildung,
+
+d) Abstimmung mit der Berufsschule,
+
+e) Ausbildungsplan,
+
+f) Beurteilungssystem;
+
+3. Mitwirkung bei der Einstellung von Auszubildenden:
+
+a) Auswahlkriterien,
+
+b) Einstellung, Ausbildungsvertrag,
+
+c) Eintragungen und Anmeldungen,
+
+d) Planen der Einführung,
+
+e) Planen des Ablaufs der Probezeit;
+
+4. Ausbildung am Arbeitsplatz:
+
+a) Auswählen der Arbeitsplätze und Aufbereiten der Aufgabenstellung,
+
+b) Vorbereitung der Arbeitsorganisation,
+
+c) Praktische Anleitung,
+
+d) Fördern aktiven Lernens,
+
+e) Fördern von Handlungskompetenz,
+
+f) Lernerfolgskontrollen,
+
+g) Beurteilungsgespräche;
+
+5. Förderung des Lernprozesses:
+
+a) Anleiten zu Lern- und Arbeitstechniken,
+
+b) Sichern von Lernerfolgen,
+
+c) Auswerten der Zwischenprüfungen,
+
+d) Umgang mit Lernschwierigkeiten und Verhaltensauffälligkeiten,
+
+e) Berücksichtigen kultureller Unterschiede bei der Ausbildung,
+
+f) Kooperation mit externen Stellen;
+
+6. Ausbildung in der Gruppe:
+
+a) Kurzvorträge,
+
+b) Lehrgespräche,
+
+c) Moderation,
+
+d) Auswahl und Einsatz von Medien,
+
+e) Lernen in der Gruppe,
+
+f) Ausbildung in Teams;
+
+7. Abschluss der Ausbildung:
+
+a) Vorbereitung auf Prüfungen,
+
+b) Anmelden zur Prüfung,
+
+c) Erstellen von Zeugnissen,
+
+d) Abschluss und Verlängerung der Ausbildung,
+
+e) Fortbildungsmöglichkeiten,
+
+f) Mitwirkung an Prüfungen;
+
+8. Mitarbeiterführung und Zusammenarbeit im Betrieb:
+
+a) Grundlagen der Mitarbeiterführung,
+
+b) Einarbeiten, Anleiten und Beurteilen von Mitarbeitern,
+
+c) Soziale Zusammenhänge im Betrieb; Teamarbeit,
+
+d) Motivation, Förderung und Qualifizierung von Mitarbeitern,
+
+e) Konflikte und Konfliktbewältigung.
 
 (3) Die Prüfung besteht aus einem praktischen Teil gemäß Absatz 4 und einem schriftlichen Teil gemäß Absatz 5.
 

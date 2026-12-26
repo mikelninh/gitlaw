@@ -18,6 +18,8 @@ Auf Grund des durch Artikel 1 Nr. 95 der Vereinfachungsnovelle vom 3. Dezember 1
 
 2. der in Anlage 2 bestimmte Vordruck für den Widerspruch.
 
+Dies gilt nicht für Mahnverfahren, in denen der Mahnbescheid im Ausland oder nach Artikel 32 des Zusatzabkommens zum NATO-Truppenstatut vom 3. August 1959 (BGBl. 1961 II S. 1183, 1218) zuzustellen ist.
+
 (2) Der in Anlage 1 bestimmte Vordruck ist als Durchschreibesatz im Format DIN A 4 auszuführen. Das Papiergewicht soll mindestens 60 g/qm betragen. Für Blatt 1 soll hellgrünes (DIN 19300), für Blatt 3 hellgelbes (DIN 19300) Papier, für die übrigen Blätter weißes Papier verwendet werden. Das Durchschreibemittel muß so beschaffen sein, daß die Lesbarkeit der Durchschriften gewährleistet ist. Durchschreibemittel, die sich nicht aus dem Durchschreibesatz entfernen lassen (selbstdurchschreibendes Papier), dürfen verwendet werden, wenn der Vordruck nicht durch Postsendung an das Gericht übermittelt wird oder wenn er durch ausreichende Verpackung vor Durchdrucken während der Übermittlung geschützt wird. Das gleiche gilt für eine Ausführung des Durchschreibesatzes ohne den in den Trägerblättern für das Durchschreibemittel vorgesehenen Abriß.
 
 (3) Folgende Abweichungen von dem in Anlage 1 bestimmten Vordruck sind zulässig:
@@ -44,6 +46,8 @@ Auf Grund des durch Artikel 1 Nr. 95 der Vereinfachungsnovelle vom 3. Dezember 1
 
 3. die Ausfüllung des unteren Anschriftenfeldes auf dem mit dem Antrag auf Erlaß des Mahnbescheids einzureichenden Blatt 3 und auf Blatt 4
 
+vorsehen.
+
 (2) Der Hersteller der Vordrucke sowie der Hersteller und die Bezeichnung des für die Beschriftung verwendeten Programms müssen mindestens auf Blatt 1 und dem für den Antrag auf Erlaß des Vollstreckungsbescheids verwendeten Blatt 3 erkennbar gemacht sein. Blatt 1 muß in dem freien Feld neben dem Raum für den Eingangsstempel des Gerichts anstelle des dort vorgesehenen Anschriftenfensters den Vermerk enthalten: "Die Angaben zum Inhalt des Mahnbescheids auf diesem von mir unterschriebenen Blatt stimmen mit denen auf Blatt 2 und 3 überein". In dem mit dem Antrag auf Erlaß des Mahnbescheids einzureichenden Blatt 3 entfallen in der Zustellungsnachricht der letzte Satz und der Vordruck auf der Rückseite. Das für den Antrag auf Erlaß des Vollstreckungsbescheids verwendete Blatt 3 soll ohne die Zustellungsnachricht ausgeführt werden und muß in dem freien Feld neben dem Raum für den Eingangsstempel des Gerichts anstelle des dort vorgesehenen Anschriftenfensters den Vermerk enthalten: "Die Angaben in dem mir vom Gericht als Zustellungsnachricht übermittelten Blatt 3 sind auf das hier von mir unterschriebene Blatt vollständig und richtig übertragen worden. Die Angaben zum Inhalt des Vollstreckungsbescheids auf diesem Blatt stimmen mit denen auf Blatt 4 und 5 überein".
 
 (3) Die Blätter sollen mit einem Durchschreibemittel versehen sein, das auch bei handschriftlicher Bearbeitung durch das Gericht die Lesbarkeit der Durchschriften gewährleistet; § 1 Abs. 2 Satz 5 gilt entsprechend.
@@ -51,6 +55,10 @@ Auf Grund des durch Artikel 1 Nr. 95 der Vereinfachungsnovelle vom 3. Dezember 1
 (4) Treten nicht dem Gericht zuzurechnende Mängel auf, ist die Anwendung der vorstehenden Vorschriften auszusetzen, bis die Ursache behoben ist.
 
 ### § 2 — Angaben bei Verbraucherdarlehen und -finanzierungshilfen
+
+(1) Macht ein Unternehmer oder im Fall der Abtretung der Zessionar Forderungen aus einem Vertrag gemäß den §§ 491 bis 508 des Bürgerlichen Gesetzbuchs geltend, so hat der Unternehmer oder der Zessionar in dem für die Anspruchsbezeichnung vorgesehenen Feld des in Anlage 1 bestimmten Vordrucks zusätzlich folgende Angaben zu machen (§ 690 Abs. 1 Nr. 3 der Zivilprozessordnung): "Anspruch aus Vertrag gemäß den §§ 491 bis 508 des Bürgerlichen Gesetzbuchs vom .... Effektiver Jahreszins ... %". In den Fällen des § 504 des Bürgerlichen Gesetzbuchs genügt die Angabe: "Anspruch aus Vertrag gemäß den §§ 491 bis 508 des Bürgerlichen Gesetzbuchs".
+
+(2) Macht ein Unternehmer oder im Fall der Abtretung der Zessionar Forderungen aus einem Vertrag geltend, für den das Verbraucherkreditgesetz gilt, so hat der Unternehmer oder der Zessionar in dem für die Anspruchsbezeichnung vorgesehenen Feld des in Anlage 1 bestimmten Vordrucks zusätzlich folgende Angaben zu machen (§ 690 Abs. 1 Nr. 3 der Zivilprozessordnung): "Anspruch aus Vertrag vom ..., für den das Verbraucherkreditgesetz gilt. Effektiver Jahreszins ... %". In den Fällen des § 5 des Verbraucherkreditgesetzes genügt die Angabe: "Anspruch aus Vertrag, für den das Verbraucherkreditgesetz gilt".
 
 ### § 2a — Übergang zum Euro
 
@@ -72,6 +80,12 @@ Diese Verordnung tritt am 1. Juli 1977 in Kraft.
 
 ### Schlußformel
 
+Der Bundesminister der Justiz
+
 ### Anlage 1
 
+< Inhalt: nicht darstellbare Vordrucke, Fundstelle: BGBl. I 1991, 1549 - 1562, bzgl. der einzelnen Änderungen vgl. Fußnote >
+
 ### Anlage 2
+
+< Inhalt: nicht darstellbare Vordrucke, Fundstelle: BGBl. I 1991, 1563 - 1566, bzgl. der einzelnen Änderungen vgl. Fußnote >

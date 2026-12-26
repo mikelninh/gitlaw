@@ -1,5 +1,4 @@
-# Bekanntmachung über die Übertragung von Befugnissen und Zuständigkeiten 
-der Bundesanstalt für Immobilienaufgaben
+# Bekanntmachung über die Übertragung von Befugnissen und Zuständigkeiten der Bundesanstalt für Immobilienaufgaben
 
 **Abkürzung:** BImAZustBek
 **Ausfertigungsdatum:** 2006-07-04

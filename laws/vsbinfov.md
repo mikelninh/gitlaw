@@ -22,7 +22,15 @@ Der Antrag einer Einrichtung auf Anerkennung als Verbraucherschlichtungsstelle m
 
 4. die durchschnittliche Verfahrensdauer oder, wenn die Einrichtung noch keine Verfahren durchgeführt hat, die erwartete durchschnittliche Verfahrensdauer,
 
-5. Angaben zur Zuständigkeit der Einrichtung, insbesondere a)Nennung der Wirtschaftsbereiche, die von der Tätigkeit der Einrichtung erfasst werden,b)die Angabe, ob die Einrichtung ihrer Zuständigkeit nach Allgemeine Verbraucherschlichtungsstelle im Sinne des § 4 Absatz 2 Satz 1 oder 2 des Verbraucherstreitbeilegungsgesetzes ist und ob sich ihre Tätigkeit auf in einem oder mehreren Ländern niedergelassene Unternehmer beschränkt,c)ob sie auch auf Antrag eines Unternehmers tätig wird undd)ob sie ihre Zuständigkeit für die in § 4 Absatz 4 des Verbraucherstreitbeilegungsgesetzes bezeichneten Fälle ausgeschlossen hat, Nennung der Wirtschaftsbereiche, die von der Tätigkeit der Einrichtung erfasst werden, die Angabe, ob die Einrichtung ihrer Zuständigkeit nach Allgemeine Verbraucherschlichtungsstelle im Sinne des § 4 Absatz 2 Satz 1 oder 2 des Verbraucherstreitbeilegungsgesetzes ist und ob sich ihre Tätigkeit auf in einem oder mehreren Ländern niedergelassene Unternehmer beschränkt, ob sie auch auf Antrag eines Unternehmers tätig wird und ob sie ihre Zuständigkeit für die in § 4 Absatz 4 des Verbraucherstreitbeilegungsgesetzes bezeichneten Fälle ausgeschlossen hat,
+5. Angaben zur Zuständigkeit der Einrichtung, insbesondere
+
+a) Nennung der Wirtschaftsbereiche, die von der Tätigkeit der Einrichtung erfasst werden,
+
+b) die Angabe, ob die Einrichtung ihrer Zuständigkeit nach Allgemeine Verbraucherschlichtungsstelle im Sinne des § 4 Absatz 2 Satz 1 oder 2 des Verbraucherstreitbeilegungsgesetzes ist und ob sich ihre Tätigkeit auf in einem oder mehreren Ländern niedergelassene Unternehmer beschränkt,
+
+c) ob sie auch auf Antrag eines Unternehmers tätig wird und
+
+d) ob sie ihre Zuständigkeit für die in § 4 Absatz 4 des Verbraucherstreitbeilegungsgesetzes bezeichneten Fälle ausgeschlossen hat,
 
 6. die Voraussetzungen für die Durchführung eines Streitbeilegungsverfahrens, die Ablehnungsgründe nach § 14 Absatz 1 und 2 des Verbraucherstreitbeilegungsgesetzes und die zulässigen Verfahrenssprachen,
 
@@ -58,7 +66,19 @@ Die Verbraucherschlichtungsstelle veröffentlicht die folgenden Informationen le
 
 (1) Der Tätigkeitsbericht der Verbraucherschlichtungsstelle (§ 34 Absatz 1 des Verbraucherstreitbeilegungsgesetzes) muss insbesondere folgende Informationen enthalten:
 
-1. statistische Angaben zu den Anträgen auf Durchführung eines Streitbeilegungsverfahrens, insbesondere a)Anzahl der eingegangenen Anträge, untergliedert nach dem Gegenstand, auf den sie sich hauptsächlich beziehen,b)Anteil der nach § 14 Absatz 1 und 2 des Verbraucherstreitbeilegungsgesetzes abgelehnten Anträge, untergliedert nach den Ablehnungsgründen,c)Anteil der ergebnislos gebliebenen Verfahren (§ 21 Absatz 2 des Verbraucherstreitbeilegungsgesetzes),d)durchschnittliche Dauer der Verfahren,e)wenn bekannt, Anteil der Fälle, in denen sich die Parteien an das Ergebnis des Verfahrens gehalten haben,f)wenn bekannt, Anteil der grenzübergreifenden Streitigkeiten, Anzahl der eingegangenen Anträge, untergliedert nach dem Gegenstand, auf den sie sich hauptsächlich beziehen, Anteil der nach § 14 Absatz 1 und 2 des Verbraucherstreitbeilegungsgesetzes abgelehnten Anträge, untergliedert nach den Ablehnungsgründen, Anteil der ergebnislos gebliebenen Verfahren (§ 21 Absatz 2 des Verbraucherstreitbeilegungsgesetzes), durchschnittliche Dauer der Verfahren, wenn bekannt, Anteil der Fälle, in denen sich die Parteien an das Ergebnis des Verfahrens gehalten haben, wenn bekannt, Anteil der grenzübergreifenden Streitigkeiten,
+1. statistische Angaben zu den Anträgen auf Durchführung eines Streitbeilegungsverfahrens, insbesondere
+
+a) Anzahl der eingegangenen Anträge, untergliedert nach dem Gegenstand, auf den sie sich hauptsächlich beziehen,
+
+b) Anteil der nach § 14 Absatz 1 und 2 des Verbraucherstreitbeilegungsgesetzes abgelehnten Anträge, untergliedert nach den Ablehnungsgründen,
+
+c) Anteil der ergebnislos gebliebenen Verfahren (§ 21 Absatz 2 des Verbraucherstreitbeilegungsgesetzes),
+
+d) durchschnittliche Dauer der Verfahren,
+
+e) wenn bekannt, Anteil der Fälle, in denen sich die Parteien an das Ergebnis des Verfahrens gehalten haben,
+
+f) wenn bekannt, Anteil der grenzübergreifenden Streitigkeiten,
 
 2. Angaben zu Problemstellungen, die systematisch bedingt sind oder signifikant häufig auftraten und Anlass für Anträge auf Durchführung eines Streitbeilegungsverfahrens waren,
 

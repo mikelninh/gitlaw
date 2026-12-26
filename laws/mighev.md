@@ -53,6 +53,8 @@ Aus den in § 4 Absatz 1 genannten Daten hat die Bundesagentur für Arbeit zur E
 
 3. der Geburtsort mindestens eines Elternteiles der Person außerhalb der heutigen Grenzen der Bundesrepublik Deutschland liegt sowie eine Zuwanderung dieses Elternteiles in das heutige Gebiet der Bundesrepublik Deutschland nach 1949 erfolgte.
 
+Personen mit Migrationshintergrund nach Satz 2 werden in der Arbeitsmarktstatistik ergänzend als Aussiedler oder Spätaussiedler berücksichtigt, sofern sie als Aussiedler oder Spätaussiedler, dessen Ehegatte oder dessen Abkömmling die deutsche Staatsangehörigkeit erworben haben und eine Zuwanderung in das heutige Gebiet der Bundesrepublik Deutschland nach 1949 erfolgte.
+
 ### § 7 — Inkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.

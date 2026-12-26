@@ -2,7 +2,7 @@
 
 **Abkürzung:** DPMAV 2004
 **Ausfertigungsdatum:** 2004-04-01
-**Stand:** Zuletzt geändert durch Art. 9 G v. 11.1.2026 I Nr. 9
+**Stand:** Zuletzt geändert durch Art. 1 V v. 24.6.2026 I Nr. 193
 
 ---
 
@@ -20,7 +20,52 @@ Auf Grund
 
 - des § 26 Abs. 1, 2 und 4 des Geschmacksmustergesetzes vom 12. März 2004 (BGBl. I S. 390)
 
+sowie in Verbindung mit Artikel 28 des Gesetzes vom 16. Juli 1998 (BGBl. I S. 1827) und Artikel 29 des Gesetzes vom 13. Dezember 2001 (BGBl. I S. 3656) verordnet das Bundesministerium der Justiz:
+
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Organisation, Befugnisse |
+| § 1 | Leitung, Aufsicht, Übertragung von Verordnungsermächtigungen |
+| § 2 | Prüfungsstellen und Patentabteilungen |
+| § 3 | Gebrauchsmusterstelle und Gebrauchsmusterabteilungen |
+| § 4 | Topografiestelle und Topografieabteilung |
+| § 5 | Markenstellen und Markenabteilungen |
+| § 6 | Designstellen und Designabteilungen |
+| Abschnitt 2 |  |
+|  | Verfahrensvorschriften |
+| § 7 | DIN-Normen |
+| § 8 | Behandlung von Eingängen, Empfangsbestätigung |
+| § 9 | Formblätter |
+| § 10 | Originale |
+| § 11 | Übermittlung durch Telefax |
+| § 12 | Einreichung elektronischer Dokumente |
+| § 13 | Vertretung |
+| § 14 | Mehrere Beteiligte, mehrere Vertreter |
+| § 15 | Vollmachten |
+| § 16 | Kennnummern für Anmelder, Vertreter und Angestelltenvollmachten |
+| § 17 | Sonstige Erfordernisse für Anträge und Eingaben |
+| § 18 | Fristen |
+| § 18a | Fristberechnung bei Feiertagen |
+| § 19 | Entscheidung nach Lage der Akten |
+| § 20 | Form der Ausfertigungen und Abschriften; formlose Mitteilungen |
+| § 21 | Zustellung und formlose Übersendung |
+| § 22 | Akteneinsicht |
+| § 23 | (weggefallen) |
+| § 24 | Verfahrenskostenhilfe |
+| § 25 | Urkunden, Schmuckurkunden |
+| § 26 | Berichtigung der Register und Veröffentlichungen |
+| § 27 | Änderungen von Namen oder Anschriften |
+| § 28 | Eintragung eines Rechtsübergangs |
+| § 29 | Eintragung von dinglichen Rechten |
+| § 30 | Maßnahmen der Zwangsvollstreckung, Insolvenzverfahren |
+| § 31 | Aufbewahrung von eingereichten Gegenständen oder Unterlagen |
+| Abschnitt 3 |  |
+| Schlussvorschriften |  |
+| § 32 | Übergangsregelung aus Anlass des Inkrafttretens dieser Verordnung |
+| § 33 | Übergangsregelung für künftige Änderungen |
+| § 34 | Inkrafttreten, Außerkrafttreten |
 
 ## Abschnitt 1: Organisation, Befugnisse
 
@@ -28,7 +73,7 @@ Auf Grund
 
 (1) Der Präsident oder die Präsidentin leitet und beaufsichtigt den gesamten Geschäftsbetrieb des Deutschen Patent- und Markenamts und wirkt auf die gleichmäßige Behandlung der Geschäfte und auf die Beachtung gleicher Grundsätze hin.
 
-(2) Die Ermächtigungen in § 27 Abs. 5, § 29 Abs. 3, § 34 Abs. 6 und 8 sowie in § 63 Abs. 4 des Patentgesetzes, in § 4 Abs. 4 und 7 sowie § 10 Abs. 2 des Gebrauchsmustergesetzes, in § 3 Abs. 3 sowie in § 4 Abs. 4 des Halbleiterschutzgesetzes in Verbindung mit § 10 Abs. 2 des Gebrauchsmustergesetzes, in § 65 Absatz 1 Nummer 2 bis 13 sowie § 138 Absatz 1 des Markengesetzes in der vor dem 16. Januar 2026 geltenden Fassung, in § 26 Absatz 1 Nummer 2 bis 9 und Absatz 2 des Designgesetzes werden auf das Deutsche Patent- und Markenamt übertragen.
+(2) Die Ermächtigungen in § 27 Abs. 5, § 29 Abs. 3, § 34 Abs. 6 und 8 sowie in § 63 Abs. 4 des Patentgesetzes, in § 4 Abs. 4 und 7 sowie § 10 Abs. 2 des Gebrauchsmustergesetzes, in § 3 Abs. 3 sowie in § 4 Abs. 4 des Halbleiterschutzgesetzes in Verbindung mit § 10 Abs. 2 des Gebrauchsmustergesetzes, in § 65 Absatz 1 Nummer 2 bis 13 sowie § 138 Absatz 1 des Markengesetzes, in § 26 Absatz 1 Nummer 2 bis 9 und Absatz 2 des Designgesetzes werden auf das Deutsche Patent- und Markenamt übertragen.
 
 ### § 2 — Prüfungsstellen und Patentabteilungen
 
@@ -64,6 +109,8 @@ Von einer Sitzung kann ausnahmsweise abgesehen werden, sofern die jeweils zustä
 
 2. Gutachten und Beschlüsse, durch welche die Abgabe eines Gutachtens abgelehnt wird.
 
+Von einer Sitzung kann ausnahmsweise abgesehen werden, sofern die jeweils zuständigen Vorsitzenden sie nicht für erforderlich halten.
+
 (4) Die Gebrauchsmusterabteilungen entscheiden nach Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme ihrer Vorsitzenden den Ausschlag.
 
 ### § 4 — Topografiestelle und Topografieabteilung
@@ -77,6 +124,8 @@ Von einer Sitzung kann ausnahmsweise abgesehen werden, sofern die jeweils zustä
 1. Beschlüsse, durch die über den Löschungsantrag entschieden wird, und
 
 2. Gutachten und Beschlüsse, durch welche die Abgabe eines Gutachtens abgelehnt wird.
+
+Von einer Sitzung kann ausnahmsweise abgesehen werden, sofern der oder die Vorsitzende sie nicht für erforderlich hält.
 
 (4) Die Topografieabteilung entscheidet nach Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme des oder der Vorsitzenden den Ausschlag.
 
@@ -92,6 +141,8 @@ Von einer Sitzung kann ausnahmsweise abgesehen werden, sofern die jeweils zustä
 
 2. Aufgaben der Markenabteilungen, die nicht von den Vorsitzenden allein bearbeitet werden oder von ihnen an Angehörige der Markenabteilung nach § 56 Abs. 3 Satz 3 des Markengesetzes übertragen worden sind.
 
+Von der Beratung kann abgesehen werden, wenn die jeweils zuständigen Vorsitzenden sie nicht für erforderlich halten.
+
 (4) Die Markenabteilungen entscheiden nach Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme ihrer Vorsitzenden den Ausschlag.
 
 ### § 6 — Designstellen und Designabteilungen
@@ -105,6 +156,8 @@ Von einer Sitzung kann ausnahmsweise abgesehen werden, sofern die jeweils zustä
 1. Beschlüsse, durch die über den Antrag auf Feststellung oder Erklärung der Nichtigkeit entschieden wird,
 
 2. Beschlüsse, in denen dem Vorsitzenden oder einem Angehörigen der Designabteilung Angelegenheiten der Designabteilung zur alleinigen Entscheidung übertragen werden.
+
+Von der Sitzung kann abgesehen werden, wenn der jeweils zuständige Vorsitzende sie nicht für erforderlich hält. Die Entscheidung über den Antrag auf Feststellung oder Erklärung der Nichtigkeit kann nicht übertragen werden.
 
 (4) Die Designabteilungen entscheiden nach Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme ihres jeweiligen Vorsitzenden den Ausschlag.
 
@@ -288,7 +341,11 @@ Ist beim Deutschen Patent- und Markenamt innerhalb einer Frist eine Willenserkl�
 
 1. dass der Antrag von den eingetragenen Inhabern oder ihren Vertretern und von den Rechtsnachfolgern oder ihren Vertretern unterschrieben ist oder
 
-2. dass dem Antrag, wenn er von den Rechtsnachfolgern gestellt wird,a)eine von den eingetragenen Inhabern oder ihren Vertretern unterschriebene Erklärung beigefügt ist, dass sie der Eintragung der Rechtsnachfolge zustimmen, oderb)Unterlagen beigefügt sind, aus denen sich die Rechtsnachfolge ergibt, wie zum Beispiel ein Übertragungsvertrag oder eine Erklärung über die Übertragung, wenn die entsprechenden Unterlagen von den eingetragenen Inhabern oder ihren Vertretern und von den Rechtsnachfolgern oder ihren Vertretern unterschrieben sind. eine von den eingetragenen Inhabern oder ihren Vertretern unterschriebene Erklärung beigefügt ist, dass sie der Eintragung der Rechtsnachfolge zustimmen, oder Unterlagen beigefügt sind, aus denen sich die Rechtsnachfolge ergibt, wie zum Beispiel ein Übertragungsvertrag oder eine Erklärung über die Übertragung, wenn die entsprechenden Unterlagen von den eingetragenen Inhabern oder ihren Vertretern und von den Rechtsnachfolgern oder ihren Vertretern unterschrieben sind.
+2. dass dem Antrag, wenn er von den Rechtsnachfolgern gestellt wird,
+
+a) eine von den eingetragenen Inhabern oder ihren Vertretern unterschriebene Erklärung beigefügt ist, dass sie der Eintragung der Rechtsnachfolge zustimmen, oder
+
+b) Unterlagen beigefügt sind, aus denen sich die Rechtsnachfolge ergibt, wie zum Beispiel ein Übertragungsvertrag oder eine Erklärung über die Übertragung, wenn die entsprechenden Unterlagen von den eingetragenen Inhabern oder ihren Vertretern und von den Rechtsnachfolgern oder ihren Vertretern unterschrieben sind.
 
 (4) Für die in Absatz 3 genannten Anträge und Erklärungen sollen die vom Deutschen Patent- und Markenamt herausgegebenen Formulare verwendet werden. Wird ein Antrag auf Eintragung eines Rechtsübergangs allein von den Rechtsnachfolgern gestellt und liegt dem Deutschen Patent- und Markenamt keine Erklärung nach Absatz 3 Nummer 2 Buchstabe a vor, so räumt das Deutsche Patent- und Markenamt dem eingetragenen Inhaber vor der Eintragung des Rechtsübergangs eine angemessene Frist zur Stellungnahme ein.
 

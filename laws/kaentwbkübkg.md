@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 18. Oktober 1969 zur Errichtung der
-Karibischen Entwicklungsbank
+# Gesetz zu dem Übereinkommen vom 18. Oktober 1969 zur Errichtung der Karibischen Entwicklungsbank
 
 **Abkürzung:** KaEntwBkÜbkG
 **Ausfertigungsdatum:** 1989-03-20

@@ -35,7 +35,9 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anhang — Liste der Therapieallergene
+### Anhang — Liste der Therapieallergene (Erläuterungen in Klammern)
+
+( Fundstelle: BGBl. I 2008, 2178)
 
 Spezies aus der Familie Poaceae außer Poa mays (Süßgräser außer Mais)
 

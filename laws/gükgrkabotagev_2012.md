@@ -2,7 +2,7 @@
 
 **Abkürzung:** GüKGrKabotageV 2012
 **Ausfertigungsdatum:** 2011-12-28
-**Stand:** Zuletzt geändert durch Art. 3 Abs. 3 G v. 23.2.2026 I Nr. 47
+**Stand:** Zuletzt geändert durch Art. 5 V v. 12.8.2026 I Nr. 236
 
 ---
 
@@ -26,6 +26,8 @@ Auf Grund des § 3 Absatz 6, der §§ 17a und 23 Absatz 3 und 5 des Güterkraftv
 
 5. § 21a (Aufsicht).
 
+§ 10 der Berufszugangsverordnung für den Güterkraftverkehr vom 21. Dezember 2011 (BGBl. I S. 3120) gilt entsprechend.
+
 (2) Die Gemeinschaftslizenz und die beglaubigten Kopien werden nach dem Muster des Anhangs II der Verordnung (EG) Nr. 1072/2009 ausgestellt. Sie enthalten eine Seriennummer und eine Ausgabenummer und sind mit einem Trockenprägestempel zu stempeln.
 
 ### § 2 — Änderungsmitteilung und Urkundenänderung
@@ -45,6 +47,8 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) ist zuständig für die U
 1. Inhaber einer Erlaubnis nach § 3 Absatz 2 des Güterkraftverkehrsgesetzes in der am 26. Februar 2026 geltenden Fassung oder einer Gemeinschaftslizenz im Sinne des Artikels 4 der Verordnung (EG) Nr. 1072/2009 ist und
 
 2. die Voraussetzungen dafür erfüllt, dass die Genehmigung hinreichend genutzt wird.
+
+Die CEMT-Genehmigung wird mit einer Gültigkeit von einem Kalenderjahr (Jahresgenehmigung) oder mit einer Gültigkeit von 30 Tagen (Kurzzeitgenehmigung) erteilt. Im laufenden Kalenderjahr erteilte Jahresgenehmigungen gelten ab dem Tag der Ausstellung bis zum Ablauf des Kalenderjahres, in dem die Erteilung erfolgt.
 
 (2) Zuständige Erteilungsbehörde ist das Bundesamt. Der Antrag ist schriftlich bis zum 1. Oktober des Antragsjahres bei der Außenstelle des Bundesamtes zu stellen, in deren Bezirk der Unternehmer den Sitz seines Unternehmens hat. Der Antragsteller hat seinem Antrag eine Kopie der Erlaubnis nach § 3 Absatz 2 des Güterkraftverkehrsgesetzes in der am 26. Februar 2026 geltenden Fassung oder Gemeinschaftslizenz beizufügen. Die weiteren Einzelheiten des Erteilungsverfahrens (öffentliche Ausschreibung), insbesondere zu den Voraussetzungen einer hinreichenden Nutzung der Genehmigung, werden durch eine Richtlinie geregelt, die das Bundesministerium für Verkehr und digitale Infrastruktur im Benehmen mit den obersten Verkehrsbehörden der Länder erlässt. Liegen zwingende betriebliche oder persönliche Belange eines Bewerbers vor, zum Beispiel im Erbfall oder wenn ein Unternehmen oder ein selbstständiger, abgrenzbarer Unternehmensteil weitergeführt werden soll, so kann im Einzelfall von einer öffentlichen Ausschreibung abgesehen werden.
 
@@ -66,6 +70,8 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) ist zuständig für die U
 
 2. der Unternehmer wiederholt gegen Nebenbestimmungen oder Verwendungsvoraussetzungen der CEMT-Genehmigung verstoßen hat.
 
+Im Falle des Satzes 1 Nummer 2 kann vor Ablauf von zwei Kontingentjahren, die auf das Jahr folgen, in dem die Widerrufsverfügung unanfechtbar geworden ist, eine CEMT-Genehmigung nicht erteilt werden.
+
 ### § 5 — Fahrtenberichtheft
 
 (1) Der Unternehmer hat für jede CEMT-Genehmigung ein Fahrtenberichtheft entsprechend den Vorgaben in Kapitel 5 der Resolution des Ministerrates der Europäischen Konferenz der Verkehrsminister (CEMT) zum Leitfaden für Regierungsbeamte und Transportunternehmer für die Verwendung des Multilateralen CEMT-Kontingents (BGBl. 2010 II S. 297, 298) in der jeweils geltenden Fassung zu führen. Darin sind die dort vorgesehenen Eintragungen über jede Beförderung und jede Leerfahrt in zeitlicher Reihenfolge vorzunehmen. Das Fahrtenberichtheft wird von dem Bundesamt ausgegeben.
@@ -75,6 +81,8 @@ Das Bundesamt für Logistik und Mobilität (Bundesamt) ist zuständig für die U
 1. Jahresgenehmigungen die Durchschriften der ausgefüllten Seiten des Fahrtenberichthefts innerhalb von vier Wochen nach Ablauf jedes Kalendermonats und das Fahrtenberichtheft innerhalb von zwei Wochen nach Ablauf des Gültigkeitszeitraums,
 
 2. Kurzzeitgenehmigungen das Fahrtenberichtheft unverzüglich nach Ablauf des Gültigkeitszeitraums
+
+dem Bundesamt vorzulegen. Sind mit einer Jahresgenehmigung in einem Kalendermonat keine Beförderungen mit der CEMT-Genehmigung durchgeführt worden, so hat der Unternehmer innerhalb der in Satz 1 genannten Frist Fehlanzeige zu erstatten.
 
 ### § 6 — Urkundenänderung
 
@@ -158,7 +166,13 @@ Als grenzüberschreitender gewerblicher kombinierter Verkehr gelten Güterbeför
 
 2. die Gesamtstrecke zum Teil im Inland und zum Teil im Ausland liegt und
 
-3. die Beförderung auf der Straße im Inland lediglich zwischen Be- oder Entladestelle und a)dem nächstgelegenen geeigneten Bahnhof oderb)einem innerhalb eines Umkreises von höchstens 150 Kilometer Luftlinie gelegenen Binnen- oder Seehafendurchgeführt wird (An- oder Abfuhr). dem nächstgelegenen geeigneten Bahnhof oder einem innerhalb eines Umkreises von höchstens 150 Kilometer Luftlinie gelegenen Binnen- oder Seehafen
+3. die Beförderung auf der Straße im Inland lediglich zwischen Be- oder Entladestelle und
+
+a) dem nächstgelegenen geeigneten Bahnhof oder
+
+b) einem innerhalb eines Umkreises von höchstens 150 Kilometer Luftlinie gelegenen Binnen- oder Seehafen
+
+durchgeführt wird (An- oder Abfuhr).
 
 ### § 14 — Nächstgelegener geeigneter Bahnhof
 
@@ -186,7 +200,13 @@ Als grenzüberschreitender gewerblicher kombinierter Verkehr gelten Güterbeför
 
 1. darf An- oder Abfuhren im kombinierten Verkehr im Sinne des § 13 im Inland durchführen, wenn ihm auf Grund internationaler Abkommen eine besondere Genehmigung dafür erteilt ist;
 
-2. ist bei An- oder Abfuhren im kombinierten Verkehr im Sinne des § 13 im Inland von der Erlaubnis- und Genehmigungspflicht befreit, wenn a)das Kraftfahrzeug im unbegleiteten kombinierten Verkehr bei der An- oder Abfuhr die deutsche Grenze überschreitet oderb)das Kraftfahrzeug im begleiteten kombinierten Verkehr während der Mitbeförderung auf der Eisenbahn oder dem Binnen- oder Seeschiff die deutsche Grenze überschreitet und nur eine An- oder Abfuhr durchgeführt wird, die beim begleiteten kombinierten Verkehr Schiene/Straße (Rollende Landstraße) nur zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von 150 Kilometer Luftlinie gelegenen geeigneten Bahnhof erfolgen darf, undc)der Unternehmer in dem Staat, in dem sein Unternehmen den Sitz hat, zum grenzüberschreitenden Güterkraftverkehr für andere zugelassen ist und über ihn keine Tatsachen vorliegen, aus denen sich Bedenken gegen seine persönliche Zuverlässigkeit ergeben. das Kraftfahrzeug im unbegleiteten kombinierten Verkehr bei der An- oder Abfuhr die deutsche Grenze überschreitet oder das Kraftfahrzeug im begleiteten kombinierten Verkehr während der Mitbeförderung auf der Eisenbahn oder dem Binnen- oder Seeschiff die deutsche Grenze überschreitet und nur eine An- oder Abfuhr durchgeführt wird, die beim begleiteten kombinierten Verkehr Schiene/Straße (Rollende Landstraße) nur zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von 150 Kilometer Luftlinie gelegenen geeigneten Bahnhof erfolgen darf, und der Unternehmer in dem Staat, in dem sein Unternehmen den Sitz hat, zum grenzüberschreitenden Güterkraftverkehr für andere zugelassen ist und über ihn keine Tatsachen vorliegen, aus denen sich Bedenken gegen seine persönliche Zuverlässigkeit ergeben.
+2. ist bei An- oder Abfuhren im kombinierten Verkehr im Sinne des § 13 im Inland von der Erlaubnis- und Genehmigungspflicht befreit, wenn
+
+a) das Kraftfahrzeug im unbegleiteten kombinierten Verkehr bei der An- oder Abfuhr die deutsche Grenze überschreitet oder
+
+b) das Kraftfahrzeug im begleiteten kombinierten Verkehr während der Mitbeförderung auf der Eisenbahn oder dem Binnen- oder Seeschiff die deutsche Grenze überschreitet und nur eine An- oder Abfuhr durchgeführt wird, die beim begleiteten kombinierten Verkehr Schiene/Straße (Rollende Landstraße) nur zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von 150 Kilometer Luftlinie gelegenen geeigneten Bahnhof erfolgen darf, und
+
+c) der Unternehmer in dem Staat, in dem sein Unternehmen den Sitz hat, zum grenzüberschreitenden Güterkraftverkehr für andere zugelassen ist und über ihn keine Tatsachen vorliegen, aus denen sich Bedenken gegen seine persönliche Zuverlässigkeit ergeben.
 
 (2) Der Unternehmer hat dafür zu sorgen, dass während einer Beförderung im Sinne des Absatzes 1 Nummer 1 die Genehmigung oder während einer Beförderung im Sinne des Absatzes 1 Nummer 2 ein Nachweis über die Erfüllung der Voraussetzungen des Absatzes 1 Nummer 2 Buchstabe c erster Halbsatz mitgeführt wird. Das Fahrpersonal hat den jeweils erforderlichen Nachweis gemäß Satz 1 im Kraftfahrzeug mitzuführen und Kontrollberechtigten auf Verlangen zur Prüfung auszuhändigen.
 
@@ -219,6 +239,8 @@ Als grenzüberschreitender gewerblicher kombinierter Verkehr gelten Güterbeför
 6. das Bruttogewicht der Güter oder eine sonstige Mengenangabe,
 
 7. amtliches Kennzeichen des Kraftfahrzeugs oder Aufliegers.
+
+Die Nachweise können mittels Begleitpapier oder eines anderen geeigneten Beförderungsdokumentes, auch in elektronischer Form, erbracht werden.
 
 (4) Das Fahrpersonal muss die Nachweise nach Absatz 3 während der Kabotagebeförderung mitführen und Kontrollberechtigten auf Verlangen zur Prüfung aushändigen oder in anderer geeigneter Weise zugänglich machen.
 
@@ -257,6 +279,8 @@ Sofern das Unternehmen seinen Sitz in einem Mitgliedstaat der Europäischen Unio
 2. die Arbeitsgenehmigung-EU des Fahrpersonals, wenn eine solche erteilt worden ist,
 
 3. der Pass, Passersatz oder Ausweisersatz, der Aufenthaltstitel des Fahrpersonals.
+
+Die zuständige Behörde kann Nachweise auch für die übrigen nach Absatz 1 zu machenden Angaben verlangen.
 
 (3) Die Schlüsselzahl 95 nach Anlage 9 der Fahrerlaubnis-Verordnung wird auf Antrag in das Feld „Besondere Bemerkungen“ der Fahrerbescheinigung eingetragen, sofern bei Antragstellung ein Nachweis der bestehenden Qualifikation nach § 7 Absatz 1 oder 2 des Berufskraftfahrerqualifikationsgesetzes vorgelegt wird. Wird ein entsprechender Nachweis nicht vorgelegt, kann der Nachweis der bestehenden Qualifikation auf Antrag auch erbracht werden, wenn sich das Bestehen der Qualifikation aus dem Ergebnis eines Datenabrufs nach § 21 Absatz 1 Nummer 2 des Berufskraftfahrerqualifikationsgesetzes ergibt.
 

@@ -1,7 +1,4 @@
-# Vertrag über die Regelung der Rechtsverhältnisse bei der Volkswagenwerk
-Gesellschaft mit beschränkter Haftung und über die Errichtung einer "Stiftung
-Volkswagenwerk" (Anlage zum Gesetz über die Regelung der Rechtsverhältnisse
-bei der Volkswagenwerk Gesellschaft mit beschränkter Haftung)
+# Vertrag über die Regelung der Rechtsverhältnisse bei der Volkswagenwerk Gesellschaft mit beschränkter Haftung und über die Errichtung einer "Stiftung Volkswagenwerk" (Anlage zum Gesetz über die Regelung der Rechtsverhältnisse bei der Volkswagenwerk Gesellschaft mit beschränkter Haftung)
 
 **Abkürzung:** VwGmbHVtr
 **Ausfertigungsdatum:** 1959-11-12
@@ -18,9 +15,11 @@ Die Volkswagenwerk GmbH wird in eine Aktiengesellschaft umgewandelt.
 
 ### § 2
 
+Der Bund und das Land Niedersachsen erhalten je 20 vom Hundert des Grundkapitals der Volkswagenwerk Aktiengesellschaft und je zur Hälfte die bis zur Umwandlung von der Volkswagenwerk GmbH ausgeschütteten Gewinne einschließlich der aufgelaufenen Zinsen. Die restlichen 60 vom Hundert des Grundkapitals werden in Form von Kleinaktien in noch im Benehmen mit dem Land Niedersachsen festzulegenden Raten veräußert werden. Bis zur Veräußerung werden die Aktien vom Bund im Benehmen mit dem Land Niedersachsen verwaltet.
+
 ### § 3
 
-Der Bund und das Land Niedersachsen werden gemeinsam eine "Stiftung Volkswagenwerk" mit dem Sitz in Niedersachsen errichten, deren Zweck es ist, Wissenschaft und Technik in Forschung und Lehre zu fördern.
+Der Bund und das Land Niedersachsen werden gemeinsam eine "Stiftung Volkswagenwerk" mit dem Sitz in Niedersachsen errichten, deren Zweck es ist, Wissenschaft und Technik in Forschung und Lehre zu fördern. Der Stiftung sollen folgende Vermögenswerte übertragen werden:
 
 a) die jährlichen Gewinne auf die den Vertragspartnern verbleibenden Aktien,
 
@@ -30,11 +29,17 @@ c) diejenigen Gewinne, die auf die vom Bund gemäß § 2 Abs. 2 zu verwaltenden 
 
 ### § 4
 
-Die Satzung der Stiftung soll Bestimmungen darüber enthalten, nach welchen Grundsätzen die Stiftungsorgane zu besetzen und die der Stiftung zufließenden Erträge zu verwenden sind.
+Die Satzung der Stiftung soll Bestimmungen darüber enthalten, nach welchen Grundsätzen die Stiftungsorgane zu besetzen und die der Stiftung zufließenden Erträge zu verwenden sind. Hierbei ist sicherzustellen, daß
 
 a) der Vorsitz im Kuratorium der Stiftung einem Vertreter des Landes Niedersachsen übertragen wird,
 
-b) dem Land Niedersachsen zufließenaa)die Erträge aus dem niedersächsischen Aktienbesitz, bb)als Sitzland neben dem allgemeinen schlüsselmäßig zu ermittelnden Länderanteil ein Vorab von 10 vom Hundert aus den restlichen Stiftungserträgen. die Erträge aus dem niedersächsischen Aktienbesitz, als Sitzland neben dem allgemeinen schlüsselmäßig zu ermittelnden Länderanteil ein Vorab von 10 vom Hundert aus den restlichen Stiftungserträgen.
+b) dem Land Niedersachsen zufließen
+
+aa) die Erträge aus dem niedersächsischen Aktienbesitz,
+
+bb) als Sitzland neben dem allgemeinen schlüsselmäßig zu ermittelnden Länderanteil ein Vorab von 10 vom Hundert aus den restlichen Stiftungserträgen.
+
+Diese Mittel sind vom Land Niedersachsen im Sinne des § 3 dieses Vertrages zu verwenden.
 
 ### § 5
 
@@ -53,3 +58,5 @@ Der Bund und das Land Niedersachsen verpflichten sich, alle Maßnahmen zu treffe
 Der Vertrag tritt nach Billigung durch die gesetzgebenden Körperschaften des Bundes und des Landes Niedersachsen in Kraft.
 
 ### Schlußformel
+
+Hannover, den 11. November 1959 Für den Niedersächsischen Ministerpräsidenten Der Niedersächsische Minister der Finanzen Bad Godesberg, den 12. November 1959 Der Bundesminister für wirtschaftlichen Besitz des Bundes
