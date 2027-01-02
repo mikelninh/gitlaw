@@ -253,3 +253,33 @@ Daily HEAD-check against gesetze-im-internet.de. Each section below lists laws t
 - **SGB VII** — upstream `Last-Modified: Wed, 23 Dec 2026 20:55:27 GMT` (ETag `"18ecc-663534f82…`, was `"18e85-6557df626…`)
 - **SGB X** — upstream `Last-Modified: Wed, 23 Dec 2026 20:55:25 GMT` (ETag `"eee2-663534f5cf…`, was `"eeab-65e4b01ff8…`)
 - **SGB XII** — upstream `Last-Modified: Mon, 21 Dec 2026 20:55:43 GMT` (ETag `"14c8e-6632b14c2…`, was `"14d67-662da9cba…`)
+
+## 2027-01-02T12:17:10+00:00
+
+25 laws drifted upstream since last sync:
+
+- **BGB** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:18 GMT` (ETag `"72ab1-663f44f8c…`, was `"72a8f-6633f30e3…`)
+- **StGB** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:06 GMT` (ETag `"2300e-663f44ed8…`, was `"23010-6632b1279…`)
+- **StPO** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:46 GMT` (ETag `"31e11-663f45137…`, was `"31bac-661d51774…`)
+- **ZPO** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:35 GMT` (ETag `"3bebb-663f45090…`, was `"3be1b-663534e4b…`)
+- **HGB** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:22 GMT` (ETag `"35805-663f44fd1…`, was `"357b1-6633f3124…`)
+- **AO** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:42 GMT` (ETag `"33834-663f45105…`, was `"332dd-6633f3176…`)
+- **ArbSchG** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:05 GMT` (ETag `"3c5f-663f455f31…`, was `"3c44-6633f334c0…`)
+- **BEEG** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:56 GMT` (ETag `"5207-663f458f70…`, was `"520e-651283d380…`)
+- **AufenthG** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:31 GMT` (ETag `"287b3-663f45780…`, was `"28766-65ed8bd62…`)
+- **GwG** — upstream `Last-Modified: Wed, 30 Dec 2026 20:56:05 GMT` (ETag `"15989-663e022a0…`, was `"13fa2-66261e878…`)
+- **BImSchG** — upstream `Last-Modified: Thu, 31 Dec 2026 21:00:48 GMT` (ETag `"13da0-663f45162…`, was `"13d78-660bb8721…`)
+- **StVG** — upstream `Last-Modified: Tue, 29 Dec 2026 20:55:06 GMT` (ETag `"14678-663cc0152…`, was `"14653-661c0f941…`)
+- **StVO** — upstream `Last-Modified: Mon, 28 Dec 2026 20:55:27 GMT` (ETag `"b5462-663b7e4ad…`, was `"b541f-652d1fd63…`)
+- **TKG** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:28 GMT` (ETag `"2675e-663f45753…`, was `"267a9-661200b0a…`)
+- **SGG** — upstream `Last-Modified: Thu, 31 Dec 2026 21:01:00 GMT` (ETag `"cc2a-663f45215b…`, was `"cd3f-663534e777…`)
+- **VwGO** — upstream `Last-Modified: Wed, 30 Dec 2026 20:55:03 GMT` (ETag `"c4b0-663e01ef53…`, was `"c360-65fde2d0ec…`)
+- **SGB II** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:59 GMT` (ETag `"12bdc-663f45928…`, was `"12a67-663535070…`)
+- **SGB III** — upstream `Last-Modified: Thu, 31 Dec 2026 21:01:33 GMT` (ETag `"23a4b-663f45406…`, was `"23ab2-6633f32e6…`)
+- **SGB IV** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:12 GMT` (ETag `"1e210-663f45660…`, was `"1e1c6-663534f9e…`)
+- **SGB V** — upstream `Last-Modified: Thu, 31 Dec 2026 21:01:23 GMT` (ETag `"9ea5a-663f45379…`, was `"9e117-663534ee7…`)
+- **SGB VI** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:04 GMT` (ETag `"417af-663f455eb…`, was `"41741-6632b13fa…`)
+- **SGB VII** — upstream `Last-Modified: Thu, 31 Dec 2026 21:02:07 GMT` (ETag `"18cf8-663f45612…`, was `"18ecc-663534f82…`)
+- **SGB VIII** — upstream `Last-Modified: Thu, 31 Dec 2026 21:01:52 GMT` (ETag `"12863-663f45526…`, was `"12818-657ed912d…`)
+- **SGB X** — upstream `Last-Modified: Thu, 31 Dec 2026 21:01:54 GMT` (ETag `"f20b-663f455510…`, was `"eee2-663534f5cf…`)
+- **SGB XI** — upstream `Last-Modified: Thu, 31 Dec 2026 21:01:45 GMT` (ETag `"34768-663f454c8…`, was `"306d2-662da9bf0…`)
